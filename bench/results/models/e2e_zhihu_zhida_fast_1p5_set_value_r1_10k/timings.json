@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-12-26T01:11:44+0800",
+  "baseline_open_probe_sec": 31.94,
+  "plan_sec": 5.44,
+  "apply_sec": 16.57,
+  "after_open_probe_sec": 31.51,
+  "manifest_after_sec": 0.04,
+  "format_delta_sec": 6.11,
+  "verify_sec": 0.0,
+  "total_sec": 91.7
+}

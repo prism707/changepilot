@@ -1,0 +1,47 @@
+{
+  "tested_at": "2026-12-26T01:09:22+0800",
+  "text": "在 VCC 和 GND 之间给 U1 加一颗 100nF 0603 去耦电容",
+  "provider": {
+    "name": "zhihu",
+    "label": "知乎直答",
+    "base_url": "https://developer.zhihu.com/v1",
+    "model": "zhida-fast-1p5",
+    "api_key_env": "ZHIHU_ACCESS_SECRET",
+    "api_key_set": true,
+    "auth_style": "zhihu"
+  },
+  "accepted": true,
+  "used_llm": true,
+  "latency_sec": 1.81,
+  "error": null,
+  "raw_response": "{\"intent\":\"add_decoupling\",\"value\":\"100nF\",\"between\":[\"VCC\",\"GND\"],\"near\":\"U1\",\"designator\":null,\"package\":\"0603\"}",
+  "parsed": {
+    "intent": "add_decoupling",
+    "value": "100nF",
+    "between": [
+      "VCC",
+      "GND"
+    ],
+    "near": "U1",
+    "designator": null,
+    "package": "0603"
+  },
+  "parsed_request": {
+    "intent": "add_decoupling",
+    "target": null,
+    "value": "100nF",
+    "lcsc": null,
+    "query": null,
+    "package": "0603",
+    "between": [
+      "VCC",
+      "GND"
+    ],
+    "near": "U1",
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "llm:zhihu:zhida-fast-1p5"
+  },
+  "usage": {}
+}

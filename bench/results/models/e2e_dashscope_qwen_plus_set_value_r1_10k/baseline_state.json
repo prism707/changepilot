@@ -1,0 +1,1311 @@
+{
+  "project": {
+    "uuid": "7e219fe0a54266f8b5c7556b55a7550cfeef61824152de8c388741540e9d2581",
+    "name": "/eprj3-example"
+  },
+  "pages": [
+    {
+      "uuid": "ea6d0c40a1576515",
+      "name": "P1",
+      "schematicName": "Schematic1",
+      "schematicUuid": "e29c1d7709c34a2e"
+    },
+    {
+      "uuid": "85209a7882b26d01",
+      "name": "P2",
+      "schematicName": "Schematic1",
+      "schematicUuid": "e29c1d7709c34a2e"
+    },
+    {
+      "uuid": "bd47e4ec49a79945",
+      "name": "P3",
+      "schematicName": "Schematic1",
+      "schematicUuid": "e29c1d7709c34a2e"
+    }
+  ],
+  "components": {
+    "C1": {
+      "designator": "C1",
+      "unique_id": "gge4",
+      "value": "180pF",
+      "footprint_name": "C0402",
+      "footprint_uuid": "b266ee7639f584b0",
+      "device_name": "UMK105CG181JV-F",
+      "device_uuid": "7cf31eb62fb61f0f",
+      "symbol_name": "",
+      "symbol_uuid": "8b83752dd003ab4e",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "aefc21c953ddeef6",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "7cf31eb62fb61f0f",
+        "Footprint": "b266ee7639f584b0",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "C1",
+        "Symbol": "8b83752dd003ab4e",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I6",
+        "Unique ID": "gge4",
+        "LCSC Part Name": "180pF ±5% 50V",
+        "Supplier Part": "C2176712",
+        "Manufacturer": "TAIYO YUDEN(太诱)",
+        "Manufacturer Part": "UMK105CG181JV-F",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/UMK105CG181JV-F/2268778.html",
+        "Supplier": "LCSC",
+        "3D Model": "36a51122f27c49738f86b3bfa98863e0|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Value": "180pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Description": "容值:180pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "DeviceName": "UMK105CG181JV-F",
+        "FootprintName": "C0402"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "aefc21c953ddeef6-e1",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 425,
+          "y": 525,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 416.5,
+            "minY": 534.5,
+            "maxX": 433.5,
+            "maxY": 555.5
+          }
+        },
+        {
+          "pinId": "aefc21c953ddeef6-e7",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 425,
+          "y": 565,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 416.5,
+            "minY": 534.5,
+            "maxX": 433.5,
+            "maxY": 555.5
+          }
+        }
+      ]
+    },
+    "C2": {
+      "designator": "C2",
+      "unique_id": "gge12",
+      "value": "180pF",
+      "footprint_name": "C0402",
+      "footprint_uuid": "b266ee7639f584b0",
+      "device_name": "UMK105CG181JV-F",
+      "device_uuid": "7cf31eb62fb61f0f",
+      "symbol_name": "",
+      "symbol_uuid": "8b83752dd003ab4e",
+      "schematic_name": "Schematic1",
+      "page_name": "P3",
+      "primitive_id": "22a085352a75f508",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "7cf31eb62fb61f0f",
+        "Footprint": "b266ee7639f584b0",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "C2",
+        "Symbol": "8b83752dd003ab4e",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$3I7",
+        "Unique ID": "gge12",
+        "LCSC Part Name": "180pF ±5% 50V",
+        "Supplier Part": "C2176712",
+        "Manufacturer": "TAIYO YUDEN(太诱)",
+        "Manufacturer Part": "UMK105CG181JV-F",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/UMK105CG181JV-F/2268778.html",
+        "Supplier": "LCSC",
+        "3D Model": "36a51122f27c49738f86b3bfa98863e0|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Value": "180pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Description": "容值:180pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "DeviceName": "UMK105CG181JV-F",
+        "FootprintName": "C0402"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "22a085352a75f508-e1",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 615,
+          "y": 420,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 606.5,
+            "minY": 429.5,
+            "maxX": 623.5,
+            "maxY": 450.5
+          }
+        },
+        {
+          "pinId": "22a085352a75f508-e7",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 615,
+          "y": 460,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 606.5,
+            "minY": 429.5,
+            "maxX": 623.5,
+            "maxY": 450.5
+          }
+        }
+      ]
+    },
+    "C3": {
+      "designator": "C3",
+      "unique_id": "gge8",
+      "value": "180pF",
+      "footprint_name": "C0402",
+      "footprint_uuid": "b266ee7639f584b0",
+      "device_name": "UMK105CG181JV-F",
+      "device_uuid": "7cf31eb62fb61f0f",
+      "symbol_name": "",
+      "symbol_uuid": "8b83752dd003ab4e",
+      "schematic_name": "Schematic1",
+      "page_name": "P2",
+      "primitive_id": "878b7700aa00b06f",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "7cf31eb62fb61f0f",
+        "Footprint": "b266ee7639f584b0",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "C3",
+        "Symbol": "8b83752dd003ab4e",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I7",
+        "Unique ID": "gge8",
+        "LCSC Part Name": "180pF ±5% 50V",
+        "Supplier Part": "C2176712",
+        "Manufacturer": "TAIYO YUDEN(太诱)",
+        "Manufacturer Part": "UMK105CG181JV-F",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/UMK105CG181JV-F/2268778.html",
+        "Supplier": "LCSC",
+        "3D Model": "36a51122f27c49738f86b3bfa98863e0|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Value": "180pF",
+        "Tolerance": "±5%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "C0G",
+        "Description": "容值:180pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+        "DeviceName": "UMK105CG181JV-F",
+        "FootprintName": "C0402"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "878b7700aa00b06f-e1",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 580,
+          "y": 385,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 571.5,
+            "minY": 394.5,
+            "maxX": 588.5,
+            "maxY": 415.5
+          }
+        },
+        {
+          "pinId": "878b7700aa00b06f-e7",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 580,
+          "y": 425,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 571.5,
+            "minY": 394.5,
+            "maxX": 588.5,
+            "maxY": 415.5
+          }
+        }
+      ]
+    },
+    "L1": {
+      "designator": "L1",
+      "unique_id": "gge3",
+      "value": "10uH",
+      "footprint_name": "IND-SMD_L8.5-W8.0_PCC-M0854M",
+      "footprint_uuid": "7ef2a648c50633e5",
+      "device_name": "SMMS0850-100M",
+      "device_uuid": "27c279fe3cbe860e",
+      "symbol_name": "",
+      "symbol_uuid": "067abb3d7e62603e",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "5dd5c99203358028",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "27c279fe3cbe860e",
+        "Footprint": "7ef2a648c50633e5",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "L1",
+        "Symbol": "067abb3d7e62603e",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I3",
+        "Unique ID": "gge3",
+        "LCSC Part Name": "10uH ±20% 8A",
+        "Supplier Part": "C2977795",
+        "Manufacturer": "SXN(顺翔诺)",
+        "Manufacturer Part": "SMMS0850-100M",
+        "Supplier Footprint": "SMD,8.5x8mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SMMS0850-100M/3390372.html",
+        "Supplier": "LCSC",
+        "3D Model": "bfde6799c31240f997a4d2d826662e7c|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "IND-SMD_L8.5-W8.0_PCC-M0854M",
+        "3D Model Transform": "334.645,314.96,0,180,0,0,0,0,0",
+        "Value": "10uH",
+        "Tolerance": "±20%",
+        "Current Rating": "6.2A",
+        "Current - Saturation(Isat)": "8A",
+        "DC Resistance(DCR)": "45mΩ",
+        "Type": "一体成型电感",
+        "Ratings": "-",
+        "Description": "电感值:10uH;精度:±20%;额定电流:6.2A;饱和电流(Isat):8A;类型:一体成型电感;",
+        "DeviceName": "SMMS0850-100M",
+        "FootprintName": "IND-SMD_L8.5-W8.0_PCC-M0854M"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "5dd5c99203358028-e0",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 465,
+          "y": 565,
+          "side": "top",
+          "length": 4,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 464.48,
+            "minY": 528.5,
+            "maxX": 469.5000499996875,
+            "maxY": 561.5000499996875
+          }
+        },
+        {
+          "pinId": "5dd5c99203358028-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 465,
+          "y": 525,
+          "side": "bottom",
+          "length": 4,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 464.48,
+            "minY": 528.5,
+            "maxX": 469.5000499996875,
+            "maxY": 561.5000499996875
+          }
+        }
+      ]
+    },
+    "L2": {
+      "designator": "L2",
+      "unique_id": "gge11",
+      "value": "10uH",
+      "footprint_name": "IND-SMD_L8.5-W8.0_PCC-M0854M",
+      "footprint_uuid": "7ef2a648c50633e5",
+      "device_name": "SMMS0850-100M",
+      "device_uuid": "27c279fe3cbe860e",
+      "symbol_name": "",
+      "symbol_uuid": "067abb3d7e62603e",
+      "schematic_name": "Schematic1",
+      "page_name": "P3",
+      "primitive_id": "889224679b5a42dd",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "27c279fe3cbe860e",
+        "Footprint": "7ef2a648c50633e5",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "L2",
+        "Symbol": "067abb3d7e62603e",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$3I4",
+        "Unique ID": "gge11",
+        "LCSC Part Name": "10uH ±20% 8A",
+        "Supplier Part": "C2977795",
+        "Manufacturer": "SXN(顺翔诺)",
+        "Manufacturer Part": "SMMS0850-100M",
+        "Supplier Footprint": "SMD,8.5x8mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SMMS0850-100M/3390372.html",
+        "Supplier": "LCSC",
+        "3D Model": "bfde6799c31240f997a4d2d826662e7c|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "IND-SMD_L8.5-W8.0_PCC-M0854M",
+        "3D Model Transform": "334.645,314.96,0,180,0,0,0,0,0",
+        "Value": "10uH",
+        "Tolerance": "±20%",
+        "Current Rating": "6.2A",
+        "Current - Saturation(Isat)": "8A",
+        "DC Resistance(DCR)": "45mΩ",
+        "Type": "一体成型电感",
+        "Ratings": "-",
+        "Description": "电感值:10uH;精度:±20%;额定电流:6.2A;饱和电流(Isat):8A;类型:一体成型电感;",
+        "DeviceName": "SMMS0850-100M",
+        "FootprintName": "IND-SMD_L8.5-W8.0_PCC-M0854M"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "889224679b5a42dd-e0",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 655,
+          "y": 460,
+          "side": "top",
+          "length": 4,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 654.48,
+            "minY": 423.5,
+            "maxX": 659.5000499996875,
+            "maxY": 456.5000499996875
+          }
+        },
+        {
+          "pinId": "889224679b5a42dd-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 655,
+          "y": 420,
+          "side": "bottom",
+          "length": 4,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 654.48,
+            "minY": 423.5,
+            "maxX": 659.5000499996875,
+            "maxY": 456.5000499996875
+          }
+        }
+      ]
+    },
+    "L3": {
+      "designator": "L3",
+      "unique_id": "gge7",
+      "value": "10uH",
+      "footprint_name": "IND-SMD_L8.5-W8.0_PCC-M0854M",
+      "footprint_uuid": "7ef2a648c50633e5",
+      "device_name": "SMMS0850-100M",
+      "device_uuid": "27c279fe3cbe860e",
+      "symbol_name": "",
+      "symbol_uuid": "067abb3d7e62603e",
+      "schematic_name": "Schematic1",
+      "page_name": "P2",
+      "primitive_id": "771ea6f7fe709ce9",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "27c279fe3cbe860e",
+        "Footprint": "7ef2a648c50633e5",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "L3",
+        "Symbol": "067abb3d7e62603e",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I4",
+        "Unique ID": "gge7",
+        "LCSC Part Name": "10uH ±20% 8A",
+        "Supplier Part": "C2977795",
+        "Manufacturer": "SXN(顺翔诺)",
+        "Manufacturer Part": "SMMS0850-100M",
+        "Supplier Footprint": "SMD,8.5x8mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SMMS0850-100M/3390372.html",
+        "Supplier": "LCSC",
+        "3D Model": "bfde6799c31240f997a4d2d826662e7c|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "IND-SMD_L8.5-W8.0_PCC-M0854M",
+        "3D Model Transform": "334.645,314.96,0,180,0,0,0,0,0",
+        "Value": "10uH",
+        "Tolerance": "±20%",
+        "Current Rating": "6.2A",
+        "Current - Saturation(Isat)": "8A",
+        "DC Resistance(DCR)": "45mΩ",
+        "Type": "一体成型电感",
+        "Ratings": "-",
+        "Description": "电感值:10uH;精度:±20%;额定电流:6.2A;饱和电流(Isat):8A;类型:一体成型电感;",
+        "DeviceName": "SMMS0850-100M",
+        "FootprintName": "IND-SMD_L8.5-W8.0_PCC-M0854M"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "771ea6f7fe709ce9-e0",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 620,
+          "y": 425,
+          "side": "top",
+          "length": 4,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 619.48,
+            "minY": 388.5,
+            "maxX": 624.5000499996875,
+            "maxY": 421.5000499996875
+          }
+        },
+        {
+          "pinId": "771ea6f7fe709ce9-e4",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 620,
+          "y": 385,
+          "side": "bottom",
+          "length": 4,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 619.48,
+            "minY": 388.5,
+            "maxX": 624.5000499996875,
+            "maxY": 421.5000499996875
+          }
+        }
+      ]
+    },
+    "R1": {
+      "designator": "R1",
+      "unique_id": "gge1",
+      "value": "4.7kΩ",
+      "footprint_name": "R0201",
+      "footprint_uuid": "5b9c0c9f42a20be8",
+      "device_name": "CR0201-FW-4701GLF",
+      "device_uuid": "d40a1c0aef689150",
+      "symbol_name": "",
+      "symbol_uuid": "cb60ec396d334cce",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "6797984a16179876",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "d40a1c0aef689150",
+        "Footprint": "5b9c0c9f42a20be8",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "R1",
+        "Symbol": "cb60ec396d334cce",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I2",
+        "Unique ID": "gge1",
+        "LCSC Part Name": "厚膜电阻 4.7kΩ ±1% 50mW",
+        "Supplier Part": "C2107912",
+        "Manufacturer": "BOURNS",
+        "Manufacturer Part": "CR0201-FW-4701GLF",
+        "Supplier Footprint": "0201",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CR0201-FW-4701GLF/2199509.html",
+        "Supplier": "LCSC",
+        "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+        "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "4.7kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "50mW",
+        "Voltage-Supply(Max)": "15V",
+        "Temperature Coefficient": "±200ppm/℃",
+        "Operating Temperature": "-55℃~+125℃",
+        "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:50mW;工作电压:15V;温度系数:±200ppm/℃;",
+        "DeviceName": "CR0201-FW-4701GLF",
+        "FootprintName": "R0201"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "6797984a16179876-e1",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 325,
+          "y": 565,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 320,
+            "minY": 535,
+            "maxX": 330,
+            "maxY": 555
+          }
+        },
+        {
+          "pinId": "6797984a16179876-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 325,
+          "y": 525,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 320,
+            "minY": 535,
+            "maxX": 330,
+            "maxY": 555
+          }
+        }
+      ]
+    },
+    "R2": {
+      "designator": "R2",
+      "unique_id": "gge2",
+      "value": "4.7kΩ",
+      "footprint_name": "R0201",
+      "footprint_uuid": "5b9c0c9f42a20be8",
+      "device_name": "CR0201-FW-4701GLF",
+      "device_uuid": "d40a1c0aef689150",
+      "symbol_name": "",
+      "symbol_uuid": "cb60ec396d334cce",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "fde235b382218cb5",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "d40a1c0aef689150",
+        "Footprint": "5b9c0c9f42a20be8",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "R2",
+        "Symbol": "cb60ec396d334cce",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I7",
+        "Unique ID": "gge2",
+        "LCSC Part Name": "厚膜电阻 4.7kΩ ±1% 50mW",
+        "Supplier Part": "C2107912",
+        "Manufacturer": "BOURNS",
+        "Manufacturer Part": "CR0201-FW-4701GLF",
+        "Supplier Footprint": "0201",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CR0201-FW-4701GLF/2199509.html",
+        "Supplier": "LCSC",
+        "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+        "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "4.7kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "50mW",
+        "Voltage-Supply(Max)": "15V",
+        "Temperature Coefficient": "±200ppm/℃",
+        "Operating Temperature": "-55℃~+125℃",
+        "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:50mW;工作电压:15V;温度系数:±200ppm/℃;",
+        "DeviceName": "CR0201-FW-4701GLF",
+        "FootprintName": "R0201"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "fde235b382218cb5-e1",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 375,
+          "y": 565,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 370,
+            "minY": 535,
+            "maxX": 380,
+            "maxY": 555
+          }
+        },
+        {
+          "pinId": "fde235b382218cb5-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 375,
+          "y": 525,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 370,
+            "minY": 535,
+            "maxX": 380,
+            "maxY": 555
+          }
+        }
+      ]
+    },
+    "R3": {
+      "designator": "R3",
+      "unique_id": "gge9",
+      "value": "4.7kΩ",
+      "footprint_name": "R0201",
+      "footprint_uuid": "5b9c0c9f42a20be8",
+      "device_name": "CR0201-FW-4701GLF",
+      "device_uuid": "d40a1c0aef689150",
+      "symbol_name": "",
+      "symbol_uuid": "cb60ec396d334cce",
+      "schematic_name": "Schematic1",
+      "page_name": "P3",
+      "primitive_id": "099f42c9f60d2cb2",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "d40a1c0aef689150",
+        "Footprint": "5b9c0c9f42a20be8",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "R3",
+        "Symbol": "cb60ec396d334cce",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$3I2",
+        "Unique ID": "gge9",
+        "LCSC Part Name": "厚膜电阻 4.7kΩ ±1% 50mW",
+        "Supplier Part": "C2107912",
+        "Manufacturer": "BOURNS",
+        "Manufacturer Part": "CR0201-FW-4701GLF",
+        "Supplier Footprint": "0201",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CR0201-FW-4701GLF/2199509.html",
+        "Supplier": "LCSC",
+        "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+        "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "4.7kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "50mW",
+        "Voltage-Supply(Max)": "15V",
+        "Temperature Coefficient": "±200ppm/℃",
+        "Operating Temperature": "-55℃~+125℃",
+        "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:50mW;工作电压:15V;温度系数:±200ppm/℃;",
+        "DeviceName": "CR0201-FW-4701GLF",
+        "FootprintName": "R0201"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "099f42c9f60d2cb2-e1",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 515,
+          "y": 460,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 510,
+            "minY": 430,
+            "maxX": 520,
+            "maxY": 450
+          }
+        },
+        {
+          "pinId": "099f42c9f60d2cb2-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 515,
+          "y": 420,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 510,
+            "minY": 430,
+            "maxX": 520,
+            "maxY": 450
+          }
+        }
+      ]
+    },
+    "R4": {
+      "designator": "R4",
+      "unique_id": "gge10",
+      "value": "4.7kΩ",
+      "footprint_name": "R0201",
+      "footprint_uuid": "5b9c0c9f42a20be8",
+      "device_name": "CR0201-FW-4701GLF",
+      "device_uuid": "d40a1c0aef689150",
+      "symbol_name": "",
+      "symbol_uuid": "cb60ec396d334cce",
+      "schematic_name": "Schematic1",
+      "page_name": "P3",
+      "primitive_id": "8202f04ffeffbd08",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "d40a1c0aef689150",
+        "Footprint": "5b9c0c9f42a20be8",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "R4",
+        "Symbol": "cb60ec396d334cce",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$3I3",
+        "Unique ID": "gge10",
+        "LCSC Part Name": "厚膜电阻 4.7kΩ ±1% 50mW",
+        "Supplier Part": "C2107912",
+        "Manufacturer": "BOURNS",
+        "Manufacturer Part": "CR0201-FW-4701GLF",
+        "Supplier Footprint": "0201",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CR0201-FW-4701GLF/2199509.html",
+        "Supplier": "LCSC",
+        "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+        "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "4.7kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "50mW",
+        "Voltage-Supply(Max)": "15V",
+        "Temperature Coefficient": "±200ppm/℃",
+        "Operating Temperature": "-55℃~+125℃",
+        "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:50mW;工作电压:15V;温度系数:±200ppm/℃;",
+        "DeviceName": "CR0201-FW-4701GLF",
+        "FootprintName": "R0201"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "8202f04ffeffbd08-e1",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 565,
+          "y": 460,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 560,
+            "minY": 430,
+            "maxX": 570,
+            "maxY": 450
+          }
+        },
+        {
+          "pinId": "8202f04ffeffbd08-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 565,
+          "y": 420,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 560,
+            "minY": 430,
+            "maxX": 570,
+            "maxY": 450
+          }
+        }
+      ]
+    },
+    "R5": {
+      "designator": "R5",
+      "unique_id": "gge5",
+      "value": "4.7kΩ",
+      "footprint_name": "R0201",
+      "footprint_uuid": "5b9c0c9f42a20be8",
+      "device_name": "CR0201-FW-4701GLF",
+      "device_uuid": "d40a1c0aef689150",
+      "symbol_name": "",
+      "symbol_uuid": "cb60ec396d334cce",
+      "schematic_name": "Schematic1",
+      "page_name": "P2",
+      "primitive_id": "16d29563bc8959e7",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "d40a1c0aef689150",
+        "Footprint": "5b9c0c9f42a20be8",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "R5",
+        "Symbol": "cb60ec396d334cce",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I2",
+        "Unique ID": "gge5",
+        "LCSC Part Name": "厚膜电阻 4.7kΩ ±1% 50mW",
+        "Supplier Part": "C2107912",
+        "Manufacturer": "BOURNS",
+        "Manufacturer Part": "CR0201-FW-4701GLF",
+        "Supplier Footprint": "0201",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CR0201-FW-4701GLF/2199509.html",
+        "Supplier": "LCSC",
+        "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+        "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "4.7kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "50mW",
+        "Voltage-Supply(Max)": "15V",
+        "Temperature Coefficient": "±200ppm/℃",
+        "Operating Temperature": "-55℃~+125℃",
+        "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:50mW;工作电压:15V;温度系数:±200ppm/℃;",
+        "DeviceName": "CR0201-FW-4701GLF",
+        "FootprintName": "R0201"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "16d29563bc8959e7-e1",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 480,
+          "y": 425,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 475,
+            "minY": 395,
+            "maxX": 485,
+            "maxY": 415
+          }
+        },
+        {
+          "pinId": "16d29563bc8959e7-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 480,
+          "y": 385,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 475,
+            "minY": 395,
+            "maxX": 485,
+            "maxY": 415
+          }
+        }
+      ]
+    },
+    "R6": {
+      "designator": "R6",
+      "unique_id": "gge6",
+      "value": "4.7kΩ",
+      "footprint_name": "R0201",
+      "footprint_uuid": "5b9c0c9f42a20be8",
+      "device_name": "CR0201-FW-4701GLF",
+      "device_uuid": "d40a1c0aef689150",
+      "symbol_name": "",
+      "symbol_uuid": "cb60ec396d334cce",
+      "schematic_name": "Schematic1",
+      "page_name": "P2",
+      "primitive_id": "237ac021314d8440",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VCC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "d40a1c0aef689150",
+        "Footprint": "5b9c0c9f42a20be8",
+        "PCB Layer": "Default",
+        "Name": "={Value}",
+        "Designator": "R6",
+        "Symbol": "cb60ec396d334cce",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I3",
+        "Unique ID": "gge6",
+        "LCSC Part Name": "厚膜电阻 4.7kΩ ±1% 50mW",
+        "Supplier Part": "C2107912",
+        "Manufacturer": "BOURNS",
+        "Manufacturer Part": "CR0201-FW-4701GLF",
+        "Supplier Footprint": "0201",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CR0201-FW-4701GLF/2199509.html",
+        "Supplier": "LCSC",
+        "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+        "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "4.7kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "50mW",
+        "Voltage-Supply(Max)": "15V",
+        "Temperature Coefficient": "±200ppm/℃",
+        "Operating Temperature": "-55℃~+125℃",
+        "Description": "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:50mW;工作电压:15V;温度系数:±200ppm/℃;",
+        "DeviceName": "CR0201-FW-4701GLF",
+        "FootprintName": "R0201"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "237ac021314d8440-e1",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 530,
+          "y": 425,
+          "side": "top",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 525,
+            "minY": 395,
+            "maxX": 535,
+            "maxY": 415
+          }
+        },
+        {
+          "pinId": "237ac021314d8440-e5",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 530,
+          "y": 385,
+          "side": "bottom",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 525,
+            "minY": 395,
+            "maxX": 535,
+            "maxY": 415
+          }
+        }
+      ]
+    }
+  },
+  "nets": {
+    "GND": [
+      "C1.1",
+      "C2.1",
+      "C3.1",
+      "L1.1",
+      "L2.1",
+      "L3.1",
+      "R1.1",
+      "R2.1",
+      "R3.1",
+      "R4.1",
+      "R5.1",
+      "R6.1"
+    ],
+    "VCC": [
+      "C1.2",
+      "C2.2",
+      "C3.2",
+      "L1.2",
+      "L2.2",
+      "L3.2",
+      "R1.2",
+      "R2.2",
+      "R3.2",
+      "R4.2",
+      "R5.2",
+      "R6.2"
+    ]
+  },
+  "pcb_components": {
+    "C1": {
+      "designator": "C1",
+      "primitive_id": "af904f310668056e",
+      "x": 288.8892,
+      "y": 267.7908,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "C2": {
+      "designator": "C2",
+      "primitive_id": "5ccf9b954d8c22d0",
+      "x": 442.9138,
+      "y": 118.5128,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "C3": {
+      "designator": "C3",
+      "primitive_id": "28ce0dbf19655c97",
+      "x": 638.2558,
+      "y": 118.5128,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "L1": {
+      "designator": "L1",
+      "primitive_id": "b87243e1ff41c974",
+      "x": 288.8892,
+      "y": 521.7228,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "L2": {
+      "designator": "L2",
+      "primitive_id": "2951ee6307d3110b",
+      "x": 759.5588,
+      "y": 466.11080000000004,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "L3": {
+      "designator": "L3",
+      "primitive_id": "380bc0c935130ad2",
+      "x": 1204.5588,
+      "y": 436.11080000000004,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R1": {
+      "designator": "R1",
+      "primitive_id": "c38c215abc7bd2be",
+      "x": 288.8892,
+      "y": 108.58779999999999,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R2": {
+      "designator": "R2",
+      "primitive_id": "c42686f7d377f1cc",
+      "x": 288.8892,
+      "y": 183.22679999999997,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R3": {
+      "designator": "R3",
+      "primitive_id": "1027f2d2d08df65f",
+      "x": 608.2048,
+      "y": 777.0817999999999,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R4": {
+      "designator": "R4",
+      "primitive_id": "afaebda3f1ead7bc",
+      "x": 794.9608,
+      "y": 777.0817999999999,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R5": {
+      "designator": "R5",
+      "primitive_id": "22fe37b4a551c097",
+      "x": 981.7168000000001,
+      "y": 777.0817999999999,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R6": {
+      "designator": "R6",
+      "primitive_id": "0135d3aac1cad663",
+      "x": 1168.4728,
+      "y": 777.0817999999999,
+      "rotation": 90.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    }
+  },
+  "erc": [],
+  "pcb_drc": [],
+  "pcb_drc_state": "passed",
+  "netlist_error": null,
+  "drc_summary": {
+    "erc_total": 0,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
+  }
+}

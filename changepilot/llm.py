@@ -91,6 +91,13 @@ BUILTIN_PROVIDERS: dict[str, dict[str, Any]] = {
         "model": "doubao-1-5-lite-32k-250115",
         "api_key_env": "ARK_API_KEY",
     },
+    "zhihu": {
+        "label": "知乎直答",
+        "base_url": "https://developer.zhihu.com/v1",
+        "model": "zhida-fast-1p5",
+        "api_key_env": "ZHIHU_ACCESS_SECRET",
+        "auth_style": "zhihu",
+    },
     "openai": {
         "label": "OpenAI",
         "base_url": "https://api.openai.com/v1",
@@ -128,6 +135,7 @@ class ProviderConfig:
     max_tokens: int = 256
     timeout_sec: float = 60.0
     extra_body: dict[str, Any] = field(default_factory=dict)
+    auth_style: str = ""
 
     def resolved_api_key(self) -> str:
         if self.api_key:
@@ -144,6 +152,7 @@ class ProviderConfig:
             "model": self.model,
             "api_key_env": self.api_key_env or None,
             "api_key_set": bool(self.resolved_api_key()),
+            "auth_style": self.auth_style or "openai",
         }
 
 
@@ -158,6 +167,15 @@ def _config_paths(config_path: str | os.PathLike[str] | None = None) -> list[Pat
     out.append(Path(__file__).resolve().parent.parent / "models.yaml")
     out.append(Path.home() / ".changepilot" / "models.yaml")
     return out
+
+
+def _effective_auth_style(name: str, base_url: str, configured: str = "") -> str:
+    """Pick the wire format: standard OpenAI chat/completions unless overridden."""
+    if configured:
+        return configured
+    if name.strip().lower() == "zhihu" or "developer.zhihu.com" in (base_url or "").lower():
+        return "zhihu"
+    return ""
 
 
 def load_provider_map(config_path: str | os.PathLike[str] | None = None) -> dict[str, ProviderConfig]:
@@ -196,6 +214,9 @@ def load_provider_map(config_path: str | os.PathLike[str] | None = None) -> dict
             max_tokens=int(cfg.get("max_tokens", 256)),
             timeout_sec=float(cfg.get("timeout_sec", 60.0)),
             extra_body=dict(cfg.get("extra_body") or {}),
+            auth_style=_effective_auth_style(
+                str(name), str(cfg.get("base_url") or ""), str(cfg.get("auth_style") or "")
+            ),
         )
     return out
 
@@ -224,6 +245,7 @@ def resolve_provider(
         p.api_key_env = api_key_env
     if timeout_sec:
         p.timeout_sec = float(timeout_sec)
+    p.auth_style = _effective_auth_style(p.name, p.base_url, p.auth_style)
     if not p.base_url:
         raise LLMError(
             f"未知模型提供方 {name!r}。可用: {', '.join(sorted(providers))}；"
@@ -267,21 +289,31 @@ def chat_completion(
     *,
     timeout: float | None = None,
 ) -> dict[str, Any]:
-    """POST an OpenAI-compatible chat completion; return text + usage + timing."""
+    """POST a chat completion request; return text + usage + timing."""
     url = provider.base_url.rstrip("/") + "/chat/completions"
-    payload: dict[str, Any] = {
-        "model": provider.model,
-        "messages": messages,
-        "temperature": provider.temperature,
-        "max_tokens": provider.max_tokens,
-        "stream": False,
-    }
+    if provider.auth_style == "zhihu":
+        # Zhihu Zhida documents only model/messages/stream as supported fields.
+        payload: dict[str, Any] = {
+            "model": provider.model,
+            "messages": messages,
+            "stream": False,
+        }
+    else:
+        payload = {
+            "model": provider.model,
+            "messages": messages,
+            "temperature": provider.temperature,
+            "max_tokens": provider.max_tokens,
+            "stream": False,
+        }
     payload.update(provider.extra_body or {})
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     headers = {"Content-Type": "application/json", "Accept": "application/json"}
     key = provider.resolved_api_key()
     if key:
         headers["Authorization"] = f"Bearer {key}"
+    if provider.auth_style == "zhihu":
+        headers["X-Request-Timestamp"] = str(int(time.time()))
     req = urllib.request.Request(url, data=body, headers=headers, method="POST")
     t0 = time.time()
     try:
@@ -325,6 +357,21 @@ def chat_completion(
         raise LLMError(f"{provider.name} 返回非 JSON 响应: {raw[:300]!r}") from exc
 
 
+def _request_messages(provider: ProviderConfig, text: str) -> list[dict[str, str]]:
+    """Build chat messages; Zhida only reliably follows instructions in user content."""
+    if provider.auth_style == "zhihu":
+        return [
+            {
+                "role": "user",
+                "content": f"{SYSTEM_PROMPT}\n\n用户请求：{text}\n现在只输出这一条 JSON，不要解释：",
+            }
+        ]
+    return [
+        {"role": "system", "content": SYSTEM_PROMPT},
+        {"role": "user", "content": text},
+    ]
+
+
 def parse_change_request_with_llm(
     text: str,
     provider: ProviderConfig,
@@ -332,10 +379,7 @@ def parse_change_request_with_llm(
     timeout: float | None = None,
 ) -> tuple[ChangeRequest | None, dict[str, Any]]:
     """Ask one provider to parse a change request; return (request, evidence)."""
-    messages = [
-        {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": text},
-    ]
+    messages = _request_messages(provider, text)
     info: dict[str, Any] = {
         "provider": provider.name,
         "label": provider.label or provider.name,

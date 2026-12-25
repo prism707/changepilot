@@ -1,0 +1,44 @@
+{
+  "tested_at": "2026-12-26T01:09:13+0800",
+  "text": "删除 D1",
+  "provider": {
+    "name": "dashscope",
+    "label": "阿里云百炼 DashScope (通义千问)",
+    "base_url": "https://<你的百炼工作空间>.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-plus",
+    "api_key_env": "SECOND_API_KEY",
+    "api_key_set": true,
+    "auth_style": "openai"
+  },
+  "accepted": true,
+  "used_llm": true,
+  "latency_sec": 0.74,
+  "error": null,
+  "raw_response": "{\"intent\":\"remove_component\",\"target\":\"D1\"}",
+  "parsed": {
+    "intent": "remove_component",
+    "target": "D1"
+  },
+  "parsed_request": {
+    "intent": "remove_component",
+    "target": "D1",
+    "value": null,
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "llm:dashscope:qwen-plus"
+  },
+  "usage": {
+    "prompt_tokens": 416,
+    "total_tokens": 427,
+    "completion_tokens": 11,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

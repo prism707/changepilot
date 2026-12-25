@@ -14,6 +14,11 @@ providers:
     base_url: https://open.bigmodel.cn/api/paas/v4
     model: glm-4-flash
     api_key_env: ZHIPU_API_KEY
+  # 知乎直答：鉴权需要 Authorization Bearer + X-Request-Timestamp，客户端自动处理
+  zhihu:
+    base_url: https://developer.zhihu.com/v1
+    model: zhida-fast-1p5
+    api_key_env: ZHIHU_ACCESS_SECRET
   # 本地 llama.cpp / Ollama 的 OpenAI 兼容 endpoint，无需 API key
   local:
     base_url: http://127.0.0.1:8080/v1

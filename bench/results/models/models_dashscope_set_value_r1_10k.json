@@ -1,0 +1,45 @@
+{
+  "tested_at": "2026-12-26T01:09:05+0800",
+  "text": "把 R1 改成 10kΩ",
+  "provider": {
+    "name": "dashscope",
+    "label": "阿里云百炼 DashScope (通义千问)",
+    "base_url": "https://<你的百炼工作空间>.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-plus",
+    "api_key_env": "SECOND_API_KEY",
+    "api_key_set": true,
+    "auth_style": "openai"
+  },
+  "accepted": true,
+  "used_llm": true,
+  "latency_sec": 1.03,
+  "error": null,
+  "raw_response": "{\"intent\":\"set_value\",\"target\":\"R1\",\"value\":\"10kΩ\"}",
+  "parsed": {
+    "intent": "set_value",
+    "target": "R1",
+    "value": "10kΩ"
+  },
+  "parsed_request": {
+    "intent": "set_value",
+    "target": "R1",
+    "value": "10kΩ",
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "llm:dashscope:qwen-plus"
+  },
+  "usage": {
+    "prompt_tokens": 424,
+    "total_tokens": 442,
+    "completion_tokens": 18,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

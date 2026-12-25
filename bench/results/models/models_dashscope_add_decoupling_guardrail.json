@@ -1,0 +1,54 @@
+{
+  "tested_at": "2026-12-26T01:09:16+0800",
+  "text": "在 VCC 和 GND 之间给 U1 加一颗 100nF 0603 去耦电容",
+  "provider": {
+    "name": "dashscope",
+    "label": "阿里云百炼 DashScope (通义千问)",
+    "base_url": "https://<你的百炼工作空间>.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-plus",
+    "api_key_env": "SECOND_API_KEY",
+    "api_key_set": true,
+    "auth_style": "openai"
+  },
+  "accepted": true,
+  "used_llm": true,
+  "latency_sec": 1.34,
+  "error": null,
+  "raw_response": "{\"intent\":\"add_decoupling\",\"value\":\"100nF\",\"between\":[\"VCC\",\"GND\"],\"near\":\"U1\",\"designator\":null,\"package\":\"0603\"}",
+  "parsed": {
+    "intent": "add_decoupling",
+    "value": "100nF",
+    "between": [
+      "VCC",
+      "GND"
+    ],
+    "near": "U1",
+    "designator": null,
+    "package": "0603"
+  },
+  "parsed_request": {
+    "intent": "add_decoupling",
+    "target": null,
+    "value": "100nF",
+    "lcsc": null,
+    "query": null,
+    "package": "0603",
+    "between": [
+      "VCC",
+      "GND"
+    ],
+    "near": "U1",
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "llm:dashscope:qwen-plus"
+  },
+  "usage": {
+    "prompt_tokens": 443,
+    "total_tokens": 484,
+    "completion_tokens": 41,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    }
+  }
+}

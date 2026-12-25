@@ -1,0 +1,45 @@
+{
+  "tested_at": "2026-12-26T01:09:14+0800",
+  "text": "把 R2 从 10kΩ 改为 4.7kΩ",
+  "provider": {
+    "name": "dashscope",
+    "label": "阿里云百炼 DashScope (通义千问)",
+    "base_url": "https://<你的百炼工作空间>.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen-plus",
+    "api_key_env": "SECOND_API_KEY",
+    "api_key_set": true,
+    "auth_style": "openai"
+  },
+  "accepted": true,
+  "used_llm": true,
+  "latency_sec": 0.87,
+  "error": null,
+  "raw_response": "{\"intent\":\"set_value\",\"target\":\"R2\",\"value\":\"4.7kΩ\"}",
+  "parsed": {
+    "intent": "set_value",
+    "target": "R2",
+    "value": "4.7kΩ"
+  },
+  "parsed_request": {
+    "intent": "set_value",
+    "target": "R2",
+    "value": "4.7kΩ",
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "llm:dashscope:qwen-plus"
+  },
+  "usage": {
+    "prompt_tokens": 432,
+    "total_tokens": 451,
+    "completion_tokens": 19,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

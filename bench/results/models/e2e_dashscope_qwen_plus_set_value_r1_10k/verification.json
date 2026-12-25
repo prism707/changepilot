@@ -1,0 +1,383 @@
+{
+  "passed": true,
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "target_effect",
+      "name": "目标变更效果（读回）",
+      "passed": true,
+      "detail": {
+        "designator": "R1",
+        "strategy": "bom_alternate (symbol/footprint/pin-map fixed)",
+        "before_value": "4.7kΩ",
+        "after_value": "10kΩ",
+        "expected_value": "10kΩ",
+        "identity_unchanged": true,
+        "before_identity": {
+          "designator": "R1",
+          "unique_id": "gge1",
+          "page": "Schematic1/P1",
+          "footprint": "R0201",
+          "device": "CR0201-FW-4701GLF",
+          "symbol": "cb60ec396d334cce",
+          "pins": {
+            "1": "GND",
+            "2": "VCC"
+          }
+        },
+        "after_identity": {
+          "designator": "R1",
+          "unique_id": "gge1",
+          "page": "Schematic1/P1",
+          "footprint": "R0201",
+          "device": "CR0201-FW-4701GLF",
+          "symbol": "cb60ec396d334cce",
+          "pins": {
+            "1": "GND",
+            "2": "VCC"
+          }
+        },
+        "value_matches": true,
+        "property_mismatches": [],
+        "checked_properties": 23,
+        "after_bom_identity": {
+          "LCSC Part Name": "10kΩ ±1%",
+          "Supplier Part": "C144833",
+          "Manufacturer": "YAGEO(国巨)",
+          "Manufacturer Part": "AC0201FR-0710KL",
+          "Supplier Footprint": "0201",
+          "Value": "10kΩ"
+        }
+      }
+    },
+    {
+      "id": "net_topology",
+      "name": "非目标网络等价性 / 目标网络精确增量",
+      "passed": true,
+      "detail": {
+        "baseline_nets": 2,
+        "after_nets": 2,
+        "target_nets": [
+          "GND",
+          "VCC"
+        ],
+        "collateral_nets": [],
+        "baseline_pin_count": 24,
+        "after_pin_count": 24,
+        "allowed_removed_pins": [],
+        "allowed_added_pins": [],
+        "lost_pins": [],
+        "gained_pins": [],
+        "unexplained_lost_pins": [],
+        "unexplained_gained_pins": [],
+        "new_pins_outside_target_nets": [],
+        "net_mutations": [],
+        "collateral_net_mutations": 0,
+        "target_net_mutations": 0
+      }
+    },
+    {
+      "id": "constraint_locks",
+      "name": "constraints.lock.yaml 约束锁",
+      "passed": true,
+      "detail": {
+        "lock_count": 0,
+        "passed": true,
+        "results": []
+      }
+    },
+    {
+      "id": "erc_clean",
+      "name": "ERC 复验：无新增错误或警告",
+      "passed": true,
+      "detail": {
+        "before_total": 0,
+        "after_total": 0,
+        "new": [],
+        "removed": []
+      }
+    },
+    {
+      "id": "pcb_drc_delta",
+      "name": "PCB DRC 增量复验（对标基线，不伪造 0 违规）",
+      "passed": true,
+      "detail": {
+        "before_total": 0,
+        "after_total": 0,
+        "before_by_rule": {},
+        "after_by_rule": {},
+        "baseline_state": "passed",
+        "after_state": "passed",
+        "allowed_rule": "none",
+        "comparison_mode": "per_object_key",
+        "new_forbidden": [],
+        "new_allowed": [],
+        "removed": [],
+        "passed": true
+      }
+    },
+    {
+      "id": "file_format_valid",
+      "name": "官方 format validate（lenient）改版文件相对基线无新增 error",
+      "passed": true,
+      "detail": {
+        "changed_source_files": [
+          "pcb/PCB1.epcb2",
+          "sch/Schematic1/P1.esch2"
+        ],
+        "rows": [
+          {
+            "file": "pcb/PCB1.epcb2",
+            "baseline": {
+              "ok": true,
+              "errors": 0,
+              "warnings": 5,
+              "error_codes": [],
+              "warning_codes": [
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": []
+            },
+            "after": {
+              "ok": true,
+              "errors": 0,
+              "warnings": 5,
+              "error_codes": [],
+              "warning_codes": [
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": []
+            },
+            "new_error_codes": [],
+            "passed": true
+          },
+          {
+            "file": "sch/Schematic1/P1.esch2",
+            "baseline": {
+              "ok": false,
+              "errors": 1,
+              "warnings": 1,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
+              "warning_codes": [
+                "COMPANION_MISSING"
+              ],
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                }
+              ]
+            },
+            "after": {
+              "ok": false,
+              "errors": 1,
+              "warnings": 1,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
+              "warning_codes": [
+                "COMPANION_MISSING"
+              ],
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                }
+              ]
+            },
+            "new_error_codes": [],
+            "passed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "on_disk_change",
+      "name": "工程文件确有落盘修改",
+      "passed": true,
+      "detail": {
+        "added": [],
+        "removed": [],
+        "modified": [
+          "eprj3-example.eprj3",
+          "pcb/PCB1.epcb2",
+          "sch/Schematic1/P1.esch2"
+        ],
+        "unchanged_count": 10
+      }
+    }
+  ],
+  "details": {
+    "target_effect": {
+      "designator": "R1",
+      "strategy": "bom_alternate (symbol/footprint/pin-map fixed)",
+      "before_value": "4.7kΩ",
+      "after_value": "10kΩ",
+      "expected_value": "10kΩ",
+      "identity_unchanged": true,
+      "before_identity": {
+        "designator": "R1",
+        "unique_id": "gge1",
+        "page": "Schematic1/P1",
+        "footprint": "R0201",
+        "device": "CR0201-FW-4701GLF",
+        "symbol": "cb60ec396d334cce",
+        "pins": {
+          "1": "GND",
+          "2": "VCC"
+        }
+      },
+      "after_identity": {
+        "designator": "R1",
+        "unique_id": "gge1",
+        "page": "Schematic1/P1",
+        "footprint": "R0201",
+        "device": "CR0201-FW-4701GLF",
+        "symbol": "cb60ec396d334cce",
+        "pins": {
+          "1": "GND",
+          "2": "VCC"
+        }
+      },
+      "value_matches": true,
+      "property_mismatches": [],
+      "checked_properties": 23,
+      "after_bom_identity": {
+        "LCSC Part Name": "10kΩ ±1%",
+        "Supplier Part": "C144833",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "AC0201FR-0710KL",
+        "Supplier Footprint": "0201",
+        "Value": "10kΩ"
+      }
+    },
+    "net_topology": {
+      "baseline_nets": 2,
+      "after_nets": 2,
+      "target_nets": [
+        "GND",
+        "VCC"
+      ],
+      "collateral_nets": [],
+      "baseline_pin_count": 24,
+      "after_pin_count": 24,
+      "allowed_removed_pins": [],
+      "allowed_added_pins": [],
+      "lost_pins": [],
+      "gained_pins": [],
+      "unexplained_lost_pins": [],
+      "unexplained_gained_pins": [],
+      "new_pins_outside_target_nets": [],
+      "net_mutations": [],
+      "collateral_net_mutations": 0,
+      "target_net_mutations": 0
+    },
+    "locks": [],
+    "erc_delta": {
+      "before_count": 0,
+      "after_count": 0,
+      "new": [],
+      "removed": [],
+      "unchanged": 0
+    },
+    "pcb_drc_delta": {
+      "before_total": 0,
+      "after_total": 0,
+      "before_by_rule": {},
+      "after_by_rule": {},
+      "baseline_state": "passed",
+      "after_state": "passed",
+      "allowed_rule": "none",
+      "comparison_mode": "per_object_key",
+      "new_forbidden": [],
+      "new_allowed": [],
+      "removed": [],
+      "passed": true
+    },
+    "format": {
+      "rows": [
+        {
+          "file": "pcb/PCB1.epcb2",
+          "baseline": {
+            "ok": true,
+            "errors": 0,
+            "warnings": 5,
+            "error_codes": [],
+            "warning_codes": [
+              "SCHEMA_REQUIRED"
+            ],
+            "error_samples": []
+          },
+          "after": {
+            "ok": true,
+            "errors": 0,
+            "warnings": 5,
+            "error_codes": [],
+            "warning_codes": [
+              "SCHEMA_REQUIRED"
+            ],
+            "error_samples": []
+          },
+          "new_error_codes": [],
+          "passed": true
+        },
+        {
+          "file": "sch/Schematic1/P1.esch2",
+          "baseline": {
+            "ok": false,
+            "errors": 1,
+            "warnings": 1,
+            "error_codes": [
+              "REF_DANGLING"
+            ],
+            "warning_codes": [
+              "COMPANION_MISSING"
+            ],
+            "error_samples": [
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+              }
+            ]
+          },
+          "after": {
+            "ok": false,
+            "errors": 1,
+            "warnings": 1,
+            "error_codes": [
+              "REF_DANGLING"
+            ],
+            "warning_codes": [
+              "COMPANION_MISSING"
+            ],
+            "error_samples": [
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+              }
+            ]
+          },
+          "new_error_codes": [],
+          "passed": true
+        }
+      ]
+    }
+  },
+  "manifest_diff": {
+    "added": [],
+    "removed": [],
+    "modified": [
+      "eprj3-example.eprj3",
+      "pcb/PCB1.epcb2",
+      "sch/Schematic1/P1.esch2"
+    ],
+    "unchanged_count": 10
+  },
+  "verdict": "APPLIED"
+}

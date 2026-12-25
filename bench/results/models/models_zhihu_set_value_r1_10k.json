@@ -1,0 +1,38 @@
+{
+  "tested_at": "2026-12-26T01:05:18+0800",
+  "text": "把 R1 改成 10kΩ",
+  "provider": {
+    "name": "zhihu",
+    "label": "知乎直答",
+    "base_url": "https://developer.zhihu.com/v1",
+    "model": "zhida-fast-1p5",
+    "api_key_env": "ZHIHU_ACCESS_SECRET",
+    "api_key_set": true,
+    "auth_style": "zhihu"
+  },
+  "accepted": true,
+  "used_llm": true,
+  "latency_sec": 1.81,
+  "error": null,
+  "raw_response": "{\"intent\":\"set_value\",\"target\":\"R1\",\"value\":\"10kΩ\"}",
+  "parsed": {
+    "intent": "set_value",
+    "target": "R1",
+    "value": "10kΩ"
+  },
+  "parsed_request": {
+    "intent": "set_value",
+    "target": "R1",
+    "value": "10kΩ",
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "llm:zhihu:zhida-fast-1p5"
+  },
+  "usage": {}
+}

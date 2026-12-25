@@ -1,0 +1,319 @@
+{
+  "status": "applied",
+  "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\models\\e2e_zhihu_zhida_fast_1p5_set_value_r1_10k",
+  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\.tmp\\e2e_zhihu\\eprj3-example\\eprj3-example.eprj3",
+  "request": {
+    "intent": "set_value",
+    "target": "R1",
+    "value": "10kΩ",
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "llm:zhihu:zhida-fast-1p5"
+  },
+  "llm_info": {
+    "provider": "zhihu",
+    "label": "知乎直答",
+    "model": "zhida-fast-1p5",
+    "base_url": "https://developer.zhihu.com/v1",
+    "used_llm": true,
+    "accepted": true,
+    "latency_sec": 1.79,
+    "raw_response": "{\"intent\":\"set_value\",\"target\":\"R1\",\"value\":\"10kΩ\"}",
+    "parsed": {
+      "intent": "set_value",
+      "target": "R1",
+      "value": "10kΩ"
+    },
+    "error": null,
+    "response_model": "zhida-fast-1p5",
+    "usage": {},
+    "mode": "llm",
+    "fallback_used": false
+  },
+  "plan_id": "CP-20261226-011217-900b38",
+  "plan": {
+    "plan_id": "CP-20261226-011217-900b38",
+    "status": "ready",
+    "summary": "改值：R1 → 10kΩ",
+    "request": {
+      "intent": "set_value",
+      "target": "R1",
+      "value": "10kΩ",
+      "lcsc": null,
+      "query": null,
+      "package": null,
+      "between": [],
+      "near": null,
+      "designator": null,
+      "page": null,
+      "request_id": null,
+      "notes": "llm:zhihu:zhida-fast-1p5"
+    },
+    "target_components": [
+      "R1"
+    ],
+    "target_nets": [
+      "GND",
+      "VCC"
+    ],
+    "impact": {
+      "device": {
+        "name": "AC0201FR-0710KL",
+        "uuid": "132d75f80d6049718a6025ce39518ec2",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "supplier_id": "C144833",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturer_id": "AC0201FR-0710KL",
+        "value": "10kΩ",
+        "footprint_name": "R0201",
+        "footprint_uuid": "06a23c486b334e92b418046d48fbfed7",
+        "symbol_name": "AC0201FR-0710KL",
+        "symbol_uuid": "34e015355c684866ad1f78055aa507a4",
+        "description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+        "raw": {
+          "uuid": "132d75f80d6049718a6025ce39518ec2",
+          "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电阻",
+            "贴片电阻"
+          ],
+          "name": "AC0201FR-0710KL",
+          "symbol_name": "AC0201FR-0710KL",
+          "symbol_uuid": "34e015355c684866ad1f78055aa507a4",
+          "footprint_name": "R0201",
+          "footprint_uuid": "06a23c486b334e92b418046d48fbfed7",
+          "description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+          "manufacturer": "YAGEO(国巨)",
+          "manufacturer_id": "AC0201FR-0710KL",
+          "supplier": "LCSC",
+          "supplier_id": "C144833",
+          "other_property": {
+            "LCSC Part Name": "10kΩ ±1%",
+            "Supplier Part": "C144833",
+            "Manufacturer": "YAGEO(国巨)",
+            "Manufacturer Part": "AC0201FR-0710KL",
+            "Supplier Footprint": "0201",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "34e015355c684866ad1f78055aa507a4",
+            "Designator": "R?",
+            "Footprint": "06a23c486b334e92b418046d48fbfed7",
+            "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb",
+            "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+            "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+            "Body Length": "-",
+            "Tolerance": "±1%",
+            "Operating Temperature Range": "-55℃~+155℃",
+            "φD": "-",
+            "Temperature Coefficient": "±200ppm/℃",
+            "Body Height": "-",
+            "Body Width": "-",
+            "Overload Voltage (Max)": "25V",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Power(Watts)": "50mW",
+            "Name": "={Value}"
+          },
+          "symbol": {
+            "name": "AC0201FR-0710KL",
+            "uuid": "34e015355c684866ad1f78055aa507a4",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+          }
+        }
+      },
+      "target": "R1",
+      "neighbors": [
+        "C1",
+        "C2",
+        "C3",
+        "L1",
+        "L2",
+        "L3",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "target_nets": [
+        "GND",
+        "VCC"
+      ],
+      "collateral_nets": [],
+      "expected_net_effect": "none (pin→net topology must stay identical)"
+    },
+    "device": {
+      "name": "AC0201FR-0710KL",
+      "uuid": "132d75f80d6049718a6025ce39518ec2",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "supplier_id": "C144833",
+      "manufacturer": "YAGEO(国巨)",
+      "manufacturer_id": "AC0201FR-0710KL",
+      "value": "10kΩ",
+      "footprint_name": "R0201",
+      "footprint_uuid": "06a23c486b334e92b418046d48fbfed7",
+      "symbol_name": "AC0201FR-0710KL",
+      "symbol_uuid": "34e015355c684866ad1f78055aa507a4",
+      "description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+      "raw": {
+        "uuid": "132d75f80d6049718a6025ce39518ec2",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电阻",
+          "贴片电阻"
+        ],
+        "name": "AC0201FR-0710KL",
+        "symbol_name": "AC0201FR-0710KL",
+        "symbol_uuid": "34e015355c684866ad1f78055aa507a4",
+        "footprint_name": "R0201",
+        "footprint_uuid": "06a23c486b334e92b418046d48fbfed7",
+        "description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturer_id": "AC0201FR-0710KL",
+        "supplier": "LCSC",
+        "supplier_id": "C144833",
+        "other_property": {
+          "LCSC Part Name": "10kΩ ±1%",
+          "Supplier Part": "C144833",
+          "Manufacturer": "YAGEO(国巨)",
+          "Manufacturer Part": "AC0201FR-0710KL",
+          "Supplier Footprint": "0201",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "34e015355c684866ad1f78055aa507a4",
+          "Designator": "R?",
+          "Footprint": "06a23c486b334e92b418046d48fbfed7",
+          "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb",
+          "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+          "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+          "Body Length": "-",
+          "Tolerance": "±1%",
+          "Operating Temperature Range": "-55℃~+155℃",
+          "φD": "-",
+          "Temperature Coefficient": "±200ppm/℃",
+          "Body Height": "-",
+          "Body Width": "-",
+          "Overload Voltage (Max)": "25V",
+          "Type": "厚膜电阻",
+          "Value": "10kΩ",
+          "Power(Watts)": "50mW",
+          "Name": "={Value}"
+        },
+        "symbol": {
+          "name": "AC0201FR-0710KL",
+          "uuid": "34e015355c684866ad1f78055aa507a4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    },
+    "actions": [
+      {
+        "type": "set_component_properties",
+        "description": "保持符号/封装/Unique ID 不变，更新 R1 的商业属性为 AC0201FR-0710KL（10kΩ）",
+        "params": {
+          "designator": "R1",
+          "properties_patch": {
+            "LCSC Part Name": "10kΩ ±1%",
+            "Supplier Part": "C144833",
+            "Manufacturer": "YAGEO(国巨)",
+            "Manufacturer Part": "AC0201FR-0710KL",
+            "Supplier Footprint": "0201",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Body Length": "-",
+            "Tolerance": "±1%",
+            "Operating Temperature Range": "-55℃~+155℃",
+            "φD": "-",
+            "Temperature Coefficient": "±200ppm/℃",
+            "Body Height": "-",
+            "Body Width": "-",
+            "Overload Voltage (Max)": "25V",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Power(Watts)": "50mW",
+            "Name": "={Value}",
+            "Description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;"
+          },
+          "expected_value": "10kΩ",
+          "strategy": "bom_alternate"
+        }
+      },
+      {
+        "type": "sync_pcb",
+        "description": "将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线",
+        "params": {
+          "import_changes": true
+        }
+      }
+    ],
+    "blockers": [],
+    "warnings": [
+      "器件库检索词: 10kΩ 0201 resistor"
+    ],
+    "precheck_locks": []
+  },
+  "verification_passed": true,
+  "failed_checks": [],
+  "fault_injection": null,
+  "format_repair": null,
+  "rollback": {
+    "performed": false
+  },
+  "error": null,
+  "timings": {
+    "started_at": "2026-12-26T01:11:44+0800",
+    "baseline_open_probe_sec": 31.94,
+    "plan_sec": 5.44,
+    "apply_sec": 16.57,
+    "after_open_probe_sec": 31.51,
+    "manifest_after_sec": 0.04,
+    "format_delta_sec": 6.11,
+    "verify_sec": 0.0,
+    "total_sec": 91.7
+  },
+  "before_summary": {
+    "project": "/eprj3-example",
+    "pages": 3,
+    "components": 12,
+    "nets": 2,
+    "pcb_components": 12,
+    "erc_total": 0,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
+  },
+  "after_summary": {
+    "project": "/eprj3-example",
+    "pages": 3,
+    "components": 12,
+    "nets": 2,
+    "pcb_components": 12,
+    "erc_total": 0,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
+  },
+  "eco": {
+    "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\models\\e2e_zhihu_zhida_fast_1p5_set_value_r1_10k\\ECO.md",
+    "eco_json": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\models\\e2e_zhihu_zhida_fast_1p5_set_value_r1_10k\\eco.json"
+  }
+}
