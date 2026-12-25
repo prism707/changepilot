@@ -1,0 +1,1057 @@
+{
+  "repaired_at": "2026-12-25T23:41:07+0800",
+  "evidence_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\baseline-repair\\typec-555-breath-led",
+  "project_file": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\fixtures\\typec-555-breath-led\\typec_555_breath_led.eprj3",
+  "elapsed_sec": 121.57,
+  "baseline": {
+    "summary": {
+      "project": "/typec_555_breath_led",
+      "pages": 1,
+      "components": 10,
+      "nets": 8,
+      "pcb_components": 10,
+      "erc_total": 1,
+      "erc_errors": 0,
+      "erc_warnings": 1,
+      "pcb_drc_total": 27,
+      "pcb_drc_by_rule": {
+        "Common:No Connection": 26,
+        "Import Changes:Netlist Error": 1
+      },
+      "pcb_drc_state": "failed"
+    },
+    "erc": [
+      {
+        "rule": "ATTRMATCHCODE",
+        "severity": "warn",
+        "page": "P1",
+        "objects": [
+          "4dae4b9f7c9877b3",
+          "eb1ae846ee83c62c",
+          "43403c2d60b9b9f3",
+          "1596a86dc5291a95",
+          "aaed9a0886e06b0e",
+          "8ed1a0aa3c33d788",
+          "983fbb87acdb4a4b",
+          "622a30ec54eebe12",
+          "81821c6e64aa1fcf",
+          "a0fe25c67b468ddd"
+        ]
+      }
+    ],
+    "pcb_drc": [
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e4"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "57492103ba51e62be1"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "4298eeed923c519ee8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "699b6f3504f08517e8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e1"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "d2f9327f64b04b27e14"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "13f2f01e4754c938e3"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "1de0f43175bc7d3ee14"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "151a83fe4492de2be3"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "57492103ba51e62be2"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "699b6f3504f08517e7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "13f2f01e4754c938e2"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e2"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e6"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "38345b3d522818d0e7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "1de0f43175bc7d3ee15"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "5184ec1b14f26999e8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e3"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "d2f9327f64b04b27e15"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e5"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "4298eeed923c519ee7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "38345b3d522818d0e8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "5184ec1b14f26999e7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "151a83fe4492de2be2"
+        ]
+      },
+      {
+        "rule": "Import Changes",
+        "severity": "Netlist Error",
+        "page": "PCB1",
+        "objects": []
+      }
+    ],
+    "drc_summary": {
+      "erc_total": 1,
+      "erc_errors": 0,
+      "erc_warnings": 1,
+      "pcb_drc_total": 27,
+      "pcb_drc_by_rule": {
+        "Common:No Connection": 26,
+        "Import Changes:Netlist Error": 1
+      },
+      "pcb_drc_state": "failed"
+    },
+    "pcb_components": {
+      "C1": {
+        "primitive_id": "1de0f43175bc7d3e",
+        "x": 860.0,
+        "y": 520.0
+      },
+      "C2": {
+        "primitive_id": "d2f9327f64b04b27",
+        "x": 1180.0,
+        "y": 520.0
+      },
+      "D1": {
+        "primitive_id": "13f2f01e4754c938",
+        "x": 860.0,
+        "y": 240.0
+      },
+      "D2": {
+        "primitive_id": "151a83fe4492de2b",
+        "x": 540.0,
+        "y": 800.0
+      },
+      "J1": {
+        "primitive_id": "57492103ba51e62b",
+        "x": 220.0,
+        "y": 240.0
+      },
+      "R1": {
+        "primitive_id": "699b6f3504f08517",
+        "x": 540.0,
+        "y": 240.0
+      },
+      "R2": {
+        "primitive_id": "4298eeed923c519e",
+        "x": 220.0,
+        "y": 520.0
+      },
+      "R3": {
+        "primitive_id": "38345b3d522818d0",
+        "x": 540.0,
+        "y": 520.0
+      },
+      "R4": {
+        "primitive_id": "5184ec1b14f26999",
+        "x": 220.0,
+        "y": 800.0
+      },
+      "U1": {
+        "primitive_id": "a95eab486f736860",
+        "x": 1180.0,
+        "y": 240.0
+      }
+    }
+  },
+  "cleanup": {
+    "removed": [
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "R1",
+        "parent_id": "eb1ae846ee83c62c",
+        "device": "4240d48ccd329091",
+        "key": "Supplier Part",
+        "old_value": "C23189",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "R1",
+        "parent_id": "eb1ae846ee83c62c",
+        "device": "4240d48ccd329091",
+        "key": "Manufacturer Part",
+        "old_value": "0603WAF5101T5E",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "R2",
+        "parent_id": "aaed9a0886e06b0e",
+        "device": "05cbb7790c398a8b",
+        "key": "Supplier Part",
+        "old_value": "C25804",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "R2",
+        "parent_id": "aaed9a0886e06b0e",
+        "device": "05cbb7790c398a8b",
+        "key": "Manufacturer Part",
+        "old_value": "0603WAF1002T5E",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "R3",
+        "parent_id": "8ed1a0aa3c33d788",
+        "device": "48eb5eb9ca220007",
+        "key": "Supplier Part",
+        "old_value": "C25819",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "R3",
+        "parent_id": "8ed1a0aa3c33d788",
+        "device": "48eb5eb9ca220007",
+        "key": "Manufacturer Part",
+        "old_value": "0603WAF4702T5E",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "R4",
+        "parent_id": "81821c6e64aa1fcf",
+        "device": "715493daa21b2776",
+        "key": "Supplier Part",
+        "old_value": "C23138",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "R4",
+        "parent_id": "81821c6e64aa1fcf",
+        "device": "715493daa21b2776",
+        "key": "Manufacturer Part",
+        "old_value": "0603WAF3300T5E",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "C1",
+        "parent_id": "983fbb87acdb4a4b",
+        "device": "bc719a2e591fc41b",
+        "key": "Supplier Part",
+        "old_value": "C19702",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "C1",
+        "parent_id": "983fbb87acdb4a4b",
+        "device": "bc719a2e591fc41b",
+        "key": "Manufacturer Part",
+        "old_value": "CL10A106KP8NNNC",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "C2",
+        "parent_id": "622a30ec54eebe12",
+        "device": "b5f6234ab4eb549b",
+        "key": "Supplier Part",
+        "old_value": "C14663",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "C2",
+        "parent_id": "622a30ec54eebe12",
+        "device": "b5f6234ab4eb549b",
+        "key": "Manufacturer Part",
+        "old_value": "CC0603KRX7R9BB104",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "D1",
+        "parent_id": "43403c2d60b9b9f3",
+        "device": "41c02ec50ba1e324",
+        "key": "Supplier Part",
+        "old_value": "C72043",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "D1",
+        "parent_id": "43403c2d60b9b9f3",
+        "device": "41c02ec50ba1e324",
+        "key": "Manufacturer Part",
+        "old_value": "KT-0603G",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "D2",
+        "parent_id": "a0fe25c67b468ddd",
+        "device": "5ee4f5aa2f0b7584",
+        "key": "Supplier Part",
+        "old_value": "C72041",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "D2",
+        "parent_id": "a0fe25c67b468ddd",
+        "device": "5ee4f5aa2f0b7584",
+        "key": "Manufacturer Part",
+        "old_value": "KT-0603B",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "U1",
+        "parent_id": "1596a86dc5291a95",
+        "device": "ec18b44a5e866105",
+        "key": "Supplier Part",
+        "old_value": "C46749",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "U1",
+        "parent_id": "1596a86dc5291a95",
+        "device": "ec18b44a5e866105",
+        "key": "Manufacturer Part",
+        "old_value": "NE555DR",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "J1",
+        "parent_id": "4dae4b9f7c9877b3",
+        "device": "a7bd402a1c529bb9",
+        "key": "Supplier Part",
+        "old_value": "C165948",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      },
+      {
+        "schematic_file": "P1.esch2",
+        "designator": "J1",
+        "parent_id": "4dae4b9f7c9877b3",
+        "device": "a7bd402a1c529bb9",
+        "key": "Manufacturer Part",
+        "old_value": "TYPE-C-PWR",
+        "reason": "embedded device library has no supplier metadata; override removed"
+      }
+    ],
+    "removed_count": 20,
+    "changed_files": [
+      "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\fixtures\\typec-555-breath-led\\sch\\Schematic1\\P1.esch2"
+    ]
+  },
+  "after_cleanup": {
+    "summary": {
+      "project": "/typec_555_breath_led",
+      "pages": 1,
+      "components": 10,
+      "nets": 8,
+      "pcb_components": 10,
+      "erc_total": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "pcb_drc_total": 27,
+      "pcb_drc_by_rule": {
+        "Common:No Connection": 26,
+        "Import Changes:Netlist Error": 1
+      },
+      "pcb_drc_state": "failed"
+    },
+    "erc": [],
+    "pcb_drc": [
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e4"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "57492103ba51e62be1"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "4298eeed923c519ee8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "699b6f3504f08517e8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e1"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "d2f9327f64b04b27e14"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "13f2f01e4754c938e3"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "1de0f43175bc7d3ee14"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "151a83fe4492de2be3"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "57492103ba51e62be2"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "699b6f3504f08517e7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "13f2f01e4754c938e2"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e2"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e6"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "38345b3d522818d0e7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "1de0f43175bc7d3ee15"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "5184ec1b14f26999e8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e3"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "d2f9327f64b04b27e15"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e5"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "4298eeed923c519ee7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "38345b3d522818d0e8"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "a95eab486f736860e7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "5184ec1b14f26999e7"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "151a83fe4492de2be2"
+        ]
+      },
+      {
+        "rule": "Import Changes",
+        "severity": "Netlist Error",
+        "page": "PCB1",
+        "objects": []
+      }
+    ],
+    "drc_summary": {
+      "erc_total": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "pcb_drc_total": 27,
+      "pcb_drc_by_rule": {
+        "Common:No Connection": 26,
+        "Import Changes:Netlist Error": 1
+      },
+      "pcb_drc_state": "failed"
+    },
+    "pcb_components": {
+      "C1": {
+        "primitive_id": "1de0f43175bc7d3e",
+        "x": 860.0,
+        "y": 520.0
+      },
+      "C2": {
+        "primitive_id": "d2f9327f64b04b27",
+        "x": 1180.0,
+        "y": 520.0
+      },
+      "D1": {
+        "primitive_id": "13f2f01e4754c938",
+        "x": 860.0,
+        "y": 240.0
+      },
+      "D2": {
+        "primitive_id": "151a83fe4492de2b",
+        "x": 540.0,
+        "y": 800.0
+      },
+      "J1": {
+        "primitive_id": "57492103ba51e62b",
+        "x": 220.0,
+        "y": 240.0
+      },
+      "R1": {
+        "primitive_id": "699b6f3504f08517",
+        "x": 540.0,
+        "y": 240.0
+      },
+      "R2": {
+        "primitive_id": "4298eeed923c519e",
+        "x": 220.0,
+        "y": 520.0
+      },
+      "R3": {
+        "primitive_id": "38345b3d522818d0",
+        "x": 540.0,
+        "y": 520.0
+      },
+      "R4": {
+        "primitive_id": "5184ec1b14f26999",
+        "x": 220.0,
+        "y": 800.0
+      },
+      "U1": {
+        "primitive_id": "a95eab486f736860",
+        "x": 1180.0,
+        "y": 240.0
+      }
+    }
+  },
+  "autoroute": {
+    "import_result": true,
+    "autoroute": {
+      "job_id": "fe-auto-my35q9v9-lmy46q",
+      "status": {
+        "jobId": "fe-auto-my35q9v9-lmy46q",
+        "state": "completed",
+        "progress": 100,
+        "partial": false
+      },
+      "elapsed_ms": 3785,
+      "log": {
+        "logs": [
+          {
+            "at": 1798213231989,
+            "level": "info",
+            "message": "读取板模型 2%"
+          },
+          {
+            "at": 1798213232035,
+            "level": "info",
+            "message": "板模型就绪：2 层、26 焊盘、8 网络"
+          },
+          {
+            "at": 1798213232035,
+            "level": "info",
+            "message": "布线计算 10%"
+          },
+          {
+            "at": 1798213232069,
+            "level": "info",
+            "message": "布线计算 20%"
+          },
+          {
+            "at": 1798213232554,
+            "level": "info",
+            "message": "   0.1 grid 819 x 514 pitch 1.9685 routing layers 1,2 nets 8 pairs 0 width tiers 10"
+          },
+          {
+            "at": 1798213232554,
+            "level": "info",
+            "message": "   0.1 auto-cal: mm->mil clr 5.9843/5.9843 neck 10 via 24.0158/12.0078 minPadGap 26.0 "
+          },
+          {
+            "at": 1798213232554,
+            "level": "info",
+            "message": "   0.1 existing copper kept: wires 0 skipped 0"
+          },
+          {
+            "at": 1798213232554,
+            "level": "info",
+            "message": "   0.1 sealed precheck: none (4ms)"
+          },
+          {
+            "at": 1798213232554,
+            "level": "info",
+            "message": "   0.1 thermal pad vias 0 reserved pin escapes 8"
+          },
+          {
+            "at": 1798213232554,
+            "level": "info",
+            "message": "   0.1 decoupling: bound 0 failed "
+          },
+          {
+            "at": 1798213232554,
+            "level": "info",
+            "message": "   0.1 local nets 0 failed "
+          },
+          {
+            "at": 1798213232554,
+            "level": "info",
+            "message": "   0.1 pairs done, edges 0 failed 0 pair states 0"
+          },
+          {
+            "at": 1798213232554,
+            "level": "info",
+            "message": "   0.5 net round 0 open -"
+          },
+          {
+            "at": 1798213232555,
+            "level": "info",
+            "message": "   0.5 segs 117 vias 10 len 8021 violations 0 open - planeOpen - expanded 607769 -> routes.json"
+          },
+          {
+            "at": 1798213232556,
+            "level": "info",
+            "message": "布线算法已在 Worker 内完成，耗时 520ms"
+          },
+          {
+            "at": 1798213232556,
+            "level": "info",
+            "message": "布线完成，共 10 条过程日志"
+          },
+          {
+            "at": 1798213232556,
+            "level": "info",
+            "message": "几何清洗 88%"
+          },
+          {
+            "at": 1798213232575,
+            "level": "info",
+            "message": "几何清洗：折叠极短段 1，合并共线段 26"
+          },
+          {
+            "at": 1798213232596,
+            "level": "info",
+            "message": "写回画布 92%"
+          },
+          {
+            "at": 1798213232597,
+            "level": "info",
+            "message": "写回-createVias 93%"
+          },
+          {
+            "at": 1798213232607,
+            "level": "info",
+            "message": "写回-createVias 93%"
+          },
+          {
+            "at": 1798213232676,
+            "level": "info",
+            "message": "写回-createLines 96%"
+          },
+          {
+            "at": 1798213232685,
+            "level": "info",
+            "message": "写回-createLines 96%"
+          },
+          {
+            "at": 1798213233061,
+            "level": "info",
+            "message": "写回-createLines 97%"
+          },
+          {
+            "at": 1798213233459,
+            "level": "info",
+            "message": "写回-pour 99%"
+          },
+          {
+            "at": 1798213233460,
+            "level": "info",
+            "message": "写回-done 100%"
+          },
+          {
+            "at": 1798213233485,
+            "level": "info",
+            "message": "已写回：过孔 10、导线 85、新建铺铜 0、重建铺铜 0"
+          },
+          {
+            "at": 1798213233485,
+            "level": "info",
+            "message": "极速引擎布线完成"
+          }
+        ],
+        "result": null,
+        "progress": {
+          "progress": 1
+        }
+      },
+      "drc_after": {
+        "state": "passed",
+        "total": 0,
+        "by": {}
+      },
+      "saved": true
+    }
+  },
+  "final": {
+    "summary": {
+      "project": "/typec_555_breath_led",
+      "pages": 1,
+      "components": 10,
+      "nets": 8,
+      "pcb_components": 10,
+      "erc_total": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "pcb_drc_total": 0,
+      "pcb_drc_by_rule": {},
+      "pcb_drc_state": "passed"
+    },
+    "erc": [],
+    "pcb_drc": [],
+    "drc_summary": {
+      "erc_total": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "pcb_drc_total": 0,
+      "pcb_drc_by_rule": {},
+      "pcb_drc_state": "passed"
+    },
+    "pcb_components": {
+      "C1": {
+        "primitive_id": "21652bee5f289956",
+        "x": 860.0,
+        "y": 520.0
+      },
+      "C2": {
+        "primitive_id": "39f0b18d809a4bd5",
+        "x": 1180.0,
+        "y": 520.0
+      },
+      "D1": {
+        "primitive_id": "7629ae5cfbcd9c3e",
+        "x": 860.0,
+        "y": 240.0
+      },
+      "D2": {
+        "primitive_id": "a160f06caea03692",
+        "x": 540.0,
+        "y": 800.0
+      },
+      "J1": {
+        "primitive_id": "2b8dfba74cc76d3a",
+        "x": 220.0,
+        "y": 240.0
+      },
+      "R1": {
+        "primitive_id": "2aa7998ce221f5fe",
+        "x": 540.0,
+        "y": 240.0
+      },
+      "R2": {
+        "primitive_id": "b0e8f09343b85ec2",
+        "x": 220.0,
+        "y": 520.0
+      },
+      "R3": {
+        "primitive_id": "a5e30ed7447000d3",
+        "x": 540.0,
+        "y": 520.0
+      },
+      "R4": {
+        "primitive_id": "7a5c8e8b64141802",
+        "x": 220.0,
+        "y": 800.0
+      },
+      "U1": {
+        "primitive_id": "49825337087566cf",
+        "x": 1180.0,
+        "y": 240.0
+      }
+    }
+  },
+  "final_zero": {
+    "erc": true,
+    "pcb_drc": true,
+    "pcb_drc_state": "passed"
+  }
+}

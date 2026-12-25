@@ -1,13 +1,36 @@
 {
   "pcb/PCB1.epcb2": {
-    "ok": true,
-    "errors": 0,
-    "warnings": 50,
-    "error_codes": [],
+    "ok": false,
+    "errors": 30,
+    "warnings": 20,
+    "error_codes": [
+      "REF_DANGLING"
+    ],
     "warning_codes": [
       "SCHEMA_REQUIRED"
     ],
-    "error_samples": []
+    "error_samples": [
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+      },
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "ATTR.parentId 指向的图元 \"4298eeed923c519e\" 不存在"
+      }
+    ]
   },
   "sch/Schematic1/P1.esch2": {
     "ok": false,

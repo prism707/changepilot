@@ -1,7 +1,7 @@
 {
   "eprj3-example.eprj3": {
     "size": 3246,
-    "sha256": "e8be57cc91d25603cf73cb8a71025309549a9904e669df9502adcd33ed44185e"
+    "sha256": "e23bc31d2687574be3dad3d8b893ac92766d48211aceeac55b29810c1ccac27e"
   },
   "eprj3-intro.md": {
     "size": 5975,
@@ -12,12 +12,12 @@
     "sha256": "11e2927b0db1549ff1932fd4190945c54d0037ef8eaf79d4f3f4b636bf10d120"
   },
   "pcb/PCB1.epcb2": {
-    "size": 132020,
-    "sha256": "1677ee414708664f24042834c198720596552db914db84eb6ede23cc14b973b2"
+    "size": 150316,
+    "sha256": "da4b3bd3023854cb50c60d577eca9dd7bdcefec5a82238430135eb1a3f7c233a"
   },
   "sch/Schematic1/P1.esch2": {
     "size": 163176,
-    "sha256": "d74f6322ee6eb77557b645a935cdbecc4d1f04bfb573c4a1f549159ae46ab7e8"
+    "sha256": "4bdfd649a3ea9d61669fa960e0618b67a79bcc5457528dd207e42f7aaf3f7dd7"
   },
   "sch/Schematic1/P2.esch2": {
     "size": 148089,

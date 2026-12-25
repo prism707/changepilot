@@ -1,7 +1,7 @@
 {
   "status": "applied",
   "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-add-decoupling-c3-u1",
-  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261225-224142\\real-add-decoupling-c3-u1\\typec_555_breath_led.eprj3",
+  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261226-002527\\real-add-decoupling-c3-u1\\typec_555_breath_led.eprj3",
   "request": {
     "intent": "add_decoupling",
     "target": null,
@@ -27,9 +27,9 @@
     "model": null,
     "error": null
   },
-  "plan_id": "CP-20261225-224308-e01a36",
+  "plan_id": "CP-20261226-002741-e01a36",
   "plan": {
-    "plan_id": "CP-20261225-224308-e01a36",
+    "plan_id": "CP-20261226-002741-e01a36",
     "status": "ready",
     "summary": "新增去耦电容：C3 → 100nF",
     "request": {
@@ -170,7 +170,7 @@
     "blockers": [],
     "warnings": [
       "器件库检索词: 100nF 0603 capacitor",
-      "新增去耦电容会进入原理图与 PCB 封装层；自动流程只做近目标摆放，不自动拉铜/打孔。若基线板已布线，新增网络需要工程师补布线/扇出，DRC 中相应 No Connection 会如实列入验收。"
+      "新增去耦电容会进入原理图与 PCB 封装层；放置完成后由嘉立创 EDA 官方自动布线（autoRouting）补齐新网络连线，并以回读 DRC 结果为准。"
     ],
     "precheck_locks": []
   },
@@ -454,15 +454,15 @@
   },
   "error": null,
   "timings": {
-    "started_at": "2026-12-25T22:42:45+0800",
-    "baseline_open_probe_sec": 23.39,
-    "plan_sec": 5.54,
-    "apply_sec": 60.79,
-    "after_open_probe_sec": 28.21,
+    "started_at": "2026-12-26T00:27:08+0800",
+    "baseline_open_probe_sec": 33.17,
+    "plan_sec": 5.59,
+    "apply_sec": 64.29,
+    "after_open_probe_sec": 30.62,
     "manifest_after_sec": 0.02,
-    "format_delta_sec": 6.67,
-    "verify_sec": 0.01,
-    "total_sec": 124.66
+    "format_delta_sec": 5.66,
+    "verify_sec": 0.0,
+    "total_sec": 139.44
   },
   "before_summary": {
     "project": "/typec_555_breath_led",
@@ -470,15 +470,12 @@
     "components": 10,
     "nets": 8,
     "pcb_components": 10,
-    "erc_total": 1,
+    "erc_total": 0,
     "erc_errors": 0,
-    "erc_warnings": 1,
-    "pcb_drc_total": 27,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 26,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "erc_warnings": 0,
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "after_summary": {
     "project": "/typec_555_breath_led",
@@ -486,14 +483,12 @@
     "components": 11,
     "nets": 8,
     "pcb_components": 11,
-    "erc_total": 1,
+    "erc_total": 0,
     "erc_errors": 0,
-    "erc_warnings": 1,
-    "pcb_drc_total": 27,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 27
-    },
-    "pcb_drc_state": "failed"
+    "erc_warnings": 0,
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "eco": {
     "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-add-decoupling-c3-u1\\ECO.md",

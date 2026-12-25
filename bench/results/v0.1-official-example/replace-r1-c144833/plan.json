@@ -1,5 +1,5 @@
 {
-  "plan_id": "CP-20261225-223319-1f4008",
+  "plan_id": "CP-20261226-003248-1f4008",
   "status": "ready",
   "summary": "兼容替代料：R1 → AC0201FR-0710KL",
   "request": {
@@ -145,6 +145,13 @@
         },
         "expected_value": "10kΩ",
         "strategy": "bom_alternate"
+      }
+    },
+    {
+      "type": "sync_pcb",
+      "description": "将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线",
+      "params": {
+        "import_changes": true
       }
     }
   ],

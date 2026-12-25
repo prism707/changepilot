@@ -74,43 +74,17 @@
       "name": "PCB DRC 增量复验（对标基线，不伪造 0 违规）",
       "passed": true,
       "detail": {
-        "before_total": 15,
-        "after_total": 13,
-        "before_by_rule": {
-          "Common:No Connection": 14,
-          "Import Changes:Netlist Error": 1
-        },
-        "after_by_rule": {
-          "Common:No Connection": 13
-        },
-        "baseline_state": "failed",
-        "after_state": "failed",
+        "before_total": 0,
+        "after_total": 0,
+        "before_by_rule": {},
+        "after_by_rule": {},
+        "baseline_state": "passed",
+        "after_state": "passed",
         "allowed_rule": "none",
         "comparison_mode": "per_object_key",
         "new_forbidden": [],
         "new_allowed": [],
-        "removed": [
-          {
-            "domain": "pcb_drc",
-            "rule": "Common",
-            "severity": "No Connection",
-            "objects": [
-              "b87243e1ff41c974e10"
-            ],
-            "key": "pcb_drc|Common|No Connection|b87243e1ff41c974e10",
-            "page": "PCB1",
-            "explanation": "Common"
-          },
-          {
-            "domain": "pcb_drc",
-            "rule": "Import Changes",
-            "severity": "Netlist Error",
-            "objects": [],
-            "key": "pcb_drc|Import Changes|Netlist Error|",
-            "page": "PCB1",
-            "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference."
-          }
-        ],
+        "removed": [],
         "passed": true
       }
     },
@@ -255,43 +229,17 @@
       "unchanged": 0
     },
     "pcb_drc_delta": {
-      "before_total": 15,
-      "after_total": 13,
-      "before_by_rule": {
-        "Common:No Connection": 14,
-        "Import Changes:Netlist Error": 1
-      },
-      "after_by_rule": {
-        "Common:No Connection": 13
-      },
-      "baseline_state": "failed",
-      "after_state": "failed",
+      "before_total": 0,
+      "after_total": 0,
+      "before_by_rule": {},
+      "after_by_rule": {},
+      "baseline_state": "passed",
+      "after_state": "passed",
       "allowed_rule": "none",
       "comparison_mode": "per_object_key",
       "new_forbidden": [],
       "new_allowed": [],
-      "removed": [
-        {
-          "domain": "pcb_drc",
-          "rule": "Common",
-          "severity": "No Connection",
-          "objects": [
-            "b87243e1ff41c974e10"
-          ],
-          "key": "pcb_drc|Common|No Connection|b87243e1ff41c974e10",
-          "page": "PCB1",
-          "explanation": "Common"
-        },
-        {
-          "domain": "pcb_drc",
-          "rule": "Import Changes",
-          "severity": "Netlist Error",
-          "objects": [],
-          "key": "pcb_drc|Import Changes|Netlist Error|",
-          "page": "PCB1",
-          "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference."
-        }
-      ],
+      "removed": [],
       "passed": true
     },
     "format": {

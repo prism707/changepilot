@@ -1,0 +1,483 @@
+{
+  "repaired_at": "2026-12-25T23:39:00+0800",
+  "evidence_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\baseline-repair\\eprj3-example",
+  "project_file": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\fixtures\\eprj3-example\\eprj3-example.eprj3",
+  "elapsed_sec": 99.2,
+  "baseline": {
+    "summary": {
+      "project": "/eprj3-example",
+      "pages": 3,
+      "components": 12,
+      "nets": 2,
+      "pcb_components": 12,
+      "erc_total": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "pcb_drc_total": 15,
+      "pcb_drc_by_rule": {
+        "Common:No Connection": 14,
+        "Import Changes:Netlist Error": 1
+      },
+      "pcb_drc_state": "failed"
+    },
+    "erc": [],
+    "pcb_drc": [
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "c42686f7d377f1cce13"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "af904f310668056ee16"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "c38c215abc7bd2bee12"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "c42686f7d377f1cce12"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "af904f310668056ee15"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "5ccf9b954d8c22d0e15"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "2951ee6307d3110be10"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "afaebda3f1ead7bce12"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "22fe37b4a551c097e12"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "0135d3aac1cad663e12"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "1027f2d2d08df65fe12"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "28ce0dbf19655c97e15"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "380bc0c935130ad2e10"
+        ]
+      },
+      {
+        "rule": "Common",
+        "severity": "No Connection",
+        "page": "PCB1",
+        "objects": [
+          "b87243e1ff41c974e10"
+        ]
+      },
+      {
+        "rule": "Import Changes",
+        "severity": "Netlist Error",
+        "page": "PCB1",
+        "objects": []
+      }
+    ],
+    "drc_summary": {
+      "erc_total": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "pcb_drc_total": 15,
+      "pcb_drc_by_rule": {
+        "Common:No Connection": 14,
+        "Import Changes:Netlist Error": 1
+      },
+      "pcb_drc_state": "failed"
+    },
+    "pcb_components": {
+      "C1": {
+        "primitive_id": "af904f310668056e",
+        "x": 288.8892,
+        "y": 267.7908
+      },
+      "C2": {
+        "primitive_id": "5ccf9b954d8c22d0",
+        "x": 442.9138,
+        "y": 118.5128
+      },
+      "C3": {
+        "primitive_id": "28ce0dbf19655c97",
+        "x": 638.2558,
+        "y": 118.5128
+      },
+      "L1": {
+        "primitive_id": "b87243e1ff41c974",
+        "x": 288.8892,
+        "y": 521.7228
+      },
+      "L2": {
+        "primitive_id": "2951ee6307d3110b",
+        "x": 759.5588,
+        "y": 466.11080000000004
+      },
+      "L3": {
+        "primitive_id": "380bc0c935130ad2",
+        "x": 1204.5588,
+        "y": 436.11080000000004
+      },
+      "R1": {
+        "primitive_id": "c38c215abc7bd2be",
+        "x": 288.8892,
+        "y": 108.58779999999999
+      },
+      "R2": {
+        "primitive_id": "c42686f7d377f1cc",
+        "x": 288.8892,
+        "y": 183.22679999999997
+      },
+      "R3": {
+        "primitive_id": "1027f2d2d08df65f",
+        "x": 608.2048,
+        "y": 777.0817999999999
+      },
+      "R4": {
+        "primitive_id": "afaebda3f1ead7bc",
+        "x": 794.9608,
+        "y": 777.0817999999999
+      },
+      "R5": {
+        "primitive_id": "22fe37b4a551c097",
+        "x": 981.7168000000001,
+        "y": 777.0817999999999
+      },
+      "R6": {
+        "primitive_id": "0135d3aac1cad663",
+        "x": 1168.4728,
+        "y": 777.0817999999999
+      }
+    }
+  },
+  "cleanup": {
+    "removed": [],
+    "removed_count": 0,
+    "changed_files": []
+  },
+  "after_cleanup": null,
+  "autoroute": {
+    "import_result": true,
+    "autoroute": {
+      "job_id": "fe-auto-my35nj7c-mg103l",
+      "status": {
+        "jobId": "fe-auto-my35nj7c-mg103l",
+        "state": "completed",
+        "progress": 100,
+        "partial": false
+      },
+      "elapsed_ms": 3761,
+      "log": {
+        "logs": [
+          {
+            "at": 1798213104121,
+            "level": "info",
+            "message": "读取板模型 2%"
+          },
+          {
+            "at": 1798213104148,
+            "level": "info",
+            "message": "板模型就绪：2 层、25 焊盘、2 网络"
+          },
+          {
+            "at": 1798213104148,
+            "level": "info",
+            "message": "布线计算 10%"
+          },
+          {
+            "at": 1798213104181,
+            "level": "info",
+            "message": "布线计算 20%"
+          },
+          {
+            "at": 1798213104475,
+            "level": "info",
+            "message": "   0.0 grid 755 x 483 pitch 1.9685 routing layers 1,2 nets 2 pairs 0 width tiers 5/8.5/10"
+          },
+          {
+            "at": 1798213104475,
+            "level": "info",
+            "message": "   0.0 auto-cal: mm->mil clr 5.9843/5.9843 neck 5 via 20/11.811 minPadGap 7.1 "
+          },
+          {
+            "at": 1798213104475,
+            "level": "info",
+            "message": "   0.0 existing copper kept: wires 1 skipped 0"
+          },
+          {
+            "at": 1798213104475,
+            "level": "info",
+            "message": "   0.1 sealed precheck: none (3ms)"
+          },
+          {
+            "at": 1798213104475,
+            "level": "info",
+            "message": "   0.1 thermal pad vias 0 reserved pin escapes 0"
+          },
+          {
+            "at": 1798213104475,
+            "level": "info",
+            "message": "   0.1 decoupling: bound 0 failed "
+          },
+          {
+            "at": 1798213104475,
+            "level": "info",
+            "message": "   0.1 local nets 0 failed "
+          },
+          {
+            "at": 1798213104475,
+            "level": "info",
+            "message": "   0.1 pairs done, edges 0 failed 0 pair states 0"
+          },
+          {
+            "at": 1798213104475,
+            "level": "info",
+            "message": "   0.3 net round 0 open -"
+          },
+          {
+            "at": 1798213104477,
+            "level": "info",
+            "message": "   0.3 segs 105 vias 2 len 4195 violations 0 open - planeOpen - expanded 150519 -> routes.json"
+          },
+          {
+            "at": 1798213104477,
+            "level": "info",
+            "message": "布线算法已在 Worker 内完成，耗时 328ms"
+          },
+          {
+            "at": 1798213104477,
+            "level": "info",
+            "message": "布线完成，共 10 条过程日志"
+          },
+          {
+            "at": 1798213104477,
+            "level": "info",
+            "message": "几何清洗 88%"
+          },
+          {
+            "at": 1798213104490,
+            "level": "info",
+            "message": "几何清洗：折叠极短段 3，合并共线段 18"
+          },
+          {
+            "at": 1798213104492,
+            "level": "info",
+            "message": "写回画布 92%"
+          },
+          {
+            "at": 1798213104492,
+            "level": "info",
+            "message": "写回-createVias 93%"
+          },
+          {
+            "at": 1798213104532,
+            "level": "info",
+            "message": "写回-createVias 93%"
+          },
+          {
+            "at": 1798213104551,
+            "level": "info",
+            "message": "写回-createLines 96%"
+          },
+          {
+            "at": 1798213104563,
+            "level": "info",
+            "message": "写回-createLines 96%"
+          },
+          {
+            "at": 1798213105159,
+            "level": "info",
+            "message": "写回-createLines 98%"
+          },
+          {
+            "at": 1798213105322,
+            "level": "info",
+            "message": "写回-pour 99%"
+          },
+          {
+            "at": 1798213105697,
+            "level": "info",
+            "message": "写回-done 100%"
+          },
+          {
+            "at": 1798213105713,
+            "level": "info",
+            "message": "已写回：过孔 2、导线 75、新建铺铜 0、重建铺铜 2"
+          },
+          {
+            "at": 1798213105713,
+            "level": "info",
+            "message": "极速引擎布线完成"
+          }
+        ],
+        "result": null,
+        "progress": {
+          "progress": 1
+        }
+      },
+      "drc_after": {
+        "state": "passed",
+        "total": 0,
+        "by": {}
+      },
+      "saved": true
+    }
+  },
+  "final": {
+    "summary": {
+      "project": "/eprj3-example",
+      "pages": 3,
+      "components": 12,
+      "nets": 2,
+      "pcb_components": 12,
+      "erc_total": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "pcb_drc_total": 0,
+      "pcb_drc_by_rule": {},
+      "pcb_drc_state": "passed"
+    },
+    "erc": [],
+    "pcb_drc": [],
+    "drc_summary": {
+      "erc_total": 0,
+      "erc_errors": 0,
+      "erc_warnings": 0,
+      "pcb_drc_total": 0,
+      "pcb_drc_by_rule": {},
+      "pcb_drc_state": "passed"
+    },
+    "pcb_components": {
+      "C1": {
+        "primitive_id": "af904f310668056e",
+        "x": 288.8892,
+        "y": 267.7908
+      },
+      "C2": {
+        "primitive_id": "5ccf9b954d8c22d0",
+        "x": 442.9138,
+        "y": 118.5128
+      },
+      "C3": {
+        "primitive_id": "28ce0dbf19655c97",
+        "x": 638.2558,
+        "y": 118.5128
+      },
+      "L1": {
+        "primitive_id": "b87243e1ff41c974",
+        "x": 288.8892,
+        "y": 521.7228
+      },
+      "L2": {
+        "primitive_id": "2951ee6307d3110b",
+        "x": 759.5588,
+        "y": 466.11080000000004
+      },
+      "L3": {
+        "primitive_id": "380bc0c935130ad2",
+        "x": 1204.5588,
+        "y": 436.11080000000004
+      },
+      "R1": {
+        "primitive_id": "c38c215abc7bd2be",
+        "x": 288.8892,
+        "y": 108.58779999999999
+      },
+      "R2": {
+        "primitive_id": "c42686f7d377f1cc",
+        "x": 288.8892,
+        "y": 183.22679999999997
+      },
+      "R3": {
+        "primitive_id": "1027f2d2d08df65f",
+        "x": 608.2048,
+        "y": 777.0817999999999
+      },
+      "R4": {
+        "primitive_id": "afaebda3f1ead7bc",
+        "x": 794.9608,
+        "y": 777.0817999999999
+      },
+      "R5": {
+        "primitive_id": "22fe37b4a551c097",
+        "x": 981.7168000000001,
+        "y": 777.0817999999999
+      },
+      "R6": {
+        "primitive_id": "0135d3aac1cad663",
+        "x": 1168.4728,
+        "y": 777.0817999999999
+      }
+    }
+  },
+  "final_zero": {
+    "erc": true,
+    "pcb_drc": true,
+    "pcb_drc_state": "passed"
+  }
+}

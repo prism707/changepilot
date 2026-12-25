@@ -369,6 +369,35 @@ def _cmd_models(args: argparse.Namespace) -> int:
     return 0 if info.get("accepted") else 1
 
 
+def _cmd_repair_baseline(args: argparse.Namespace) -> int:
+    from .baseline_repair import repair_baseline
+
+    report = repair_baseline(
+        args.project,
+        run_dir=args.out,
+        route=not args.no_route,
+        cleanup_supplier=not args.keep_supplier,
+    )
+    if args.json:
+        _out_json(report)
+    else:
+        b = report["baseline"]["drc_summary"]
+        f = report["final"]["drc_summary"]
+        print(f"修复工程: {report['project_file']}")
+        print(
+            f"ERC: {b.get('erc_total')} → {f.get('erc_total')} | "
+            f"PCB DRC: {b.get('pcb_drc_total')} → {f.get('pcb_drc_total')} | "
+            f"state={f.get('pcb_drc_state')}"
+        )
+        print(f"清除组件 Supplier Part / Manufacturer Part 覆写: {report['cleanup'].get('removed_count', 0)} 条")
+        print(f"证据目录: {report.get('evidence_dir')}")
+        print(
+            "结果: "
+            + ("PASS（ERC=0 且 PCB DRC=0）" if all(report["final_zero"].values()) else "CHECK")
+        )
+    return 0 if all(report["final_zero"].values()) else 1
+
+
 def _cmd_bench(args: argparse.Namespace) -> int:
     if args.bench_action == "list":
         suite = load_cases(args.cases)
@@ -472,6 +501,14 @@ def build_parser() -> argparse.ArgumentParser:
     mp.add_argument("--out", default=None)
     mp.add_argument("--json", action="store_true")
     mp.set_defaults(func=_cmd_models)
+
+    sp = sub.add_parser("repair-baseline", help="修复工程基线：清除伪供应商覆写、同步网表并用官方自动布线清零 PCB DRC")
+    sp.add_argument("project", help="工程目录或 .eprj3 文件（原地修复）")
+    sp.add_argument("--out", default=None, help="证据输出目录（默认 bench/results/baseline-repair/<stem>）")
+    sp.add_argument("--no-route", action="store_true", help="只做 ERC 属性清理与网表同步，不自动布线")
+    sp.add_argument("--keep-supplier", action="store_true", help="不清除组件级 Supplier Part / Manufacturer Part 覆写")
+    sp.add_argument("--json", action="store_true")
+    sp.set_defaults(func=_cmd_repair_baseline)
 
     sp = sub.add_parser("bench", help="ChangeBench 用例与跑批")
     bsub = sp.add_subparsers(dest="bench_action", required=True)

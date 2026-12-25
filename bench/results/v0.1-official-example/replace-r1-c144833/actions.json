@@ -34,7 +34,7 @@
         "strategy": "bom_alternate"
       }
     },
-    "started_at": "2026-12-25T22:33:24",
+    "started_at": "2026-12-26T00:32:56",
     "ok": true,
     "result": {
       "primitiveId": "6797984a16179876",
@@ -202,6 +202,32 @@
       "rotation": 90,
       "x": 325,
       "y": 545
+    }
+  },
+  {
+    "action": {
+      "type": "sync_pcb",
+      "description": "将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线",
+      "params": {
+        "import_changes": true
+      }
+    },
+    "started_at": "2026-12-26T00:33:01",
+    "ok": true,
+    "result": {
+      "import_raw": true,
+      "dangling_cleanup": {
+        "rounds": 0,
+        "deleted": [],
+        "errors": []
+      },
+      "autoroute": null,
+      "saved": true,
+      "drc": {
+        "totalCount": 0,
+        "state": "passed",
+        "byRule": {}
+      }
     }
   }
 ]

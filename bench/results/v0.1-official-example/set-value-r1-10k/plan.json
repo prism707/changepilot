@@ -1,5 +1,5 @@
 {
-  "plan_id": "CP-20261225-223209-900b38",
+  "plan_id": "CP-20261226-003058-900b38",
   "status": "ready",
   "summary": "改值：R1 → 10kΩ",
   "request": {
@@ -212,6 +212,13 @@
         },
         "expected_value": "10kΩ",
         "strategy": "bom_alternate"
+      }
+    },
+    {
+      "type": "sync_pcb",
+      "description": "将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线",
+      "params": {
+        "import_changes": true
       }
     }
   ],

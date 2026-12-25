@@ -1,8 +1,8 @@
 {
   "suite": "changepilot-bench-real-v0.1",
   "version": 1,
-  "started_at": "2026-12-25T22:45:19+0800",
-  "total_sec": 216.63,
+  "started_at": "2026-12-26T00:29:54+0800",
+  "total_sec": 266.74,
   "total": 3,
   "passed": 3,
   "failed": 0,
@@ -46,15 +46,12 @@
         "components": 10,
         "nets": 8,
         "pcb_components": 10,
-        "erc_total": 1,
+        "erc_total": 0,
         "erc_errors": 0,
-        "erc_warnings": 1,
-        "pcb_drc_total": 27,
-        "pcb_drc_by_rule": {
-          "Common:No Connection": 26,
-          "Import Changes:Netlist Error": 1
-        },
-        "pcb_drc_state": "failed"
+        "erc_warnings": 0,
+        "pcb_drc_total": 0,
+        "pcb_drc_by_rule": {},
+        "pcb_drc_state": "passed"
       },
       "after_summary": {
         "project": "/typec_555_breath_led",
@@ -62,26 +59,23 @@
         "components": 10,
         "nets": 8,
         "pcb_components": 10,
-        "erc_total": 1,
+        "erc_total": 0,
         "erc_errors": 0,
-        "erc_warnings": 1,
-        "pcb_drc_total": 27,
-        "pcb_drc_by_rule": {
-          "Common:No Connection": 26,
-          "Import Changes:Netlist Error": 1
-        },
-        "pcb_drc_state": "failed"
+        "erc_warnings": 0,
+        "pcb_drc_total": 0,
+        "pcb_drc_by_rule": {},
+        "pcb_drc_state": "passed"
       },
       "timings": {
-        "started_at": "2026-12-25T22:41:42+0800",
-        "baseline_open_probe_sec": 22.82,
-        "plan_sec": 5.27,
-        "apply_sec": 6.83,
-        "after_open_probe_sec": 24.77,
+        "started_at": "2026-12-26T00:25:27+0800",
+        "baseline_open_probe_sec": 30.32,
+        "plan_sec": 5.35,
+        "apply_sec": 19.1,
+        "after_open_probe_sec": 37.88,
         "manifest_after_sec": 0.02,
-        "format_delta_sec": 2.97,
+        "format_delta_sec": 7.53,
         "verify_sec": 0.0,
-        "total_sec": 62.72
+        "total_sec": 100.27
       },
       "eco": {
         "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-set-value-r1-4k7\\ECO.md",
@@ -96,7 +90,7 @@
         "model": null,
         "error": null
       },
-      "elapsed_sec": 62.83
+      "elapsed_sec": 100.44
     },
     {
       "id": "real-add-decoupling-c3-u1",
@@ -130,15 +124,12 @@
         "components": 10,
         "nets": 8,
         "pcb_components": 10,
-        "erc_total": 1,
+        "erc_total": 0,
         "erc_errors": 0,
-        "erc_warnings": 1,
-        "pcb_drc_total": 27,
-        "pcb_drc_by_rule": {
-          "Common:No Connection": 26,
-          "Import Changes:Netlist Error": 1
-        },
-        "pcb_drc_state": "failed"
+        "erc_warnings": 0,
+        "pcb_drc_total": 0,
+        "pcb_drc_by_rule": {},
+        "pcb_drc_state": "passed"
       },
       "after_summary": {
         "project": "/typec_555_breath_led",
@@ -146,25 +137,23 @@
         "components": 11,
         "nets": 8,
         "pcb_components": 11,
-        "erc_total": 1,
+        "erc_total": 0,
         "erc_errors": 0,
-        "erc_warnings": 1,
-        "pcb_drc_total": 27,
-        "pcb_drc_by_rule": {
-          "Common:No Connection": 27
-        },
-        "pcb_drc_state": "failed"
+        "erc_warnings": 0,
+        "pcb_drc_total": 0,
+        "pcb_drc_by_rule": {},
+        "pcb_drc_state": "passed"
       },
       "timings": {
-        "started_at": "2026-12-25T22:42:45+0800",
-        "baseline_open_probe_sec": 23.39,
-        "plan_sec": 5.54,
-        "apply_sec": 60.79,
-        "after_open_probe_sec": 28.21,
+        "started_at": "2026-12-26T00:27:08+0800",
+        "baseline_open_probe_sec": 33.17,
+        "plan_sec": 5.59,
+        "apply_sec": 64.29,
+        "after_open_probe_sec": 30.62,
         "manifest_after_sec": 0.02,
-        "format_delta_sec": 6.67,
-        "verify_sec": 0.01,
-        "total_sec": 124.66
+        "format_delta_sec": 5.66,
+        "verify_sec": 0.0,
+        "total_sec": 139.44
       },
       "eco": {
         "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-add-decoupling-c3-u1\\ECO.md",
@@ -179,7 +168,7 @@
         "model": null,
         "error": null
       },
-      "elapsed_sec": 124.8
+      "elapsed_sec": 139.57
     },
     {
       "id": "real-reject-remove-locked-u1",
@@ -205,22 +194,19 @@
         "components": 10,
         "nets": 8,
         "pcb_components": 10,
-        "erc_total": 1,
+        "erc_total": 0,
         "erc_errors": 0,
-        "erc_warnings": 1,
-        "pcb_drc_total": 27,
-        "pcb_drc_by_rule": {
-          "Common:No Connection": 26,
-          "Import Changes:Netlist Error": 1
-        },
-        "pcb_drc_state": "failed"
+        "erc_warnings": 0,
+        "pcb_drc_total": 0,
+        "pcb_drc_by_rule": {},
+        "pcb_drc_state": "passed"
       },
       "after_summary": null,
       "timings": {
-        "started_at": "2026-12-25T22:44:50+0800",
-        "baseline_open_probe_sec": 27.09,
-        "plan_sec": 0.01,
-        "total_sec": 28.83
+        "started_at": "2026-12-26T00:29:27+0800",
+        "baseline_open_probe_sec": 24.9,
+        "plan_sec": 0.0,
+        "total_sec": 26.58
       },
       "eco": {
         "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-reject-remove-locked-u1\\ECO.md",
@@ -235,7 +221,7 @@
         "model": null,
         "error": null
       },
-      "elapsed_sec": 28.98
+      "elapsed_sec": 26.71
     }
   ]
 }

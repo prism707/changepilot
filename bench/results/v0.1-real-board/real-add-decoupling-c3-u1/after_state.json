@@ -1,6 +1,6 @@
 {
   "project": {
-    "uuid": "3f5fcbd69cc0fc1399293c3fded32489a4aaf026ce7f0f1717033a20529fc3dc",
+    "uuid": "e12bc9ae60d36a738ac3288a6e35eff5c4281c4dc3617323e29f247587d2e4d5",
     "name": "/typec_555_breath_led"
   },
   "pages": [
@@ -51,8 +51,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I8",
-        "Supplier Part": "C19702",
-        "Manufacturer Part": "CL10A106KP8NNNC",
         "Value": "10uF",
         "Description": "",
         "DeviceName": "CAP",
@@ -132,8 +130,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I9",
-        "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104",
         "Value": "100nF",
         "Description": "",
         "DeviceName": "CAP",
@@ -179,14 +175,14 @@
       "unique_id": "gge11",
       "value": "100nF",
       "footprint_name": "C0603",
-      "footprint_uuid": "f080b6a80fa27acc",
+      "footprint_uuid": "2e8f8f82c3032303",
       "device_name": "0603F104Z500CT_C83060",
-      "device_uuid": "e42bf8910b7d043b",
+      "device_uuid": "08f51717ee840901",
       "symbol_name": "",
-      "symbol_uuid": "d1e83515b5c376ed",
+      "symbol_uuid": "70acc7f6fc0cb56e",
       "schematic_name": "Schematic1",
       "page_name": "P1",
-      "primitive_id": "da0221a5bfa06fc9",
+      "primitive_id": "f68659b5efb6584e",
       "pins": {
         "1": {
           "number": "1",
@@ -202,10 +198,10 @@
       "properties": {
         "Add into BOM": "yes",
         "Convert to PCB": "yes",
-        "Device": "e42bf8910b7d043b",
-        "Footprint": "f080b6a80fa27acc",
+        "Device": "08f51717ee840901",
+        "Footprint": "2e8f8f82c3032303",
         "PCB Layer": "Default",
-        "Symbol": "d1e83515b5c376ed",
+        "Symbol": "70acc7f6fc0cb56e",
         "Designator": "C3",
         "Channel ID": "$1I38",
         "Group ID": "",
@@ -233,7 +229,7 @@
       },
       "pin_geometry": [
         {
-          "pinId": "da0221a5bfa06fc9-e3",
+          "pinId": "f68659b5efb6584e-e3",
           "pinNumber": "1",
           "pinName": "1",
           "x": 1495,
@@ -249,7 +245,7 @@
           }
         },
         {
-          "pinId": "da0221a5bfa06fc9-e7",
+          "pinId": "f68659b5efb6584e-e7",
           "pinNumber": "2",
           "pinName": "2",
           "x": 1495,
@@ -305,8 +301,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I4",
-        "Supplier Part": "C72043",
-        "Manufacturer Part": "KT-0603G",
         "Value": "GREEN",
         "Description": "",
         "DeviceName": "LED",
@@ -386,8 +380,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I11",
-        "Supplier Part": "C72041",
-        "Manufacturer Part": "KT-0603B",
         "Value": "BLUE",
         "Description": "",
         "DeviceName": "LED",
@@ -467,8 +459,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I2",
-        "Supplier Part": "C165948",
-        "Manufacturer Part": "TYPE-C-PWR",
         "Value": "Type-C 5V",
         "Description": "",
         "DeviceName": "USB_5V_IN",
@@ -548,8 +538,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I3",
-        "Supplier Part": "C23189",
-        "Manufacturer Part": "0603WAF5101T5E",
         "Value": "5.1kΩ",
         "Description": "",
         "DeviceName": "RES",
@@ -629,8 +617,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I6",
-        "Supplier Part": "C25804",
-        "Manufacturer Part": "0603WAF1002T5E",
         "Value": "10kΩ",
         "Description": "",
         "DeviceName": "RES",
@@ -710,8 +696,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I7",
-        "Supplier Part": "C25819",
-        "Manufacturer Part": "0603WAF4702T5E",
         "Value": "47kΩ",
         "Description": "",
         "DeviceName": "RES",
@@ -791,8 +775,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I10",
-        "Supplier Part": "C23138",
-        "Manufacturer Part": "0603WAF3300T5E",
         "Value": "330Ω",
         "Description": "",
         "DeviceName": "RES",
@@ -902,8 +884,6 @@
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$1I5",
-        "Supplier Part": "C46749",
-        "Manufacturer Part": "NE555DR",
         "Value": "NE555DR",
         "Description": "",
         "DeviceName": "NE555DR",
@@ -1090,7 +1070,7 @@
   "pcb_components": {
     "C1": {
       "designator": "C1",
-      "primitive_id": "c2df6974bff5ca5b",
+      "primitive_id": "21652bee5f289956",
       "x": 860.0,
       "y": 520.0,
       "rotation": 0.0,
@@ -1099,7 +1079,7 @@
     },
     "C2": {
       "designator": "C2",
-      "primitive_id": "e250db73dc5b9882",
+      "primitive_id": "39f0b18d809a4bd5",
       "x": 1180.0,
       "y": 520.0,
       "rotation": 0.0,
@@ -1108,16 +1088,16 @@
     },
     "C3": {
       "designator": "C3",
-      "primitive_id": "a4d400047f36390e",
-      "x": 1225.0,
-      "y": 325.0,
+      "primitive_id": "a2d34b189cbb8c56",
+      "x": 1180.0,
+      "y": 330.0,
       "rotation": 0.0,
       "layer": 1,
       "pcb_name": "PCB1"
     },
     "D1": {
       "designator": "D1",
-      "primitive_id": "6554f7f1b293bdbf",
+      "primitive_id": "7629ae5cfbcd9c3e",
       "x": 860.0,
       "y": 240.0,
       "rotation": 0.0,
@@ -1126,7 +1106,7 @@
     },
     "D2": {
       "designator": "D2",
-      "primitive_id": "ab291fda36314842",
+      "primitive_id": "a160f06caea03692",
       "x": 540.0,
       "y": 800.0,
       "rotation": 0.0,
@@ -1135,7 +1115,7 @@
     },
     "J1": {
       "designator": "J1",
-      "primitive_id": "e4b244c6859b8c32",
+      "primitive_id": "2b8dfba74cc76d3a",
       "x": 220.0,
       "y": 240.0,
       "rotation": 0.0,
@@ -1144,7 +1124,7 @@
     },
     "R1": {
       "designator": "R1",
-      "primitive_id": "d6d408d9b52eb690",
+      "primitive_id": "2aa7998ce221f5fe",
       "x": 540.0,
       "y": 240.0,
       "rotation": 0.0,
@@ -1153,7 +1133,7 @@
     },
     "R2": {
       "designator": "R2",
-      "primitive_id": "df99b15d9a4e779b",
+      "primitive_id": "b0e8f09343b85ec2",
       "x": 220.0,
       "y": 520.0,
       "rotation": 0.0,
@@ -1162,7 +1142,7 @@
     },
     "R3": {
       "designator": "R3",
-      "primitive_id": "33281b81469e65d5",
+      "primitive_id": "a5e30ed7447000d3",
       "x": 540.0,
       "y": 520.0,
       "rotation": 0.0,
@@ -1171,7 +1151,7 @@
     },
     "R4": {
       "designator": "R4",
-      "primitive_id": "01b189dfb2ec1246",
+      "primitive_id": "7a5c8e8b64141802",
       "x": 220.0,
       "y": 800.0,
       "rotation": 0.0,
@@ -1180,7 +1160,7 @@
     },
     "U1": {
       "designator": "U1",
-      "primitive_id": "0befcc66e593ebbb",
+      "primitive_id": "49825337087566cf",
       "x": 1180.0,
       "y": 240.0,
       "rotation": 0.0,
@@ -1188,771 +1168,16 @@
       "pcb_name": "PCB1"
     }
   },
-  "erc": [
-    {
-      "domain": "erc",
-      "rule": "ATTRMATCHCODE",
-      "severity": "warn",
-      "objects": [
-        "4dae4b9f7c9877b3",
-        "eb1ae846ee83c62c",
-        "43403c2d60b9b9f3",
-        "1596a86dc5291a95",
-        "aaed9a0886e06b0e",
-        "8ed1a0aa3c33d788",
-        "983fbb87acdb4a4b",
-        "622a30ec54eebe12",
-        "81821c6e64aa1fcf",
-        "a0fe25c67b468ddd"
-      ],
-      "page": "P1",
-      "payload": {
-        "type": "warn",
-        "rule": "ATTRMATCHCODE",
-        "primitives": [
-          {
-            "primitiveId": "4dae4b9f7c9877b3",
-            "sheet": "2e143e91ae3d099b",
-            "name": "J1($1I2)"
-          },
-          {
-            "primitiveId": "eb1ae846ee83c62c",
-            "sheet": "2e143e91ae3d099b",
-            "name": "R1($1I3)"
-          },
-          {
-            "primitiveId": "43403c2d60b9b9f3",
-            "sheet": "2e143e91ae3d099b",
-            "name": "D1($1I4)"
-          },
-          {
-            "primitiveId": "1596a86dc5291a95",
-            "sheet": "2e143e91ae3d099b",
-            "name": "U1($1I5)"
-          },
-          {
-            "primitiveId": "aaed9a0886e06b0e",
-            "sheet": "2e143e91ae3d099b",
-            "name": "R2($1I6)"
-          },
-          {
-            "primitiveId": "8ed1a0aa3c33d788",
-            "sheet": "2e143e91ae3d099b",
-            "name": "R3($1I7)"
-          },
-          {
-            "primitiveId": "983fbb87acdb4a4b",
-            "sheet": "2e143e91ae3d099b",
-            "name": "C1($1I8)"
-          },
-          {
-            "primitiveId": "622a30ec54eebe12",
-            "sheet": "2e143e91ae3d099b",
-            "name": "C2($1I9)"
-          },
-          {
-            "primitiveId": "81821c6e64aa1fcf",
-            "sheet": "2e143e91ae3d099b",
-            "name": "R4($1I10)"
-          },
-          {
-            "primitiveId": "a0fe25c67b468ddd",
-            "sheet": "2e143e91ae3d099b",
-            "name": "D2($1I11)"
-          }
-        ],
-        "page": "P1",
-        "pageUuid": "2e143e91ae3d099b"
-      }
-    }
-  ],
-  "pcb_drc": [
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "0befcc66e593ebbbe1"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1075,
-          "y": 315
-        },
-        "obj1": "0befcc66e593ebbbe1",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err0",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "a4d400047f36390ee15"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1197.44,
-          "y": 325
-        },
-        "obj1": "a4d400047f36390ee15",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err1",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "e250db73dc5b9882e14"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1207.56,
-          "y": 520
-        },
-        "obj1": "e250db73dc5b9882e14",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err2",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "6554f7f1b293bdbfe3"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 828.9,
-          "y": 240
-        },
-        "obj1": "6554f7f1b293bdbfe3",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err3",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "c2df6974bff5ca5be14"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 887.56,
-          "y": 520
-        },
-        "obj1": "c2df6974bff5ca5be14",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err4",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "ab291fda36314842e3"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 508.9,
-          "y": 800
-        },
-        "obj1": "ab291fda36314842e3",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err5",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "e4b244c6859b8c32e2"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 270,
-          "y": 240
-        },
-        "obj1": "e4b244c6859b8c32e2",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err6",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "0befcc66e593ebbbe2"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1075,
-          "y": 265
-        },
-        "obj1": "0befcc66e593ebbbe2",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err7",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "0befcc66e593ebbbe6"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1285,
-          "y": 215
-        },
-        "obj1": "0befcc66e593ebbbe6",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err8",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "33281b81469e65d5e7"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 569.66,
-          "y": 520
-        },
-        "obj1": "33281b81469e65d5e7",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err9",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "c2df6974bff5ca5be15"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 832.44,
-          "y": 520
-        },
-        "obj1": "c2df6974bff5ca5be15",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err10",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "e250db73dc5b9882e15"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1152.44,
-          "y": 520
-        },
-        "obj1": "e250db73dc5b9882e15",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err11",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "0befcc66e593ebbbe5"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1285,
-          "y": 165
-        },
-        "obj1": "0befcc66e593ebbbe5",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err12",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "0befcc66e593ebbbe4"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1075,
-          "y": 165
-        },
-        "obj1": "0befcc66e593ebbbe4",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err13",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "a4d400047f36390ee14"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1252.56,
-          "y": 325
-        },
-        "obj1": "a4d400047f36390ee14",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err14",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "e4b244c6859b8c32e1"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 170,
-          "y": 240
-        },
-        "obj1": "e4b244c6859b8c32e1",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err15",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "df99b15d9a4e779be8"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 190.33999999999997,
-          "y": 520
-        },
-        "obj1": "df99b15d9a4e779be8",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err16",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "d6d408d9b52eb690e8"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 510.34,
-          "y": 240
-        },
-        "obj1": "d6d408d9b52eb690e8",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err17",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "d6d408d9b52eb690e7"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 569.66,
-          "y": 240
-        },
-        "obj1": "d6d408d9b52eb690e7",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err18",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "6554f7f1b293bdbfe2"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 891.1,
-          "y": 240
-        },
-        "obj1": "6554f7f1b293bdbfe2",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err19",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "01b189dfb2ec1246e7"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 249.66000000000003,
-          "y": 800
-        },
-        "obj1": "01b189dfb2ec1246e7",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err20",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "ab291fda36314842e2"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 571.1,
-          "y": 800
-        },
-        "obj1": "ab291fda36314842e2",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err21",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "df99b15d9a4e779be7"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 249.66000000000003,
-          "y": 520
-        },
-        "obj1": "df99b15d9a4e779be7",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err22",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "33281b81469e65d5e8"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 510.34,
-          "y": 520
-        },
-        "obj1": "33281b81469e65d5e8",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err23",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "0befcc66e593ebbbe7"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1285,
-          "y": 265
-        },
-        "obj1": "0befcc66e593ebbbe7",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err24",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "01b189dfb2ec1246e8"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 190.33999999999997,
-          "y": 800
-        },
-        "obj1": "01b189dfb2ec1246e8",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err25",
-        "pcbName": "PCB1"
-      }
-    },
-    {
-      "domain": "pcb_drc",
-      "rule": "Common",
-      "severity": "No Connection",
-      "objects": [
-        "0befcc66e593ebbbe3"
-      ],
-      "page": "PCB1",
-      "payload": {
-        "ruleName": "Common",
-        "errorType": "No Connection",
-        "layerIds": [
-          1
-        ],
-        "position": {
-          "x": 1075,
-          "y": 215
-        },
-        "obj1": "0befcc66e593ebbbe3",
-        "obj1Type": "SMD Pad",
-        "explanation": "Common",
-        "globalIndex": "err26",
-        "pcbName": "PCB1"
-      }
-    }
-  ],
-  "pcb_drc_state": "failed",
+  "erc": [],
+  "pcb_drc": [],
+  "pcb_drc_state": "passed",
   "netlist_error": null,
   "drc_summary": {
-    "erc_total": 1,
+    "erc_total": 0,
     "erc_errors": 0,
-    "erc_warnings": 1,
-    "pcb_drc_total": 27,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 27
-    },
-    "pcb_drc_state": "failed"
+    "erc_warnings": 0,
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   }
 }

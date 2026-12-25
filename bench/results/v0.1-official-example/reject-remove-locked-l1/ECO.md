@@ -1,11 +1,11 @@
 # ChangePilot · ECO 变更单
 
-- **ECO 编号**：`CP-20261225-223742-2931bf`
+- **ECO 编号**：`CP-20261226-003958-2931bf`
 - **状态**：**计划被拒绝（REJECTED_PLAN）**
-- **生成时间**：2026-12-25 22:37:43
-- **端到端耗时**：21.0 s
+- **生成时间**：2026-12-26 00:40:00
+- **端到端耗时**：43.1 s
 - **工程**：`/eprj3-example`
-- **工程 UUID**：`55e4c13898e084c5b807b83164ceed0138e1d7913e5654570669502704944681`
+- **工程 UUID**：`0ef76264ef21d9942a84ea82bfa2dbbfffc9d6e26e1b1a2ba7b09cae7a396fea`
 - **意图前端**：None / None（rules）
 
 ## 1. 变更请求
@@ -18,8 +18,8 @@
 
 ## 2. 基线（改前实读）
 
-- 器件 12 / 网络 2 / PCB 器件 12 / ERC 0 / PCB DRC 15（failed）
-- ERC 明细：`0` 条；PCB DRC 分类：`{'Common:No Connection': 14, 'Import Changes:Netlist Error': 1}`
+- 器件 12 / 网络 2 / PCB 器件 12 / ERC 0 / PCB DRC 0（passed）
+- ERC 明细：`0` 条；PCB DRC 分类：`{}`
 
 ## 3. 影响面分析
 

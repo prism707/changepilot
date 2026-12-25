@@ -1,10 +1,10 @@
 {
-  "eco_id": "CP-20261225-224517-d8a951",
+  "eco_id": "CP-20261226-002952-d8a951",
   "status": "rejected_plan",
-  "generated_at": "2026-12-25 22:45:19",
-  "elapsed_sec": 28.83,
+  "generated_at": "2026-12-26 00:29:54",
+  "elapsed_sec": 26.58,
   "request": {
-    "plan_id": "CP-20261225-224517-d8a951",
+    "plan_id": "CP-20261226-002952-d8a951",
     "status": "rejected",
     "summary": "移除器件：U1",
     "request": {
@@ -64,15 +64,12 @@
     "components": 10,
     "nets": 8,
     "pcb_components": 10,
-    "erc_total": 1,
+    "erc_total": 0,
     "erc_errors": 0,
-    "erc_warnings": 1,
-    "pcb_drc_total": 27,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 26,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "erc_warnings": 0,
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "after_summary": null,
   "verification_passed": null,

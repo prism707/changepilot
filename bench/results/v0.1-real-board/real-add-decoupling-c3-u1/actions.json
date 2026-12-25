@@ -18,16 +18,16 @@
         "pin_count": 2
       }
     },
-    "started_at": "2026-12-25T22:43:14",
+    "started_at": "2026-12-26T00:27:46",
     "schematic_phase": {
       "schematic": {
         "added": {
-          "primitiveId": "da0221a5bfa06fc9",
+          "primitiveId": "f68659b5efb6584e",
           "designator": "C3"
         },
-        "primitiveId": "da0221a5bfa06fc9",
+        "primitiveId": "f68659b5efb6584e",
         "rotation_update": {
-          "primitiveId": "da0221a5bfa06fc9",
+          "primitiveId": "f68659b5efb6584e",
           "designator": "C3"
         },
         "wires": [
@@ -44,7 +44,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "fd0768dcf3d3b9ec",
+              "primitiveId": "aed5ddf0be447a87",
               "net": "VBUS5V"
             }
           },
@@ -61,7 +61,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "4f74f4a76cdc311b",
+              "primitiveId": "a982a36f55a1e2be",
               "net": "VBUS5V"
             }
           },
@@ -78,7 +78,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "c1b3a904f62397ef",
+              "primitiveId": "415da1cfa55de7b9",
               "net": "GND"
             }
           },
@@ -95,7 +95,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "91b3555a300efa6d",
+              "primitiveId": "9f7bd7daabf01488",
               "net": "GND"
             }
           }
@@ -236,12 +236,12 @@
     "result": {
       "schematic": {
         "added": {
-          "primitiveId": "da0221a5bfa06fc9",
+          "primitiveId": "f68659b5efb6584e",
           "designator": "C3"
         },
-        "primitiveId": "da0221a5bfa06fc9",
+        "primitiveId": "f68659b5efb6584e",
         "rotation_update": {
-          "primitiveId": "da0221a5bfa06fc9",
+          "primitiveId": "f68659b5efb6584e",
           "designator": "C3"
         },
         "wires": [
@@ -258,7 +258,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "fd0768dcf3d3b9ec",
+              "primitiveId": "aed5ddf0be447a87",
               "net": "VBUS5V"
             }
           },
@@ -275,7 +275,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "4f74f4a76cdc311b",
+              "primitiveId": "a982a36f55a1e2be",
               "net": "VBUS5V"
             }
           },
@@ -292,7 +292,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "c1b3a904f62397ef",
+              "primitiveId": "415da1cfa55de7b9",
               "net": "GND"
             }
           },
@@ -309,7 +309,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "91b3555a300efa6d",
+              "primitiveId": "9f7bd7daabf01488",
               "net": "GND"
             }
           }
@@ -459,225 +459,135 @@
           "deleted": [],
           "errors": []
         },
-        "new_pcb_primitive_id": "a4d400047f36390e",
+        "new_pcb_primitive_id": "a2d34b189cbb8c56",
         "default_placement": {
           "x": 55.335000041013565,
           "y": -235.01740000000126,
           "rotation": 0,
           "layer": 1,
-          "primitiveId": "a4d400047f36390e"
+          "primitiveId": "a2d34b189cbb8c56"
         },
-        "candidates_tested": 18,
+        "candidates_tested": 8,
         "candidate_results": [
           {
-            "x": 1225,
+            "x": 1180,
             "y": 240,
-            "totalCount": 30,
+            "totalCount": 9,
             "state": "failed",
             "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
+              "copperThickness1oz:Safe Spacing": 5,
+              "Common:No Connection": 4
+            },
+            "blocking_count": 5
+          },
+          {
+            "x": 1225,
+            "y": 240,
+            "totalCount": 11,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 7,
+              "Common:No Connection": 4
+            },
+            "blocking_count": 7
           },
           {
             "x": 1135,
             "y": 240,
-            "totalCount": 30,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1250,
-            "y": 240,
-            "totalCount": 30,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1110,
-            "y": 240,
-            "totalCount": 30,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1225,
-            "y": 195,
-            "totalCount": 30,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1225,
-            "y": 285,
-            "totalCount": 29,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1135,
-            "y": 195,
-            "totalCount": 30,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1135,
-            "y": 285,
-            "totalCount": 29,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1280,
-            "y": 240,
-            "totalCount": 32,
+            "totalCount": 8,
             "state": "failed",
             "byRule": {
               "copperThickness1oz:Safe Spacing": 4,
-              "Common:No Connection": 28
-            }
+              "Common:No Connection": 4
+            },
+            "blocking_count": 4
           },
           {
-            "x": 1080,
+            "x": 1180,
+            "y": 285,
+            "totalCount": 11,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 7,
+              "Common:No Connection": 4
+            },
+            "blocking_count": 7
+          },
+          {
+            "x": 1090,
             "y": 240,
-            "totalCount": 32,
+            "totalCount": 13,
             "state": "failed",
             "byRule": {
-              "copperThickness1oz:Safe Spacing": 4,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1250,
-            "y": 195,
-            "totalCount": 30,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1250,
-            "y": 285,
-            "totalCount": 29,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1110,
-            "y": 195,
-            "totalCount": 30,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1110,
-            "y": 285,
-            "totalCount": 29,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 28
-            }
+              "copperThickness1oz:Safe Spacing": 9,
+              "Common:No Connection": 4
+            },
+            "blocking_count": 9
           },
           {
             "x": 1225,
-            "y": 325,
-            "totalCount": 27,
+            "y": 285,
+            "totalCount": 10,
             "state": "failed",
             "byRule": {
-              "Common:No Connection": 27
-            }
+              "copperThickness1oz:Safe Spacing": 6,
+              "Common:No Connection": 4
+            },
+            "blocking_count": 6
           },
           {
             "x": 1135,
-            "y": 325,
-            "totalCount": 28,
+            "y": 285,
+            "totalCount": 9,
             "state": "failed",
             "byRule": {
-              "Common:No Connection": 28
-            }
+              "copperThickness1oz:Safe Spacing": 5,
+              "Common:No Connection": 4
+            },
+            "blocking_count": 5
           },
           {
-            "x": 1320,
-            "y": 240,
-            "totalCount": 30,
+            "x": 1180,
+            "y": 330,
+            "totalCount": 2,
             "state": "failed",
             "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
-          },
-          {
-            "x": 1040,
-            "y": 240,
-            "totalCount": 30,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 28
-            }
+              "Common:No Connection": 2
+            },
+            "blocking_count": 0
           }
         ],
         "best": {
-          "x": 1225,
-          "y": 325,
-          "totalCount": 27,
+          "x": 1180,
+          "y": 330,
+          "totalCount": 2,
           "state": "failed",
           "byRule": {
-            "Common:No Connection": 27
-          }
+            "Common:No Connection": 2
+          },
+          "blocking_count": 0
         },
         "final_move": {
           "async": true,
           "primitiveType": "Component",
           "layer": 1,
-          "x": 1225,
-          "y": 325,
+          "x": 1180,
+          "y": 330,
           "rotation": 0,
           "primitiveLock": false,
           "addIntoBom": true,
           "component": {
-            "libraryUuid": "3f5fcbd69cc0fc1399293c3fded32489a4aaf026ce7f0f1717033a20529fc3dc",
+            "libraryUuid": "e12bc9ae60d36a738ac3288a6e35eff5c4281c4dc3617323e29f247587d2e4d5",
             "uuid": {
               "name": "0603F104Z500CT_C83060",
               "source": "",
-              "uuid": "e42bf8910b7d043b"
+              "uuid": "08f51717ee840901"
             }
           },
-          "primitiveId": "a4d400047f36390e",
+          "primitiveId": "a2d34b189cbb8c56",
           "footprint": {
-            "libraryUuid": "3f5fcbd69cc0fc1399293c3fded32489a4aaf026ce7f0f1717033a20529fc3dc",
-            "uuid": "f080b6a80fa27acc",
+            "libraryUuid": "e12bc9ae60d36a738ac3288a6e35eff5c4281c4dc3617323e29f247587d2e4d5",
+            "uuid": "2e8f8f82c3032303",
             "name": "C0603"
           },
           "model3D": {
@@ -727,12 +637,158 @@
           "ok": true,
           "count": 0
         },
-        "final_drc": {
-          "totalCount": 27,
-          "state": "failed",
-          "byRule": {
-            "Common:No Connection": 27
+        "autoroute": {
+          "job_id": "fe-auto-my37g7ga-hav5rg",
+          "status": {
+            "jobId": "fe-auto-my37g7ga-hav5rg",
+            "state": "completed",
+            "progress": 100,
+            "partial": false
+          },
+          "elapsed_ms": 1017,
+          "log": {
+            "logs": [
+              {
+                "at": 1798216121531,
+                "level": "info",
+                "message": "读取板模型 2%"
+              },
+              {
+                "at": 1798216121563,
+                "level": "info",
+                "message": "板模型就绪：2 层、28 焊盘、8 网络"
+              },
+              {
+                "at": 1798216121563,
+                "level": "info",
+                "message": "布线计算 10%"
+              },
+              {
+                "at": 1798216121602,
+                "level": "info",
+                "message": "布线计算 20%"
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 grid 819 x 514 pitch 1.9685 routing layers 1,2 nets 8 pairs 0 width tiers 10"
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 auto-cal: mm->mil clr 5.9843/5.9843 neck 10 via 24.0158/12.0078 minPadGap 26.0 "
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 existing copper kept: wires 9 skipped 0"
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 sealed precheck: none (1ms)"
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 thermal pad vias 0 reserved pin escapes 8"
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 decoupling: bound 0 failed "
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 local nets 0 failed "
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 pairs done, edges 0 failed 0 pair states 0"
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 net round 0 open -"
+              },
+              {
+                "at": 1798216121752,
+                "level": "info",
+                "message": "   0.1 segs 6 vias 0 len 89 violations 0 open - planeOpen - expanded 767 -> routes.json"
+              },
+              {
+                "at": 1798216121755,
+                "level": "info",
+                "message": "布线算法已在 Worker 内完成，耗时 191ms"
+              },
+              {
+                "at": 1798216121755,
+                "level": "info",
+                "message": "布线完成，共 10 条过程日志"
+              },
+              {
+                "at": 1798216121755,
+                "level": "info",
+                "message": "几何清洗 88%"
+              },
+              {
+                "at": 1798216121755,
+                "level": "info",
+                "message": "几何清洗：折叠极短段 0，合并共线段 0"
+              },
+              {
+                "at": 1798216121768,
+                "level": "info",
+                "message": "写回画布 92%"
+              },
+              {
+                "at": 1798216121768,
+                "level": "info",
+                "message": "写回-createVias 93%"
+              },
+              {
+                "at": 1798216121768,
+                "level": "info",
+                "message": "写回-createLines 96%"
+              },
+              {
+                "at": 1798216121806,
+                "level": "info",
+                "message": "写回-createLines 96%"
+              },
+              {
+                "at": 1798216121851,
+                "level": "info",
+                "message": "写回-pour 99%"
+              },
+              {
+                "at": 1798216121854,
+                "level": "info",
+                "message": "写回-done 100%"
+              },
+              {
+                "at": 1798216121857,
+                "level": "info",
+                "message": "已写回：过孔 0、导线 6、新建铺铜 0、重建铺铜 0"
+              },
+              {
+                "at": 1798216121857,
+                "level": "info",
+                "message": "极速引擎布线完成"
+              }
+            ],
+            "result": null,
+            "progress": {
+              "progress": 1
+            }
           }
+        },
+        "final_drc": {
+          "totalCount": 0,
+          "state": "passed",
+          "byRule": {}
         },
         "saved": true
       }

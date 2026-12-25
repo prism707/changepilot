@@ -858,33 +858,13 @@
 {"type":"ATTR","ticket":499,"id":"c25960fb47da272a"}|||
 {"type":"ATTR","ticket":500,"id":"2b0385fcdfa9bf89"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"22d8e45443c9623f","zIndex":6,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":501,"id":"41c009775906b730"}||{"x":745,"y":515,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":"LEFT_MIDDLE","value":"GND","keyVisible":false,"valueVisible":false,"key":"NET","fillColor":null,"parentId":"22d8e45443c9623f","zIndex":7,"yAxisDirection":"up"}|
-{"type":"ATTR","id":"e_comp_attr_R1_1","ticket":502}||{"parentId":"eb1ae846ee83c62c","key":"Supplier Part","value":"C23189","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_R1_2","ticket":503}||{"parentId":"eb1ae846ee83c62c","key":"Manufacturer Part","value":"0603WAF5101T5E","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_R1_3","ticket":504}||{"parentId":"eb1ae846ee83c62c","key":"Value","value":"5.1k\u03a9","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_R2_4","ticket":505}||{"parentId":"aaed9a0886e06b0e","key":"Supplier Part","value":"C25804","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_R2_5","ticket":506}||{"parentId":"aaed9a0886e06b0e","key":"Manufacturer Part","value":"0603WAF1002T5E","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_R2_6","ticket":507}||{"parentId":"aaed9a0886e06b0e","key":"Value","value":"10k\u03a9","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_R3_7","ticket":508}||{"parentId":"8ed1a0aa3c33d788","key":"Supplier Part","value":"C25819","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_R3_8","ticket":509}||{"parentId":"8ed1a0aa3c33d788","key":"Manufacturer Part","value":"0603WAF4702T5E","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_R3_9","ticket":510}||{"parentId":"8ed1a0aa3c33d788","key":"Value","value":"47k\u03a9","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_R4_10","ticket":511}||{"parentId":"81821c6e64aa1fcf","key":"Supplier Part","value":"C23138","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_R4_11","ticket":512}||{"parentId":"81821c6e64aa1fcf","key":"Manufacturer Part","value":"0603WAF3300T5E","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_R4_12","ticket":513}||{"parentId":"81821c6e64aa1fcf","key":"Value","value":"330\u03a9","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_C1_13","ticket":514}||{"parentId":"983fbb87acdb4a4b","key":"Supplier Part","value":"C19702","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_C1_14","ticket":515}||{"parentId":"983fbb87acdb4a4b","key":"Manufacturer Part","value":"CL10A106KP8NNNC","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_C1_15","ticket":516}||{"parentId":"983fbb87acdb4a4b","key":"Value","value":"10uF","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_C2_16","ticket":517}||{"parentId":"622a30ec54eebe12","key":"Supplier Part","value":"C14663","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_C2_17","ticket":518}||{"parentId":"622a30ec54eebe12","key":"Manufacturer Part","value":"CC0603KRX7R9BB104","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_C2_18","ticket":519}||{"parentId":"622a30ec54eebe12","key":"Value","value":"100nF","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_D1_19","ticket":520}||{"parentId":"43403c2d60b9b9f3","key":"Supplier Part","value":"C72043","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_D1_20","ticket":521}||{"parentId":"43403c2d60b9b9f3","key":"Manufacturer Part","value":"KT-0603G","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_D1_21","ticket":522}||{"parentId":"43403c2d60b9b9f3","key":"Value","value":"GREEN","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_D2_22","ticket":523}||{"parentId":"a0fe25c67b468ddd","key":"Supplier Part","value":"C72041","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_D2_23","ticket":524}||{"parentId":"a0fe25c67b468ddd","key":"Manufacturer Part","value":"KT-0603B","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_D2_24","ticket":525}||{"parentId":"a0fe25c67b468ddd","key":"Value","value":"BLUE","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_U1_25","ticket":526}||{"parentId":"1596a86dc5291a95","key":"Supplier Part","value":"C46749","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_U1_26","ticket":527}||{"parentId":"1596a86dc5291a95","key":"Manufacturer Part","value":"NE555DR","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_U1_27","ticket":528}||{"parentId":"1596a86dc5291a95","key":"Value","value":"NE555DR","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_J1_28","ticket":529}||{"parentId":"4dae4b9f7c9877b3","key":"Supplier Part","value":"C165948","showKey":false,"showValue":false}|
-{"type":"ATTR","id":"e_comp_attr_J1_29","ticket":530}||{"parentId":"4dae4b9f7c9877b3","key":"Manufacturer Part","value":"TYPE-C-PWR","showKey":false,"showValue":false}|
 {"type":"ATTR","id":"e_comp_attr_J1_30","ticket":531}||{"parentId":"4dae4b9f7c9877b3","key":"Value","value":"Type-C 5V","showKey":false,"showValue":false}|

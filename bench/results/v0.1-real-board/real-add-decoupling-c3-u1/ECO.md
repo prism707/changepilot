@@ -1,11 +1,11 @@
 # ChangePilot · ECO 变更单
 
-- **ECO 编号**：`CP-20261225-224308-e01a36`
+- **ECO 编号**：`CP-20261226-002741-e01a36`
 - **状态**：**已应用（APPLIED）**
-- **生成时间**：2026-12-25 22:44:50
-- **端到端耗时**：124.7 s
+- **生成时间**：2026-12-26 00:29:27
+- **端到端耗时**：139.4 s
 - **工程**：`/typec_555_breath_led`
-- **工程 UUID**：`3f5fcbd69cc0fc1399293c3fded32489a4aaf026ce7f0f1717033a20529fc3dc`
+- **工程 UUID**：`e12bc9ae60d36a738ac3288a6e35eff5c4281c4dc3617323e29f247587d2e4d5`
 - **意图前端**：None / None（rules）
 
 ## 1. 变更请求
@@ -20,8 +20,8 @@
 
 ## 2. 基线（改前实读）
 
-- 器件 10 / 网络 8 / PCB 器件 10 / ERC 1 / PCB DRC 27（failed）
-- ERC 明细：`1` 条；PCB DRC 分类：`{'Common:No Connection': 26, 'Import Changes:Netlist Error': 1}`
+- 器件 10 / 网络 8 / PCB 器件 10 / ERC 0 / PCB DRC 0（passed）
+- ERC 明细：`0` 条；PCB DRC 分类：`{}`
 
 ## 3. 影响面分析
 
@@ -34,7 +34,7 @@
 - **厂商料号**：Walsin(华新科) / 0603F104Z500CT
 - **计划提示**：
   - 器件库检索词: 100nF 0603 capacitor
-  - 新增去耦电容会进入原理图与 PCB 封装层；自动流程只做近目标摆放，不自动拉铜/打孔。若基线板已布线，新增网络需要工程师补布线/扇出，DRC 中相应 No Connection 会如实列入验收。
+  - 新增去耦电容会进入原理图与 PCB 封装层；放置完成后由嘉立创 EDA 官方自动布线（autoRouting）补齐新网络连线，并以回读 DRC 结果为准。
 
 ## 4. 计划动作（typed plan）
 
@@ -56,7 +56,7 @@
 
 ### 目标效果
 
-- 新增 `C3` = `100nF`（封装 `C0603`），引脚网络 `{'1': 'GND', '2': 'VBUS5V'}`；PCB @ (1225.0, 325.0)；距 `U1` 96.18 单位
+- 新增 `C3` = `100nF`（封装 `C0603`），引脚网络 `{'1': 'GND', '2': 'VBUS5V'}`；PCB @ (1180.0, 330.0)；距 `U1` 90.0 单位
 
 ### 网络等价性
 
@@ -65,26 +65,26 @@
 
 ### ERC / PCB DRC 复验（增量口径）
 
-- ERC：1 → 1；新增 0 条
-- PCB DRC：27 → 27
-  - 基线分类：`{'Common:No Connection': 26, 'Import Changes:Netlist Error': 1}`
-  - 改后分类：`{'Common:No Connection': 27}`
-  - 允许的新增：`new Common:No Connection ≤ 2 for add_decoupling`（实际 1 条）
+- ERC：0 → 0；新增 0 条
+- PCB DRC：0 → 0
+  - 基线分类：`{}`
+  - 改后分类：`{}`
+  - 允许的新增：`new Common:No Connection ≤ 2 for add_decoupling`（实际 0 条）
   - 禁止的新增：0 条
-  - 消除的基线问题：1 条
+  - 消除的基线问题：0 条
 
 ### 官方格式校验（lenient，改版文件）
 
-- `pcb/PCB1.epcb2`：基线 errors=0 → 改后 errors=0，新增错误码 无
+- `pcb/PCB1.epcb2`：基线 errors=30 → 改后 errors=0，新增错误码 无
 - `sch/Schematic1/P1.esch2`：基线 errors=1 → 改后 errors=1，新增错误码 无
 
 - **落盘变更**：修改 ['pcb/PCB1.epcb2', 'sch/Schematic1/P1.esch2', 'typec_555_breath_led.eprj3']；新增 []；删除 []
 
 ## 6. 改后读回摘要
 
-- 器件 11 / 网络 8 / PCB 器件 11 / ERC 1 / PCB DRC 27（failed）
+- 器件 11 / 网络 8 / PCB 器件 11 / ERC 0 / PCB DRC 0（passed）
 - 新增器件 `C3`：100nF（C0603）
-- PCB 新增 `C3` @ (1225.00, 325.00)，旋转 0.0°，层 1
+- PCB 新增 `C3` @ (1180.00, 330.00)，旋转 0.0°，层 1
 
 ## 7. 约束锁复核
 

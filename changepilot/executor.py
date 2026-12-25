@@ -272,24 +272,28 @@ def _pcb_candidate_positions(
     # Grid around anchor; prefer right side and small displacement.  Coordinates
     # are compared by real DRC in the placement loop, not assumed safe.
     offsets: list[tuple[float, float]] = []
-    dxs = [45, 70, 100, 140, 190, 250]
-    dys = [0, -45, 45, -85, 85, 120, -120]
+    steps = [45, 90, 140, 200, 270, 350, 440, 540, 650, 770, 900]
+    dxs = sorted(set([0.0] + [float(s) for s in steps] + [-float(s) for s in steps]))
+    dys = sorted(set([0.0] + [v for s in steps for v in (float(s), -float(s))]))
     for dx in dxs:
         for dy in dys:
             offsets.append((dx + 0.0, dy + 0.0))
-    # Add mirrored X only if anchor is close to right edge
-    if anchor.x > (minx + maxx) / 2:
-        for dx in dxs:
-            for dy in dys:
-                offsets.append((-float(dx), float(dy)))
-    offsets.sort(key=lambda o: (abs(o[0]) + abs(o[1]), o[0] < 0, abs(o[1])))
+    offsets.sort(key=lambda o: (abs(o[0]) + abs(o[1]), abs(o[1]), o[0] < 0))
     forbidden = [r for r in (locked_regions or []) if r.get("forbid_new")]
+    # Stay inside the board envelope (not above/left of the layout, where the
+    # auto-router treats pads as outside the board and refuses to route).
+    lo_x, hi_x = minx - 30.0, maxx + 80.0
+    lo_y, hi_y = miny - 30.0, maxy + 80.0
     out: list[list[float]] = []
+    seen: set[tuple[float, float]] = set()
     for dx, dy in offsets:
         x, y = round(anchor.x + dx, 4), round(anchor.y + dy, 4)
-        # stay near the existing layout envelope (leave room on the right/top)
-        if x < minx - 60 or x > maxx + 140 or y < miny - 80 or y > maxy + 80:
+        if x < lo_x or x > hi_x or y < lo_y or y > hi_y:
             continue
+        key = (round(x, 2), round(y, 2))
+        if key in seen:
+            continue
+        seen.add(key)
         blocked = False
         for reg in forbidden:
             b = reg.get("bounds") or []
@@ -299,7 +303,7 @@ def _pcb_candidate_positions(
         if blocked:
             continue
         out.append([x, y])
-    return out[:18]
+    return out[:140]
 
 
 def apply_add_decoupling_schematic(
@@ -563,8 +567,19 @@ for (const c of candidates) {{
     by[k] = (by[k] || 0) + 1;
   }}
   const res = {{x: c[0], y: c[1], totalCount: d ? d.totalCount : null, state: d ? d.state : null, byRule: by}};
+  // New capacitor pins are expected to start as Common:No Connection until
+  // the auto-router runs; prefer placements with zero non-NC violations
+  // (pad/track/pour spacing), then the lowest total.
+  res.blocking_count = (res.totalCount || 0) - (by["Common:No Connection"] || 0);
   results.push(res);
-  if (best === null || res.totalCount < best.totalCount) best = res;
+  if (best === null
+      || res.blocking_count < best.blocking_count
+      || (res.blocking_count === best.blocking_count && res.totalCount < best.totalCount)) {{
+    best = res;
+  }}
+  // A valid spot inside the board with only the 2 expected NC errors cannot be
+  // beaten; stop early to keep the placement search fast.
+  if (res.blocking_count === 0 && (res.totalCount || 0) <= 2) break;
 }}
 let finalMove = null;
 if (best) {{
@@ -581,6 +596,31 @@ try {{
   pourRebuild = {{ok: !!(pRaw && pRaw.ok !== false), count: Array.isArray(pVal) ? pVal.length : null}};
 }} catch (e) {{
   pourRebuild = {{ok: false, error: String(e && e.message || e)}};
+}}
+// Route the newly added connections with the official auto-router.  Existing
+// copper is preserved by the router's default existingPrimitiveMode.
+let autoroute = null;
+try {{
+  if (typeof eda.pcb_Document.startAutoRouting === "function") {{
+    await eda.pcb_Document.save();
+    await new Promise(r => setTimeout(r, 500));
+    const job = await eda.pcb_Document.startAutoRouting({{optimization: 2}});
+    const jobId = job && (job.jobId || job.id || job);
+    let status = null;
+    const arT0 = Date.now();
+    for (let i = 0; i < 90; i++) {{
+      await new Promise(r => setTimeout(r, 1000));
+      status = await eda.pcb_Document.getAutoJobStatus(jobId);
+      if (status && (status.state === "completed" || status.state === "failed" || status.state === "canceled")) break;
+    }}
+    let log = null;
+    try {{ log = await eda.pcb_Document.getAutoJobLog(jobId); }} catch (e) {{ log = {{error: String(e && e.message || e)}}; }}
+    autoroute = {{job_id: String(jobId), status: status, elapsed_ms: Date.now() - arT0, log: log}};
+  }} else {{
+    autoroute = {{error: "START_AUTOROUTING_API_UNAVAILABLE"}};
+  }}
+}} catch (e) {{
+  autoroute = {{error: String(e && e.message || e)}};
 }}
 await new Promise(r => setTimeout(r, 800));
 const saved = await eda.pcb_Document.save();
@@ -602,11 +642,12 @@ return {{
   best: best,
   final_move: finalMove,
   pour_rebuild: pourRebuild,
+  autoroute: autoroute,
   final_drc: {{totalCount: d2 ? d2.totalCount : null, state: d2 ? d2.state : null, byRule: by2}},
   saved: saved,
 }};
 """
-    pcb_result = cli.invoke(session_id, js_pcb, timeout=120)
+    pcb_result = cli.invoke(session_id, js_pcb, timeout=210)
     return {"schematic": {"carried_from_previous_session": True}, "geometry": geom, "pcb": pcb_result}
 
 
@@ -620,14 +661,69 @@ await eda.dmt_EditorControl.activateDocument(tab);
 await eda.dmt_EditorControl.waitForDocumentReady(tab);
 const impRaw = await eda.pcb_Document.importChanges(undefined, true);
 await new Promise(r => setTimeout(r, 1500));
-const saved = await eda.pcb_Document.save();
+// Removing a component from a routed board leaves its copper stub behind.
+// The DRC reports these as `Common:No Connection` on Track / Via primitives;
+// delete the dangling primitives iteratively (deleting one exposes the next
+// segment of the stub) until no dangling copper remains.  Only objects of
+// type Track/Via flagged No Connection are touched.
+const danglingCleanup = {rounds: 0, deleted: [], errors: []};
+for (let round = 0; round < 30; round++) {
+  await new Promise(r => setTimeout(r, round === 0 ? 400 : 250));
+  const dc = await eda.pcb_Drc.checkDetailed({includeGroups: false});
+  const targets = ((dc && dc.violations) || []).filter(v => v && v.errorType === "No Connection"
+    && (v.obj1Type === "Track" || v.obj1Type === "Via") && v.obj1);
+  if (!targets.length) break;
+  let n = 0;
+  for (const v of targets) {
+    try {
+      let r = null;
+      if (v.obj1Type === "Track") r = await eda.pcb_PrimitiveLine.delete(v.obj1);
+      else r = await eda.pcb_PrimitiveVia.delete(v.obj1);
+      danglingCleanup.deleted.push({round: round, id: v.obj1, type: v.obj1Type, result: r});
+      n++;
+    } catch (e) {
+      danglingCleanup.errors.push(String(e && e.message || e));
+    }
+  }
+  danglingCleanup.rounds = round + 1;
+  if (!n) break;
+}
+let saved = await eda.pcb_Document.save();
 await new Promise(r => setTimeout(r, 600));
+const dPre = await eda.pcb_Drc.checkDetailed({includeGroups: false});
+const preNC = ((dPre && dPre.violations) || []).filter(v => v && v.errorType === "No Connection").length;
+let autoroute = null;
+if (preNC > 0) {
+  try {
+    if (typeof eda.pcb_Document.startAutoRouting === "function") {
+      const job = await eda.pcb_Document.startAutoRouting({optimization: 2});
+      const jobId = job && (job.jobId || job.id || job);
+      let status = null;
+      const arT0 = Date.now();
+      for (let i = 0; i < 90; i++) {
+        await new Promise(r => setTimeout(r, 1000));
+        status = await eda.pcb_Document.getAutoJobStatus(jobId);
+        if (status && (status.state === "completed" || status.state === "failed" || status.state === "canceled")) break;
+      }
+      let log = null;
+      try { log = await eda.pcb_Document.getAutoJobLog(jobId); } catch (e) { log = {error: String(e && e.message || e)}; }
+      autoroute = {job_id: String(jobId), status: status, elapsed_ms: Date.now() - arT0, log: log};
+      await new Promise(r => setTimeout(r, 600));
+      saved = await eda.pcb_Document.save();
+      await new Promise(r => setTimeout(r, 700));
+    } else {
+      autoroute = {error: "START_AUTOROUTING_API_UNAVAILABLE"};
+    }
+  } catch (e) {
+    autoroute = {error: String(e && e.message || e)};
+  }
+}
 const d = await eda.pcb_Drc.checkDetailed({includeGroups: false});
 const by = {};
 for (const v of ((d && d.violations) || [])) {
   const k = String(v.ruleName || "?") + ":" + String(v.errorType || "?");
   by[k] = (by[k] || 0) + 1;
 }
-return {import_raw: impRaw, saved: saved, drc: {totalCount: d ? d.totalCount : null, state: d ? d.state : null, byRule: by}};
+return {import_raw: impRaw, dangling_cleanup: danglingCleanup, autoroute: autoroute, saved: saved, drc: {totalCount: d ? d.totalCount : null, state: d ? d.state : null, byRule: by}};
 """
-    return cli.invoke(session_id, js, timeout=120)
+    return cli.invoke(session_id, js, timeout=180)

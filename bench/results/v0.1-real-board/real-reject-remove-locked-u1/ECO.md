@@ -1,11 +1,11 @@
 # ChangePilot · ECO 变更单
 
-- **ECO 编号**：`CP-20261225-224517-d8a951`
+- **ECO 编号**：`CP-20261226-002952-d8a951`
 - **状态**：**计划被拒绝（REJECTED_PLAN）**
-- **生成时间**：2026-12-25 22:45:19
-- **端到端耗时**：28.8 s
+- **生成时间**：2026-12-26 00:29:54
+- **端到端耗时**：26.6 s
 - **工程**：`/typec_555_breath_led`
-- **工程 UUID**：`6d6c26a1b3b7af604e1954eb50142b45e0333bfc2168d34b7a994036337fb61f`
+- **工程 UUID**：`4f980d79ed8a7dcc8de599250e07b2afe042684e2d75efc456b7638837f1a1b0`
 - **意图前端**：None / None（rules）
 
 ## 1. 变更请求
@@ -18,8 +18,8 @@
 
 ## 2. 基线（改前实读）
 
-- 器件 10 / 网络 8 / PCB 器件 10 / ERC 1 / PCB DRC 27（failed）
-- ERC 明细：`1` 条；PCB DRC 分类：`{'Common:No Connection': 26, 'Import Changes:Netlist Error': 1}`
+- 器件 10 / 网络 8 / PCB 器件 10 / ERC 0 / PCB DRC 0（passed）
+- ERC 明细：`0` 条；PCB DRC 分类：`{}`
 
 ## 3. 影响面分析
 

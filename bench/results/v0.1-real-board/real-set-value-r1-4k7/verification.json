@@ -39,12 +39,12 @@
         },
         "value_matches": true,
         "property_mismatches": [],
-        "checked_properties": 15,
+        "checked_properties": 13,
         "after_bom_identity": {
           "LCSC Part Name": "4.7kΩ ±1% 100mW",
-          "Supplier Part": "C269713",
+          "Supplier Part": null,
           "Manufacturer": "Tyohm(幸亚电阻)",
-          "Manufacturer Part": "RMC 0603 4K7 F N",
+          "Manufacturer Part": null,
           "Supplier Footprint": "0603",
           "Value": "4.7kΩ"
         }
@@ -138,8 +138,8 @@
       "name": "ERC 复验：无新增错误或警告",
       "passed": true,
       "detail": {
-        "before_total": 1,
-        "after_total": 1,
+        "before_total": 0,
+        "after_total": 0,
         "new": [],
         "removed": []
       }
@@ -149,18 +149,12 @@
       "name": "PCB DRC 增量复验（对标基线，不伪造 0 违规）",
       "passed": true,
       "detail": {
-        "before_total": 27,
-        "after_total": 27,
-        "before_by_rule": {
-          "Common:No Connection": 26,
-          "Import Changes:Netlist Error": 1
-        },
-        "after_by_rule": {
-          "Common:No Connection": 26,
-          "Import Changes:Netlist Error": 1
-        },
-        "baseline_state": "failed",
-        "after_state": "failed",
+        "before_total": 0,
+        "after_total": 0,
+        "before_by_rule": {},
+        "after_by_rule": {},
+        "baseline_state": "passed",
+        "after_state": "passed",
         "allowed_rule": "none",
         "comparison_mode": "per_object_key",
         "new_forbidden": [],
@@ -175,9 +169,58 @@
       "passed": true,
       "detail": {
         "changed_source_files": [
+          "pcb/PCB1.epcb2",
           "sch/Schematic1/P1.esch2"
         ],
         "rows": [
+          {
+            "file": "pcb/PCB1.epcb2",
+            "baseline": {
+              "ok": false,
+              "errors": 30,
+              "warnings": 20,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
+              "warning_codes": [
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+                },
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+                },
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+                },
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "ATTR.parentId 指向的图元 \"4298eeed923c519e\" 不存在"
+                }
+              ]
+            },
+            "after": {
+              "ok": true,
+              "errors": 0,
+              "warnings": 5,
+              "error_codes": [],
+              "warning_codes": [
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": []
+            },
+            "new_error_codes": [],
+            "passed": true
+          },
           {
             "file": "sch/Schematic1/P1.esch2",
             "baseline": {
@@ -232,10 +275,11 @@
         "added": [],
         "removed": [],
         "modified": [
+          "pcb/PCB1.epcb2",
           "sch/Schematic1/P1.esch2",
           "typec_555_breath_led.eprj3"
         ],
-        "unchanged_count": 5
+        "unchanged_count": 4
       }
     }
   ],
@@ -273,12 +317,12 @@
       },
       "value_matches": true,
       "property_mismatches": [],
-      "checked_properties": 15,
+      "checked_properties": 13,
       "after_bom_identity": {
         "LCSC Part Name": "4.7kΩ ±1% 100mW",
-        "Supplier Part": "C269713",
+        "Supplier Part": null,
         "Manufacturer": "Tyohm(幸亚电阻)",
-        "Manufacturer Part": "RMC 0603 4K7 F N",
+        "Manufacturer Part": null,
         "Supplier Footprint": "0603",
         "Value": "4.7kΩ"
       }
@@ -353,25 +397,19 @@
       }
     ],
     "erc_delta": {
-      "before_count": 1,
-      "after_count": 1,
+      "before_count": 0,
+      "after_count": 0,
       "new": [],
       "removed": [],
-      "unchanged": 1
+      "unchanged": 0
     },
     "pcb_drc_delta": {
-      "before_total": 27,
-      "after_total": 27,
-      "before_by_rule": {
-        "Common:No Connection": 26,
-        "Import Changes:Netlist Error": 1
-      },
-      "after_by_rule": {
-        "Common:No Connection": 26,
-        "Import Changes:Netlist Error": 1
-      },
-      "baseline_state": "failed",
-      "after_state": "failed",
+      "before_total": 0,
+      "after_total": 0,
+      "before_by_rule": {},
+      "after_by_rule": {},
+      "baseline_state": "passed",
+      "after_state": "passed",
       "allowed_rule": "none",
       "comparison_mode": "per_object_key",
       "new_forbidden": [],
@@ -381,6 +419,54 @@
     },
     "format": {
       "rows": [
+        {
+          "file": "pcb/PCB1.epcb2",
+          "baseline": {
+            "ok": false,
+            "errors": 30,
+            "warnings": 20,
+            "error_codes": [
+              "REF_DANGLING"
+            ],
+            "warning_codes": [
+              "SCHEMA_REQUIRED"
+            ],
+            "error_samples": [
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+              },
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+              },
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+              },
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "ATTR.parentId 指向的图元 \"4298eeed923c519e\" 不存在"
+              }
+            ]
+          },
+          "after": {
+            "ok": true,
+            "errors": 0,
+            "warnings": 5,
+            "error_codes": [],
+            "warning_codes": [
+              "SCHEMA_REQUIRED"
+            ],
+            "error_samples": []
+          },
+          "new_error_codes": [],
+          "passed": true
+        },
         {
           "file": "sch/Schematic1/P1.esch2",
           "baseline": {
@@ -431,10 +517,11 @@
     "added": [],
     "removed": [],
     "modified": [
+      "pcb/PCB1.epcb2",
       "sch/Schematic1/P1.esch2",
       "typec_555_breath_led.eprj3"
     ],
-    "unchanged_count": 5
+    "unchanged_count": 4
   },
   "verdict": "APPLIED"
 }

@@ -1,11 +1,11 @@
 # ChangePilot · ECO 变更单
 
-- **ECO 编号**：`CP-20261225-224205-817ec1`
+- **ECO 编号**：`CP-20261226-002557-817ec1`
 - **状态**：**已应用（APPLIED）**
-- **生成时间**：2026-12-25 22:42:45
-- **端到端耗时**：62.7 s
+- **生成时间**：2026-12-26 00:27:07
+- **端到端耗时**：100.3 s
 - **工程**：`/typec_555_breath_led`
-- **工程 UUID**：`095c01c0d58d3a99604cd4b47caa7cf9abdb8a21ea4d9ea2dabd7869119650ce`
+- **工程 UUID**：`0cff061efe5f9f591542d53a8421bee20d2b98163adb7814fa6245a0b8b4032e`
 - **意图前端**：None / None（rules）
 
 ## 1. 变更请求
@@ -19,8 +19,8 @@
 
 ## 2. 基线（改前实读）
 
-- 器件 10 / 网络 8 / PCB 器件 10 / ERC 1 / PCB DRC 27（failed）
-- ERC 明细：`1` 条；PCB DRC 分类：`{'Common:No Connection': 26, 'Import Changes:Netlist Error': 1}`
+- 器件 10 / 网络 8 / PCB 器件 10 / ERC 0 / PCB DRC 0（passed）
+- ERC 明细：`0` 条；PCB DRC 分类：`{}`
 
 ## 3. 影响面分析
 
@@ -33,10 +33,12 @@
 - **厂商料号**：Tyohm(幸亚电阻) / RMC 0603 4K7 F N
 - **计划提示**：
   - 器件库检索词: 4.7kΩ 0603 resistor
+  - R1 所在工程的器件库没有标准化供应商元数据；已跳过写入组件级 Supplier Part / Manufacturer Part 覆写，避免引入 ERC ATTRMATCHCODE 告警；Value / Manufacturer / LCSC Part Name 等字段照常更新。
 
 ## 4. 计划动作（typed plan）
 
 1. `set_component_properties` — 保持符号/封装/Unique ID 不变，更新 R1 的商业属性为 RMC 0603 4K7 F N（4.7kΩ）
+2. `sync_pcb` — 将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线
 
 ## 5. 验证结果
 
@@ -55,7 +57,7 @@
 ### 目标效果
 
 - `R1`：`5.1kΩ` → `4.7kΩ`，期望 `4.7kΩ`；identity 不变：True
-- BOM 身份：Supplier Part `C269713` / MPN `RMC 0603 4K7 F N` / LCSC `4.7kΩ ±1% 100mW`
+- BOM 身份：Supplier Part `None` / MPN `None` / LCSC `4.7kΩ ±1% 100mW`
 
 ### 网络等价性
 
@@ -64,23 +66,24 @@
 
 ### ERC / PCB DRC 复验（增量口径）
 
-- ERC：1 → 1；新增 0 条
-- PCB DRC：27 → 27
-  - 基线分类：`{'Common:No Connection': 26, 'Import Changes:Netlist Error': 1}`
-  - 改后分类：`{'Common:No Connection': 26, 'Import Changes:Netlist Error': 1}`
+- ERC：0 → 0；新增 0 条
+- PCB DRC：0 → 0
+  - 基线分类：`{}`
+  - 改后分类：`{}`
   - 允许的新增：`none`（实际 0 条）
   - 禁止的新增：0 条
   - 消除的基线问题：0 条
 
 ### 官方格式校验（lenient，改版文件）
 
+- `pcb/PCB1.epcb2`：基线 errors=30 → 改后 errors=0，新增错误码 无
 - `sch/Schematic1/P1.esch2`：基线 errors=1 → 改后 errors=1，新增错误码 无
 
-- **落盘变更**：修改 ['sch/Schematic1/P1.esch2', 'typec_555_breath_led.eprj3']；新增 []；删除 []
+- **落盘变更**：修改 ['pcb/PCB1.epcb2', 'sch/Schematic1/P1.esch2', 'typec_555_breath_led.eprj3']；新增 []；删除 []
 
 ## 6. 改后读回摘要
 
-- 器件 10 / 网络 8 / PCB 器件 10 / ERC 1 / PCB DRC 27（failed）
+- 器件 10 / 网络 8 / PCB 器件 10 / ERC 0 / PCB DRC 0（passed）
 - 器件 `R1` 值：`5.1kΩ` → `4.7kΩ`
 
 ## 7. 约束锁复核

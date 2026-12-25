@@ -18,16 +18,16 @@
         "pin_count": 2
       }
     },
-    "started_at": "2026-12-25T22:35:52",
+    "started_at": "2026-12-26T00:36:43",
     "schematic_phase": {
       "schematic": {
         "added": {
-          "primitiveId": "1ea7de6f34a573f6",
+          "primitiveId": "78ff11c05af1be40",
           "designator": "C4"
         },
-        "primitiveId": "1ea7de6f34a573f6",
+        "primitiveId": "78ff11c05af1be40",
         "rotation_update": {
-          "primitiveId": "1ea7de6f34a573f6",
+          "primitiveId": "78ff11c05af1be40",
           "designator": "C4"
         },
         "wires": [
@@ -44,7 +44,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "eab74f77214c48ba",
+              "primitiveId": "204ea0e632534313",
               "net": "VCC"
             }
           },
@@ -61,7 +61,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "d049a73bd87ad792",
+              "primitiveId": "f5fc1cf10a0651cb",
               "net": "VCC"
             }
           },
@@ -78,7 +78,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "2dcc9dfee7afe5eb",
+              "primitiveId": "d9ee6823948c8ee8",
               "net": "GND"
             }
           },
@@ -95,7 +95,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "70467898249d1443",
+              "primitiveId": "b4bc695bf1e0c8fb",
               "net": "GND"
             }
           }
@@ -236,12 +236,12 @@
     "result": {
       "schematic": {
         "added": {
-          "primitiveId": "1ea7de6f34a573f6",
+          "primitiveId": "78ff11c05af1be40",
           "designator": "C4"
         },
-        "primitiveId": "1ea7de6f34a573f6",
+        "primitiveId": "78ff11c05af1be40",
         "rotation_update": {
-          "primitiveId": "1ea7de6f34a573f6",
+          "primitiveId": "78ff11c05af1be40",
           "designator": "C4"
         },
         "wires": [
@@ -258,7 +258,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "eab74f77214c48ba",
+              "primitiveId": "204ea0e632534313",
               "net": "VCC"
             }
           },
@@ -275,7 +275,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "d049a73bd87ad792",
+              "primitiveId": "f5fc1cf10a0651cb",
               "net": "VCC"
             }
           },
@@ -292,7 +292,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "2dcc9dfee7afe5eb",
+              "primitiveId": "d9ee6823948c8ee8",
               "net": "GND"
             }
           },
@@ -309,7 +309,7 @@
               ]
             ],
             "result": {
-              "primitiveId": "70467898249d1443",
+              "primitiveId": "b4bc695bf1e0c8fb",
               "net": "GND"
             }
           }
@@ -459,228 +459,1032 @@
           "deleted": [],
           "errors": []
         },
-        "new_pcb_primitive_id": "bf53e7318b6ee647",
+        "new_pcb_primitive_id": "adf57b5131520e09",
         "default_placement": {
           "x": -36.087999999999994,
           "y": -269.5803999999989,
           "rotation": 0,
           "layer": 1,
-          "primitiveId": "bf53e7318b6ee647"
+          "primitiveId": "adf57b5131520e09"
         },
-        "candidates_tested": 18,
+        "candidates_tested": 90,
         "candidate_results": [
           {
-            "x": 333.8892,
+            "x": 288.8892,
             "y": 108.5878,
-            "totalCount": 17,
+            "totalCount": 10,
             "state": "failed",
             "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 15
-            }
-          },
-          {
-            "x": 358.8892,
-            "y": 108.5878,
-            "totalCount": 16,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
+              "copperThickness1oz:Safe Spacing": 10
+            },
+            "blocking_count": 10
           },
           {
             "x": 333.8892,
-            "y": 63.5878,
-            "totalCount": 16,
+            "y": 108.5878,
+            "totalCount": 6,
             "state": "failed",
             "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
+              "copperThickness1oz:Safe Spacing": 4,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 4
+          },
+          {
+            "x": 288.8892,
+            "y": 153.5878,
+            "totalCount": 6,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 6
+            },
+            "blocking_count": 6
+          },
+          {
+            "x": 378.8892,
+            "y": 108.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
           },
           {
             "x": 333.8892,
             "y": 153.5878,
-            "totalCount": 16,
+            "totalCount": 8,
             "state": "failed",
             "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
+              "copperThickness1oz:Safe Spacing": 6,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 6
           },
           {
-            "x": 388.8892,
-            "y": 108.5878,
-            "totalCount": 17,
+            "x": 288.8892,
+            "y": 198.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 378.8892,
+            "y": 153.5878,
+            "totalCount": 4,
             "state": "failed",
             "byRule": {
               "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 15
-            }
-          },
-          {
-            "x": 358.8892,
-            "y": 63.5878,
-            "totalCount": 16,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
-          },
-          {
-            "x": 358.8892,
-            "y": 153.5878,
-            "totalCount": 16,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
           },
           {
             "x": 333.8892,
-            "y": 193.5878,
-            "totalCount": 18,
+            "y": 198.5878,
+            "totalCount": 9,
             "state": "failed",
             "byRule": {
-              "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 16
-            }
+              "copperThickness1oz:Safe Spacing": 7,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 7
           },
           {
             "x": 428.8892,
             "y": 108.5878,
-            "totalCount": 20,
+            "totalCount": 10,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 8,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 8
+          },
+          {
+            "x": 288.8892,
+            "y": 248.5878,
+            "totalCount": 7,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 7
+            },
+            "blocking_count": 7
+          },
+          {
+            "x": 378.8892,
+            "y": 198.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 428.8892,
+            "y": 153.5878,
+            "totalCount": 2,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 333.8892,
+            "y": 248.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 488.8892,
+            "y": 108.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 288.8892,
+            "y": 308.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 428.8892,
+            "y": 198.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 378.8892,
+            "y": 248.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 488.8892,
+            "y": 153.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 333.8892,
+            "y": 308.5878,
+            "totalCount": 8,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 6,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 6
+          },
+          {
+            "x": 558.8892,
+            "y": 108.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 288.8892,
+            "y": 378.5878,
+            "totalCount": 6,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 4,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 4
+          },
+          {
+            "x": 428.8892,
+            "y": 248.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 488.8892,
+            "y": 198.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 378.8892,
+            "y": 308.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 558.8892,
+            "y": 153.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 333.8892,
+            "y": 378.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 488.8892,
+            "y": 248.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 428.8892,
+            "y": 308.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 288.8892,
+            "y": 458.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 558.8892,
+            "y": 198.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 378.8892,
+            "y": 378.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 333.8892,
+            "y": 458.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 488.8892,
+            "y": 308.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 558.8892,
+            "y": 248.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 428.8892,
+            "y": 378.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 378.8892,
+            "y": 458.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 288.8892,
+            "y": 548.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 558.8892,
+            "y": 308.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 488.8892,
+            "y": 378.5878,
+            "totalCount": 6,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 4,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 4
+          },
+          {
+            "x": 333.8892,
+            "y": 548.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 428.8892,
+            "y": 458.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 378.8892,
+            "y": 548.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 558.8892,
+            "y": 378.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 288.8892,
+            "y": 648.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 488.8892,
+            "y": 458.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 428.8892,
+            "y": 548.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 333.8892,
+            "y": 648.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 638.8892,
+            "y": 378.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 558.8892,
+            "y": 458.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 378.8892,
+            "y": 648.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 488.8892,
+            "y": 548.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 288.8892,
+            "y": 758.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 428.8892,
+            "y": 648.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 333.8892,
+            "y": 758.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 638.8892,
+            "y": 458.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 728.8892,
+            "y": 378.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 558.8892,
+            "y": 548.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 488.8892,
+            "y": 648.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 378.8892,
+            "y": 758.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 728.8892,
+            "y": 458.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 638.8892,
+            "y": 548.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 428.8892,
+            "y": 758.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 828.8892,
+            "y": 378.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 558.8892,
+            "y": 648.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 488.8892,
+            "y": 758.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 728.8892,
+            "y": 548.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 828.8892,
+            "y": 458.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 638.8892,
+            "y": 648.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 938.8892,
+            "y": 378.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 558.8892,
+            "y": 758.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 828.8892,
+            "y": 548.5878,
+            "totalCount": 7,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 4
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 728.8892,
+            "y": 648.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 938.8892,
+            "y": 458.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 638.8892,
+            "y": 758.5878,
+            "totalCount": 5,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 1058.8892,
+            "y": 378.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 828.8892,
+            "y": 648.5878,
+            "totalCount": 7,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 4
+            },
+            "blocking_count": 3
+          },
+          {
+            "x": 938.8892,
+            "y": 548.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 728.8892,
+            "y": 758.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 1058.8892,
+            "y": 458.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 1188.8892,
+            "y": 378.5878,
+            "totalCount": 4,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
+          },
+          {
+            "x": 938.8892,
+            "y": 648.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 828.8892,
+            "y": 758.5878,
+            "totalCount": 6,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 4,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 4
+          },
+          {
+            "x": 1058.8892,
+            "y": 548.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 1188.8892,
+            "y": 458.5878,
+            "totalCount": 3,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
+          },
+          {
+            "x": 938.8892,
+            "y": 758.5878,
+            "totalCount": 7,
             "state": "failed",
             "byRule": {
               "copperThickness1oz:Safe Spacing": 5,
-              "Common:No Connection": 15
-            }
+              "Common:No Connection": 2
+            },
+            "blocking_count": 5
           },
           {
-            "x": 388.8892,
-            "y": 63.5878,
-            "totalCount": 16,
+            "x": 1058.8892,
+            "y": 648.5878,
+            "totalCount": 3,
             "state": "failed",
             "byRule": {
               "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
           },
           {
-            "x": 388.8892,
-            "y": 153.5878,
-            "totalCount": 16,
+            "x": 1188.8892,
+            "y": 548.5878,
+            "totalCount": 3,
             "state": "failed",
             "byRule": {
               "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
+              "Common:No Connection": 2
+            },
+            "blocking_count": 1
           },
           {
-            "x": 358.8892,
-            "y": 193.5878,
-            "totalCount": 16,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
-          },
-          {
-            "x": 333.8892,
-            "y": 228.5878,
-            "totalCount": 16,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
-          },
-          {
-            "x": 428.8892,
-            "y": 63.5878,
-            "totalCount": 17,
+            "x": 1058.8892,
+            "y": 758.5878,
+            "totalCount": 4,
             "state": "failed",
             "byRule": {
               "copperThickness1oz:Safe Spacing": 2,
-              "Common:No Connection": 15
-            }
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
           },
           {
-            "x": 428.8892,
-            "y": 153.5878,
-            "totalCount": 16,
+            "x": 1188.8892,
+            "y": 648.5878,
+            "totalCount": 5,
             "state": "failed",
             "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
+              "copperThickness1oz:Safe Spacing": 3,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 3
           },
           {
-            "x": 388.8892,
-            "y": 193.5878,
-            "totalCount": 16,
+            "x": 1188.8892,
+            "y": 758.5878,
+            "totalCount": 4,
             "state": "failed",
             "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
-          },
-          {
-            "x": 478.8892,
-            "y": 108.5878,
-            "totalCount": 16,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
-          },
-          {
-            "x": 358.8892,
-            "y": 228.5878,
-            "totalCount": 16,
-            "state": "failed",
-            "byRule": {
-              "copperThickness1oz:Safe Spacing": 1,
-              "Common:No Connection": 15
-            }
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 2
+            },
+            "blocking_count": 2
           }
         ],
         "best": {
-          "x": 358.8892,
-          "y": 108.5878,
-          "totalCount": 16,
+          "x": 378.8892,
+          "y": 198.5878,
+          "totalCount": 3,
           "state": "failed",
           "byRule": {
             "copperThickness1oz:Safe Spacing": 1,
-            "Common:No Connection": 15
-          }
+            "Common:No Connection": 2
+          },
+          "blocking_count": 1
         },
         "final_move": {
           "async": true,
           "primitiveType": "Component",
           "layer": 1,
-          "x": 358.8892,
-          "y": 108.5878,
+          "x": 378.8892,
+          "y": 198.5878,
           "rotation": 0,
           "primitiveLock": false,
           "addIntoBom": true,
           "component": {
-            "libraryUuid": "856f784e9e2a968ce0ef3c1ffee720ed110120e0912e996e6f9eef202c19f642",
+            "libraryUuid": "fec3d1960f33328a4316c8b6601085755f97777e7b3f110e0a7e00b2c21c2c7a",
             "uuid": {
               "name": "0402B104J160NT",
               "source": "",
-              "uuid": "2958b847f0b81363"
+              "uuid": "a016d0f5d5c22690"
             }
           },
-          "primitiveId": "bf53e7318b6ee647",
+          "primitiveId": "adf57b5131520e09",
           "footprint": {
-            "libraryUuid": "856f784e9e2a968ce0ef3c1ffee720ed110120e0912e996e6f9eef202c19f642",
-            "uuid": "e9a11f1c23db67db",
+            "libraryUuid": "fec3d1960f33328a4316c8b6601085755f97777e7b3f110e0a7e00b2c21c2c7a",
+            "uuid": "3afb00045fcbb771",
             "name": "C0402"
           },
           "model3D": {
@@ -730,12 +1534,158 @@
           "ok": true,
           "count": 2
         },
-        "final_drc": {
-          "totalCount": 13,
-          "state": "failed",
-          "byRule": {
-            "Common:No Connection": 13
+        "autoroute": {
+          "job_id": "fe-auto-my37ssyc-391mem",
+          "status": {
+            "jobId": "fe-auto-my37ssyc-391mem",
+            "state": "completed",
+            "progress": 100,
+            "partial": false
+          },
+          "elapsed_ms": 1010,
+          "log": {
+            "logs": [
+              {
+                "at": 1798216709268,
+                "level": "info",
+                "message": "读取板模型 2%"
+              },
+              {
+                "at": 1798216709295,
+                "level": "info",
+                "message": "板模型就绪：2 层、27 焊盘、2 网络"
+              },
+              {
+                "at": 1798216709295,
+                "level": "info",
+                "message": "布线计算 10%"
+              },
+              {
+                "at": 1798216709323,
+                "level": "info",
+                "message": "布线计算 20%"
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 grid 755 x 483 pitch 1.9685 routing layers 1,2 nets 2 pairs 0 width tiers 5/8.5/10"
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 auto-cal: mm->mil clr 5.9843/5.9843 neck 5 via 20/11.811 minPadGap 7.1 "
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 existing copper kept: wires 6 skipped 0"
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 sealed precheck: none (1ms)"
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 thermal pad vias 0 reserved pin escapes 0"
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 decoupling: bound 0 failed "
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 local nets 0 failed "
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 pairs done, edges 0 failed 0 pair states 0"
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 net round 0 open -"
+              },
+              {
+                "at": 1798216709429,
+                "level": "info",
+                "message": "   0.1 segs 9 vias 0 len 228 violations 0 open - planeOpen - expanded 6689 -> routes.json"
+              },
+              {
+                "at": 1798216709430,
+                "level": "info",
+                "message": "布线算法已在 Worker 内完成，耗时 134ms"
+              },
+              {
+                "at": 1798216709430,
+                "level": "info",
+                "message": "布线完成，共 10 条过程日志"
+              },
+              {
+                "at": 1798216709430,
+                "level": "info",
+                "message": "几何清洗 88%"
+              },
+              {
+                "at": 1798216709431,
+                "level": "info",
+                "message": "几何清洗：折叠极短段 0，合并共线段 1"
+              },
+              {
+                "at": 1798216709433,
+                "level": "info",
+                "message": "写回画布 92%"
+              },
+              {
+                "at": 1798216709433,
+                "level": "info",
+                "message": "写回-createVias 93%"
+              },
+              {
+                "at": 1798216709433,
+                "level": "info",
+                "message": "写回-createLines 96%"
+              },
+              {
+                "at": 1798216709442,
+                "level": "info",
+                "message": "写回-createLines 96%"
+              },
+              {
+                "at": 1798216709487,
+                "level": "info",
+                "message": "写回-pour 99%"
+              },
+              {
+                "at": 1798216709790,
+                "level": "info",
+                "message": "写回-done 100%"
+              },
+              {
+                "at": 1798216709797,
+                "level": "info",
+                "message": "已写回：过孔 0、导线 8、新建铺铜 0、重建铺铜 2"
+              },
+              {
+                "at": 1798216709797,
+                "level": "info",
+                "message": "极速引擎布线完成"
+              }
+            ],
+            "result": null,
+            "progress": {
+              "progress": 1
+            }
           }
+        },
+        "final_drc": {
+          "totalCount": 0,
+          "state": "passed",
+          "byRule": {}
         },
         "saved": true
       }

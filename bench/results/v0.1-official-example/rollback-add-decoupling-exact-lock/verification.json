@@ -29,15 +29,15 @@
         "pcb_present": true,
         "pcb_placement": {
           "designator": "C4",
-          "primitive_id": "0ec5edbf7a787b83",
-          "x": 358.88919999999996,
-          "y": 108.58779999999999,
+          "primitive_id": "9479da765e8dbe62",
+          "x": 378.88919999999996,
+          "y": 198.5878,
           "rotation": 0.0,
           "layer": 1,
           "pcb_name": "PCB1"
         },
         "near": "R1",
-        "distance_to_near": 70.0,
+        "distance_to_near": 127.28,
         "near_ok": true
       }
     },
@@ -126,66 +126,17 @@
       "name": "PCB DRC 增量复验（对标基线，不伪造 0 违规）",
       "passed": true,
       "detail": {
-        "before_total": 15,
-        "after_total": 13,
-        "before_by_rule": {
-          "Common:No Connection": 14,
-          "Import Changes:Netlist Error": 1
-        },
-        "after_by_rule": {
-          "Common:No Connection": 13
-        },
-        "baseline_state": "failed",
-        "after_state": "failed",
+        "before_total": 0,
+        "after_total": 0,
+        "before_by_rule": {},
+        "after_by_rule": {},
+        "baseline_state": "passed",
+        "after_state": "passed",
         "allowed_rule": "new Common:No Connection ≤ 2 for add_decoupling",
         "comparison_mode": "per_object_key",
         "new_forbidden": [],
-        "new_allowed": [
-          {
-            "domain": "pcb_drc",
-            "rule": "Common",
-            "severity": "No Connection",
-            "objects": [
-              "0ec5edbf7a787b83e16"
-            ],
-            "key": "pcb_drc|Common|No Connection|0ec5edbf7a787b83e16",
-            "page": "PCB1",
-            "explanation": "Common"
-          }
-        ],
-        "removed": [
-          {
-            "domain": "pcb_drc",
-            "rule": "Common",
-            "severity": "No Connection",
-            "objects": [
-              "af904f310668056ee16"
-            ],
-            "key": "pcb_drc|Common|No Connection|af904f310668056ee16",
-            "page": "PCB1",
-            "explanation": "Common"
-          },
-          {
-            "domain": "pcb_drc",
-            "rule": "Common",
-            "severity": "No Connection",
-            "objects": [
-              "c42686f7d377f1cce13"
-            ],
-            "key": "pcb_drc|Common|No Connection|c42686f7d377f1cce13",
-            "page": "PCB1",
-            "explanation": "Common"
-          },
-          {
-            "domain": "pcb_drc",
-            "rule": "Import Changes",
-            "severity": "Netlist Error",
-            "objects": [],
-            "key": "pcb_drc|Import Changes|Netlist Error|",
-            "page": "PCB1",
-            "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference."
-          }
-        ],
+        "new_allowed": [],
+        "removed": [],
         "passed": true
       }
     },
@@ -306,15 +257,15 @@
       "pcb_present": true,
       "pcb_placement": {
         "designator": "C4",
-        "primitive_id": "0ec5edbf7a787b83",
-        "x": 358.88919999999996,
-        "y": 108.58779999999999,
+        "primitive_id": "9479da765e8dbe62",
+        "x": 378.88919999999996,
+        "y": 198.5878,
         "rotation": 0.0,
         "layer": 1,
         "pcb_name": "PCB1"
       },
       "near": "R1",
-      "distance_to_near": 70.0,
+      "distance_to_near": 127.28,
       "near_ok": true
     },
     "net_topology": {
@@ -380,66 +331,17 @@
       "unchanged": 0
     },
     "pcb_drc_delta": {
-      "before_total": 15,
-      "after_total": 13,
-      "before_by_rule": {
-        "Common:No Connection": 14,
-        "Import Changes:Netlist Error": 1
-      },
-      "after_by_rule": {
-        "Common:No Connection": 13
-      },
-      "baseline_state": "failed",
-      "after_state": "failed",
+      "before_total": 0,
+      "after_total": 0,
+      "before_by_rule": {},
+      "after_by_rule": {},
+      "baseline_state": "passed",
+      "after_state": "passed",
       "allowed_rule": "new Common:No Connection ≤ 2 for add_decoupling",
       "comparison_mode": "per_object_key",
       "new_forbidden": [],
-      "new_allowed": [
-        {
-          "domain": "pcb_drc",
-          "rule": "Common",
-          "severity": "No Connection",
-          "objects": [
-            "0ec5edbf7a787b83e16"
-          ],
-          "key": "pcb_drc|Common|No Connection|0ec5edbf7a787b83e16",
-          "page": "PCB1",
-          "explanation": "Common"
-        }
-      ],
-      "removed": [
-        {
-          "domain": "pcb_drc",
-          "rule": "Common",
-          "severity": "No Connection",
-          "objects": [
-            "af904f310668056ee16"
-          ],
-          "key": "pcb_drc|Common|No Connection|af904f310668056ee16",
-          "page": "PCB1",
-          "explanation": "Common"
-        },
-        {
-          "domain": "pcb_drc",
-          "rule": "Common",
-          "severity": "No Connection",
-          "objects": [
-            "c42686f7d377f1cce13"
-          ],
-          "key": "pcb_drc|Common|No Connection|c42686f7d377f1cce13",
-          "page": "PCB1",
-          "explanation": "Common"
-        },
-        {
-          "domain": "pcb_drc",
-          "rule": "Import Changes",
-          "severity": "Netlist Error",
-          "objects": [],
-          "key": "pcb_drc|Import Changes|Netlist Error|",
-          "page": "PCB1",
-          "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference."
-        }
-      ],
+      "new_allowed": [],
+      "removed": [],
       "passed": true
     },
     "format": {

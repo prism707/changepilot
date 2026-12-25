@@ -1,5 +1,5 @@
 {
-  "plan_id": "CP-20261225-223810-93bffb",
+  "plan_id": "CP-20261226-004030-93bffb",
   "status": "ready",
   "summary": "新增去耦电容：C4 → 100nF",
   "request": {
@@ -135,7 +135,7 @@
   "blockers": [],
   "warnings": [
     "器件库检索词: 100nF 0402 capacitor",
-    "新增去耦电容会进入原理图与 PCB 封装层；自动流程只做近目标摆放，不自动拉铜/打孔。若基线板已布线，新增网络需要工程师补布线/扇出，DRC 中相应 No Connection 会如实列入验收。"
+    "新增去耦电容会进入原理图与 PCB 封装层；放置完成后由嘉立创 EDA 官方自动布线（autoRouting）补齐新网络连线，并以回读 DRC 结果为准。"
   ],
   "precheck_locks": []
 }

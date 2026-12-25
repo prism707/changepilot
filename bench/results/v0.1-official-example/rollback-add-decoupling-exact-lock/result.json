@@ -1,7 +1,7 @@
 {
   "status": "rolled_back",
   "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-official-example\\rollback-add-decoupling-exact-lock",
-  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261225-223142\\rollback-add-decoupling-exact-lock\\eprj3-example.eprj3",
+  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261226-003022\\rollback-add-decoupling-exact-lock\\eprj3-example.eprj3",
   "request": {
     "intent": "add_decoupling",
     "target": null,
@@ -27,9 +27,9 @@
     "model": null,
     "error": null
   },
-  "plan_id": "CP-20261225-223810-93bffb",
+  "plan_id": "CP-20261226-004030-93bffb",
   "plan": {
-    "plan_id": "CP-20261225-223810-93bffb",
+    "plan_id": "CP-20261226-004030-93bffb",
     "status": "ready",
     "summary": "新增去耦电容：C4 → 100nF",
     "request": {
@@ -165,7 +165,7 @@
     "blockers": [],
     "warnings": [
       "器件库检索词: 100nF 0402 capacitor",
-      "新增去耦电容会进入原理图与 PCB 封装层；自动流程只做近目标摆放，不自动拉铜/打孔。若基线板已布线，新增网络需要工程师补布线/扇出，DRC 中相应 No Connection 会如实列入验收。"
+      "新增去耦电容会进入原理图与 PCB 封装层；放置完成后由嘉立创 EDA 官方自动布线（autoRouting）补齐新网络连线，并以回读 DRC 结果为准。"
     ],
     "precheck_locks": []
   },
@@ -186,15 +186,15 @@
   },
   "error": null,
   "timings": {
-    "started_at": "2026-12-25T22:37:44+0800",
-    "baseline_open_probe_sec": 26.38,
-    "plan_sec": 5.78,
-    "apply_sec": 54.94,
-    "after_open_probe_sec": 26.58,
+    "started_at": "2026-12-26T00:40:00+0800",
+    "baseline_open_probe_sec": 30.06,
+    "plan_sec": 4.98,
+    "apply_sec": 124.85,
+    "after_open_probe_sec": 35.12,
     "manifest_after_sec": 0.03,
-    "format_delta_sec": 6.48,
+    "format_delta_sec": 6.68,
     "verify_sec": 0.0,
-    "total_sec": 120.45
+    "total_sec": 202.1
   },
   "before_summary": {
     "project": "/eprj3-example",
@@ -205,12 +205,9 @@
     "erc_total": 0,
     "erc_errors": 0,
     "erc_warnings": 0,
-    "pcb_drc_total": 15,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 14,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "after_summary": {
     "project": "/eprj3-example",
@@ -221,11 +218,9 @@
     "erc_total": 0,
     "erc_errors": 0,
     "erc_warnings": 0,
-    "pcb_drc_total": 13,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 13
-    },
-    "pcb_drc_state": "failed"
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "eco": {
     "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-official-example\\rollback-add-decoupling-exact-lock\\ECO.md",

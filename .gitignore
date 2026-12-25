@@ -9,5 +9,7 @@ build/
 .env
 models.yaml
 runs/
+.tmp/
+.pytest_tmp/
 bench/.work/
 bench/results/models/*.raw.json

@@ -1,10 +1,10 @@
 {
-  "eco_id": "CP-20261225-223209-900b38",
+  "eco_id": "CP-20261226-003058-900b38",
   "status": "applied",
-  "generated_at": "2026-12-25 22:32:52",
-  "elapsed_sec": 70.1,
+  "generated_at": "2026-12-26 00:32:07",
+  "elapsed_sec": 104.91,
   "request": {
-    "plan_id": "CP-20261225-223209-900b38",
+    "plan_id": "CP-20261226-003058-900b38",
     "status": "ready",
     "summary": "改值：R1 → 10kΩ",
     "request": {
@@ -218,6 +218,13 @@
           "expected_value": "10kΩ",
           "strategy": "bom_alternate"
         }
+      },
+      {
+        "type": "sync_pcb",
+        "description": "将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线",
+        "params": {
+          "import_changes": true
+        }
       }
     ],
     "blockers": [],
@@ -243,12 +250,9 @@
     "erc_total": 0,
     "erc_errors": 0,
     "erc_warnings": 0,
-    "pcb_drc_total": 15,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 14,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "after_summary": {
     "project": "/eprj3-example",
@@ -259,12 +263,9 @@
     "erc_total": 0,
     "erc_errors": 0,
     "erc_warnings": 0,
-    "pcb_drc_total": 15,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 14,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "verification_passed": true,
   "verification": {
@@ -411,18 +412,12 @@
         "name": "PCB DRC 增量复验（对标基线，不伪造 0 违规）",
         "passed": true,
         "detail": {
-          "before_total": 15,
-          "after_total": 15,
-          "before_by_rule": {
-            "Common:No Connection": 14,
-            "Import Changes:Netlist Error": 1
-          },
-          "after_by_rule": {
-            "Common:No Connection": 14,
-            "Import Changes:Netlist Error": 1
-          },
-          "baseline_state": "failed",
-          "after_state": "failed",
+          "before_total": 0,
+          "after_total": 0,
+          "before_by_rule": {},
+          "after_by_rule": {},
+          "baseline_state": "passed",
+          "after_state": "passed",
           "allowed_rule": "none",
           "comparison_mode": "per_object_key",
           "new_forbidden": [],
@@ -437,9 +432,35 @@
         "passed": true,
         "detail": {
           "changed_source_files": [
+            "pcb/PCB1.epcb2",
             "sch/Schematic1/P1.esch2"
           ],
           "rows": [
+            {
+              "file": "pcb/PCB1.epcb2",
+              "baseline": {
+                "ok": true,
+                "errors": 0,
+                "warnings": 5,
+                "error_codes": [],
+                "warning_codes": [
+                  "SCHEMA_REQUIRED"
+                ],
+                "error_samples": []
+              },
+              "after": {
+                "ok": true,
+                "errors": 0,
+                "warnings": 5,
+                "error_codes": [],
+                "warning_codes": [
+                  "SCHEMA_REQUIRED"
+                ],
+                "error_samples": []
+              },
+              "new_error_codes": [],
+              "passed": true
+            },
             {
               "file": "sch/Schematic1/P1.esch2",
               "baseline": {
@@ -493,9 +514,10 @@
           "removed": [],
           "modified": [
             "eprj3-example.eprj3",
+            "pcb/PCB1.epcb2",
             "sch/Schematic1/P1.esch2"
           ],
-          "unchanged_count": 11
+          "unchanged_count": 10
         }
       }
     ],
@@ -613,18 +635,12 @@
         "unchanged": 0
       },
       "pcb_drc_delta": {
-        "before_total": 15,
-        "after_total": 15,
-        "before_by_rule": {
-          "Common:No Connection": 14,
-          "Import Changes:Netlist Error": 1
-        },
-        "after_by_rule": {
-          "Common:No Connection": 14,
-          "Import Changes:Netlist Error": 1
-        },
-        "baseline_state": "failed",
-        "after_state": "failed",
+        "before_total": 0,
+        "after_total": 0,
+        "before_by_rule": {},
+        "after_by_rule": {},
+        "baseline_state": "passed",
+        "after_state": "passed",
         "allowed_rule": "none",
         "comparison_mode": "per_object_key",
         "new_forbidden": [],
@@ -634,6 +650,31 @@
       },
       "format": {
         "rows": [
+          {
+            "file": "pcb/PCB1.epcb2",
+            "baseline": {
+              "ok": true,
+              "errors": 0,
+              "warnings": 5,
+              "error_codes": [],
+              "warning_codes": [
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": []
+            },
+            "after": {
+              "ok": true,
+              "errors": 0,
+              "warnings": 5,
+              "error_codes": [],
+              "warning_codes": [
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": []
+            },
+            "new_error_codes": [],
+            "passed": true
+          },
           {
             "file": "sch/Schematic1/P1.esch2",
             "baseline": {
@@ -683,9 +724,10 @@
       "removed": [],
       "modified": [
         "eprj3-example.eprj3",
+        "pcb/PCB1.epcb2",
         "sch/Schematic1/P1.esch2"
       ],
-      "unchanged_count": 11
+      "unchanged_count": 10
     },
     "verdict": "APPLIED"
   },

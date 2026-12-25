@@ -1,7 +1,7 @@
 {
   "status": "rolled_back",
   "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-official-example\\rollback-injected-verification",
-  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261225-223142\\rollback-injected-verification\\eprj3-example.eprj3",
+  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261226-003022\\rollback-injected-verification\\eprj3-example.eprj3",
   "request": {
     "intent": "set_value",
     "target": "R1",
@@ -24,9 +24,9 @@
     "model": null,
     "error": null
   },
-  "plan_id": "CP-20261225-224011-900b38",
+  "plan_id": "CP-20261226-004400-900b38",
   "plan": {
-    "plan_id": "CP-20261225-224011-900b38",
+    "plan_id": "CP-20261226-004400-900b38",
     "status": "ready",
     "summary": "改值：R1 → 10kΩ",
     "request": {
@@ -240,6 +240,13 @@
           "expected_value": "10kΩ",
           "strategy": "bom_alternate"
         }
+      },
+      {
+        "type": "sync_pcb",
+        "description": "将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线",
+        "params": {
+          "import_changes": true
+        }
       }
     ],
     "blockers": [],
@@ -265,15 +272,15 @@
   },
   "error": null,
   "timings": {
-    "started_at": "2026-12-25T22:39:44+0800",
-    "baseline_open_probe_sec": 26.4,
-    "plan_sec": 6.34,
-    "apply_sec": 8.94,
-    "after_open_probe_sec": 30.18,
+    "started_at": "2026-12-26T00:43:23+0800",
+    "baseline_open_probe_sec": 37.07,
+    "plan_sec": 5.45,
+    "apply_sec": 16.27,
+    "after_open_probe_sec": 36.92,
     "manifest_after_sec": 0.03,
-    "format_delta_sec": 2.81,
+    "format_delta_sec": 10.22,
     "verify_sec": 0.0,
-    "total_sec": 74.98
+    "total_sec": 106.28
   },
   "before_summary": {
     "project": "/eprj3-example",
@@ -284,12 +291,9 @@
     "erc_total": 0,
     "erc_errors": 0,
     "erc_warnings": 0,
-    "pcb_drc_total": 15,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 14,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "after_summary": {
     "project": "/eprj3-example",
@@ -300,12 +304,9 @@
     "erc_total": 0,
     "erc_errors": 0,
     "erc_warnings": 0,
-    "pcb_drc_total": 15,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 14,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "eco": {
     "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-official-example\\rollback-injected-verification\\ECO.md",

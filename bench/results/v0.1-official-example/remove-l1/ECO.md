@@ -1,11 +1,11 @@
 # ChangePilot · ECO 变更单
 
-- **ECO 编号**：`CP-20261225-223431-2931bf`
+- **ECO 编号**：`CP-20261226-003448-2931bf`
 - **状态**：**已应用（APPLIED）**
-- **生成时间**：2026-12-25 22:35:19
-- **端到端耗时**：76.5 s
+- **生成时间**：2026-12-26 00:36:00
+- **端到端耗时**：112.8 s
 - **工程**：`/eprj3-example`
-- **工程 UUID**：`c53de5913a9b9881fbecddcf3f42225b6aeed0e8c3e6590b9cbf7a6674f775b4`
+- **工程 UUID**：`fa0603d3f81e3c492951828a7b459c2b34b63c5346aaeda8dbb52d8f779f7204`
 - **意图前端**：None / None（rules）
 
 ## 1. 变更请求
@@ -18,8 +18,8 @@
 
 ## 2. 基线（改前实读）
 
-- 器件 12 / 网络 2 / PCB 器件 12 / ERC 0 / PCB DRC 15（failed）
-- ERC 明细：`0` 条；PCB DRC 分类：`{'Common:No Connection': 14, 'Import Changes:Netlist Error': 1}`
+- 器件 12 / 网络 2 / PCB 器件 12 / ERC 0 / PCB DRC 0（passed）
+- ERC 明细：`0` 条；PCB DRC 分类：`{}`
 
 ## 3. 影响面分析
 
@@ -59,12 +59,12 @@
 ### ERC / PCB DRC 复验（增量口径）
 
 - ERC：0 → 0；新增 0 条
-- PCB DRC：15 → 13
-  - 基线分类：`{'Common:No Connection': 14, 'Import Changes:Netlist Error': 1}`
-  - 改后分类：`{'Common:No Connection': 13}`
+- PCB DRC：0 → 0
+  - 基线分类：`{}`
+  - 改后分类：`{}`
   - 允许的新增：`none`（实际 0 条）
   - 禁止的新增：0 条
-  - 消除的基线问题：2 条
+  - 消除的基线问题：0 条
 
 ### 官方格式校验（lenient，改版文件）
 
@@ -75,7 +75,7 @@
 
 ## 6. 改后读回摘要
 
-- 器件 11 / 网络 2 / PCB 器件 11 / ERC 0 / PCB DRC 13（failed）
+- 器件 11 / 网络 2 / PCB 器件 11 / ERC 0 / PCB DRC 0（passed）
 - 移除器件 `L1`（原值 10uH）
 - PCB 移除 `L1`
 

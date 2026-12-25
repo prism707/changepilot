@@ -27,15 +27,15 @@
         "pcb_present": true,
         "pcb_placement": {
           "designator": "C3",
-          "primitive_id": "a4d400047f36390e",
-          "x": 1225.0,
-          "y": 325.0,
+          "primitive_id": "a2d34b189cbb8c56",
+          "x": 1180.0,
+          "y": 330.0,
           "rotation": 0.0,
           "layer": 1,
           "pcb_name": "PCB1"
         },
         "near": "U1",
-        "distance_to_near": 96.18,
+        "distance_to_near": 90.0,
         "near_ok": true
       }
     },
@@ -133,8 +133,8 @@
       "name": "ERC 复验：无新增错误或警告",
       "passed": true,
       "detail": {
-        "before_total": 1,
-        "after_total": 1,
+        "before_total": 0,
+        "after_total": 0,
         "new": [],
         "removed": []
       }
@@ -144,61 +144,17 @@
       "name": "PCB DRC 增量复验（对标基线，不伪造 0 违规）",
       "passed": true,
       "detail": {
-        "before_total": 27,
-        "after_total": 27,
-        "before_by_rule": {
-          "Common:No Connection": 26,
-          "Import Changes:Netlist Error": 1
-        },
-        "after_by_rule": {
-          "Common:No Connection": 27
-        },
-        "baseline_state": "failed",
-        "after_state": "failed",
+        "before_total": 0,
+        "after_total": 0,
+        "before_by_rule": {},
+        "after_by_rule": {},
+        "baseline_state": "passed",
+        "after_state": "passed",
         "allowed_rule": "new Common:No Connection ≤ 2 for add_decoupling",
-        "comparison_mode": "rule_count_fallback_primitive_ids_rotated",
-        "primitive_ids_rotated": 10,
-        "primitive_ids_rotated_designators": [
-          "C1",
-          "C2",
-          "D1",
-          "D2",
-          "J1",
-          "R1",
-          "R2",
-          "R3",
-          "R4",
-          "U1"
-        ],
-        "rule_deltas": {
-          "Common:No Connection": {
-            "before": 26,
-            "after": 27,
-            "delta": 1
-          },
-          "Import Changes:Netlist Error": {
-            "before": 1,
-            "after": 0,
-            "delta": -1
-          }
-        },
+        "comparison_mode": "per_object_key",
         "new_forbidden": [],
-        "new_allowed": [
-          {
-            "domain": "pcb_drc",
-            "rule": "Common",
-            "severity": "No Connection",
-            "delta": 1,
-            "key": "pcb_drc-count-delta|Common|No Connection"
-          }
-        ],
-        "removed": [
-          {
-            "rule": "Import Changes",
-            "severity": "Netlist Error",
-            "delta": -1
-          }
-        ],
+        "new_allowed": [],
+        "removed": [],
         "passed": true
       }
     },
@@ -215,14 +171,37 @@
           {
             "file": "pcb/PCB1.epcb2",
             "baseline": {
-              "ok": true,
-              "errors": 0,
-              "warnings": 50,
-              "error_codes": [],
+              "ok": false,
+              "errors": 30,
+              "warnings": 20,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
               "warning_codes": [
                 "SCHEMA_REQUIRED"
               ],
-              "error_samples": []
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+                },
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+                },
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+                },
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "ATTR.parentId 指向的图元 \"4298eeed923c519e\" 不存在"
+                }
+              ]
             },
             "after": {
               "ok": true,
@@ -321,15 +300,15 @@
       "pcb_present": true,
       "pcb_placement": {
         "designator": "C3",
-        "primitive_id": "a4d400047f36390e",
-        "x": 1225.0,
-        "y": 325.0,
+        "primitive_id": "a2d34b189cbb8c56",
+        "x": 1180.0,
+        "y": 330.0,
         "rotation": 0.0,
         "layer": 1,
         "pcb_name": "PCB1"
       },
       "near": "U1",
-      "distance_to_near": 96.18,
+      "distance_to_near": 90.0,
       "near_ok": true
     },
     "net_topology": {
@@ -408,68 +387,24 @@
       }
     ],
     "erc_delta": {
-      "before_count": 1,
-      "after_count": 1,
+      "before_count": 0,
+      "after_count": 0,
       "new": [],
       "removed": [],
-      "unchanged": 1
+      "unchanged": 0
     },
     "pcb_drc_delta": {
-      "before_total": 27,
-      "after_total": 27,
-      "before_by_rule": {
-        "Common:No Connection": 26,
-        "Import Changes:Netlist Error": 1
-      },
-      "after_by_rule": {
-        "Common:No Connection": 27
-      },
-      "baseline_state": "failed",
-      "after_state": "failed",
+      "before_total": 0,
+      "after_total": 0,
+      "before_by_rule": {},
+      "after_by_rule": {},
+      "baseline_state": "passed",
+      "after_state": "passed",
       "allowed_rule": "new Common:No Connection ≤ 2 for add_decoupling",
-      "comparison_mode": "rule_count_fallback_primitive_ids_rotated",
-      "primitive_ids_rotated": 10,
-      "primitive_ids_rotated_designators": [
-        "C1",
-        "C2",
-        "D1",
-        "D2",
-        "J1",
-        "R1",
-        "R2",
-        "R3",
-        "R4",
-        "U1"
-      ],
-      "rule_deltas": {
-        "Common:No Connection": {
-          "before": 26,
-          "after": 27,
-          "delta": 1
-        },
-        "Import Changes:Netlist Error": {
-          "before": 1,
-          "after": 0,
-          "delta": -1
-        }
-      },
+      "comparison_mode": "per_object_key",
       "new_forbidden": [],
-      "new_allowed": [
-        {
-          "domain": "pcb_drc",
-          "rule": "Common",
-          "severity": "No Connection",
-          "delta": 1,
-          "key": "pcb_drc-count-delta|Common|No Connection"
-        }
-      ],
-      "removed": [
-        {
-          "rule": "Import Changes",
-          "severity": "Netlist Error",
-          "delta": -1
-        }
-      ],
+      "new_allowed": [],
+      "removed": [],
       "passed": true
     },
     "format": {
@@ -477,14 +412,37 @@
         {
           "file": "pcb/PCB1.epcb2",
           "baseline": {
-            "ok": true,
-            "errors": 0,
-            "warnings": 50,
-            "error_codes": [],
+            "ok": false,
+            "errors": 30,
+            "warnings": 20,
+            "error_codes": [
+              "REF_DANGLING"
+            ],
             "warning_codes": [
               "SCHEMA_REQUIRED"
             ],
-            "error_samples": []
+            "error_samples": [
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+              },
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+              },
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+              },
+              {
+                "severity": "error",
+                "code": "REF_DANGLING",
+                "message": "ATTR.parentId 指向的图元 \"4298eeed923c519e\" 不存在"
+              }
+            ]
           },
           "after": {
             "ok": true,

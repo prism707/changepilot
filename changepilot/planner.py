@@ -189,6 +189,39 @@ def _property_patch(dev: dict[str, Any], existing: dict[str, Any]) -> dict[str, 
     return patch
 
 
+def _strip_legacy_supplier_overrides(
+    patch: dict[str, Any],
+    existing: dict[str, Any],
+    warnings: list[str],
+    designator: str,
+) -> dict[str, Any]:
+    """Do not inject supplier overrides into a legacy custom-device project.
+
+    In the ``typec-555-breath-led`` fixture the embedded device library carries
+    no standardized supplier metadata.  Writing component-level ``Supplier
+    Part`` / ``Manufacturer Part`` attributes onto such parts makes the editor's
+    ERC standardization check (``ATTRMATCHCODE``) warn on that component.  Keep
+    updating Value / Manufacturer / LCSC Part Name etc., but skip the two
+    override keys when the baseline component has neither, preserving ERC=0.
+    """
+    has_std = bool(
+        str(existing.get("Supplier Part") or "").strip()
+        or str(existing.get("Manufacturer Part") or "").strip()
+    )
+    if has_std:
+        return patch
+    removed = [k for k in ("Supplier Part", "Manufacturer Part") if k in patch]
+    for k in removed:
+        patch.pop(k, None)
+    if removed:
+        warnings.append(
+            f"{designator} 所在工程的器件库没有标准化供应商元数据；已跳过写入组件级 "
+            f"{' / '.join(removed)} 覆写，避免引入 ERC ATTRMATCHCODE 告警；"
+            "Value / Manufacturer / LCSC Part Name 等字段照常更新。"
+        )
+    return patch
+
+
 def build_plan_for_request(
     cli: EdaCLI | None,
     session_id: str | None,
@@ -278,6 +311,7 @@ def build_plan_for_request(
                         "自动改版只做封装不变的兼容替代，避免未经布局验证的封装变更"
                     )
                 patch = _property_patch(dev, existing.properties)
+                _strip_legacy_supplier_overrides(patch, existing.properties, warnings, req.target)
                 new_value = patch.get("Value") or req.value
                 if not same_value(new_value, req.value):
                     warnings.append(f"候选器件 Value={new_value!r} 与请求 {req.value!r} 不完全一致，请复核")
@@ -293,6 +327,14 @@ def build_plan_for_request(
                         },
                     )
                 )
+                if state.pcb_components:
+                    actions.append(
+                        Action(
+                            type="sync_pcb",
+                            description="将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线",
+                            params={"import_changes": True},
+                        )
+                    )
                 impact["device"] = device
         impact["target"] = req.target
         impact["neighbors"] = state.neighbors(req.target)
@@ -325,6 +367,7 @@ def build_plan_for_request(
                         "跨封装替换需要布局重布与 DRC 验证，不在自动 ECO 范围"
                     )
                 patch = _property_patch(dev, existing.properties)
+                _strip_legacy_supplier_overrides(patch, existing.properties, warnings, req.target)
                 actions.append(
                     Action(
                         type="set_component_properties",
@@ -337,6 +380,14 @@ def build_plan_for_request(
                         },
                     )
                 )
+                if state.pcb_components:
+                    actions.append(
+                        Action(
+                            type="sync_pcb",
+                            description="将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线",
+                            params={"import_changes": True},
+                        )
+                    )
         impact["target"] = req.target
         impact["neighbors"] = state.neighbors(req.target)
         impact["target_nets"] = target_nets
@@ -437,8 +488,8 @@ def build_plan_for_request(
                 device["raw"] = dev
                 device["pin_count"] = len(pins)
                 warnings.append(
-                    "新增去耦电容会进入原理图与 PCB 封装层；自动流程只做近目标摆放，不自动拉铜/打孔。"
-                    "若基线板已布线，新增网络需要工程师补布线/扇出，DRC 中相应 No Connection 会如实列入验收。"
+                    "新增去耦电容会进入原理图与 PCB 封装层；放置完成后由嘉立创 EDA 官方自动布线（autoRouting）补齐新网络连线，"
+                    "并以回读 DRC 结果为准。"
                 )
                 actions.append(
                     Action(

@@ -8,12 +8,12 @@
     "sha256": "1bb5809aa97fd4fac8ce3cda1babafe946d8e26202c4307805ea13d84f4d6108"
   },
   "pcb/PCB1.epcb2": {
-    "size": 147659,
-    "sha256": "ebb4477a5923fb941d7df968b8f6eff5ae6115454bc24132339cdb76bf9bb48b"
+    "size": 171787,
+    "sha256": "664855df9bf0e2d9ff23fb08d75cdab1dc380a049b77d70b1fa98add15ee7839"
   },
   "sch/Schematic1/P1.esch2": {
-    "size": 263878,
-    "sha256": "e55ac168f777e17a321f54ca0ae5c3caa2bce8f234c90b02a31894bc75294d18"
+    "size": 260119,
+    "sha256": "8b5558e178fa748ff5b3fb295e595b85411ff15e54c1affe7b16ba6deecfabe3"
   },
   "sch/Schematic1/Schematic1.ecfg": {
     "size": 306,
@@ -25,6 +25,6 @@
   },
   "typec_555_breath_led.eprj3": {
     "size": 1713,
-    "sha256": "8971c013224b0a4b42486cb371b9a0f2d5d5ae68a337ff038a9748276c67aeaa"
+    "sha256": "68df4e70d2f523c0a5cb04c9a0cc75fdfa765c88a6d0452001fc6eef721c147c"
   }
 }

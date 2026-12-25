@@ -1,7 +1,7 @@
 {
   "status": "rejected_plan",
   "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-official-example\\reject-remove-locked-l1",
-  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261225-223142\\reject-remove-locked-l1\\eprj3-example.eprj3",
+  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261226-003022\\reject-remove-locked-l1\\eprj3-example.eprj3",
   "request": {
     "intent": "remove_component",
     "target": "L1",
@@ -24,9 +24,9 @@
     "model": null,
     "error": null
   },
-  "plan_id": "CP-20261225-223742-2931bf",
+  "plan_id": "CP-20261226-003958-2931bf",
   "plan": {
-    "plan_id": "CP-20261225-223742-2931bf",
+    "plan_id": "CP-20261226-003958-2931bf",
     "status": "rejected",
     "summary": "移除器件：L1",
     "request": {
@@ -75,10 +75,10 @@
   "rollback": null,
   "error": null,
   "timings": {
-    "started_at": "2026-12-25T22:37:22+0800",
-    "baseline_open_probe_sec": 19.42,
+    "started_at": "2026-12-26T00:39:17+0800",
+    "baseline_open_probe_sec": 41.36,
     "plan_sec": 0.0,
-    "total_sec": 20.96
+    "total_sec": 43.09
   },
   "before_summary": {
     "project": "/eprj3-example",
@@ -89,12 +89,9 @@
     "erc_total": 0,
     "erc_errors": 0,
     "erc_warnings": 0,
-    "pcb_drc_total": 15,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 14,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "after_summary": null,
   "eco": {

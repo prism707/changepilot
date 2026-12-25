@@ -1,11 +1,11 @@
 # ChangePilot · ECO 变更单
 
-- **ECO 编号**：`CP-20261225-223319-1f4008`
+- **ECO 编号**：`CP-20261226-003248-1f4008`
 - **状态**：**已应用（APPLIED）**
-- **生成时间**：2026-12-25 22:34:02
-- **端到端耗时**：69.7 s
+- **生成时间**：2026-12-26 00:34:07
+- **端到端耗时**：119.7 s
 - **工程**：`/eprj3-example`
-- **工程 UUID**：`ee4d989f506300e69e4e2032649efaaaa402ab49974a4974204b8b42df6d4b17`
+- **工程 UUID**：`8e14af8c65cfbbae486fcd082469dad12b62424e3aba503e2eae7febaad8a905`
 - **意图前端**：None / None（rules）
 
 ## 1. 变更请求
@@ -19,8 +19,8 @@
 
 ## 2. 基线（改前实读）
 
-- 器件 12 / 网络 2 / PCB 器件 12 / ERC 0 / PCB DRC 15（failed）
-- ERC 明细：`0` 条；PCB DRC 分类：`{'Common:No Connection': 14, 'Import Changes:Netlist Error': 1}`
+- 器件 12 / 网络 2 / PCB 器件 12 / ERC 0 / PCB DRC 0（passed）
+- ERC 明细：`0` 条；PCB DRC 分类：`{}`
 
 ## 3. 影响面分析
 
@@ -34,6 +34,7 @@
 ## 4. 计划动作（typed plan）
 
 1. `set_component_properties` — 采用兼容替代料 AC0201FR-0710KL（C144833）替换 R1 的商业/BOM 属性，保持符号、封装与布局绑定不变
+2. `sync_pcb` — 将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线
 
 ## 5. 验证结果
 
@@ -62,22 +63,23 @@
 ### ERC / PCB DRC 复验（增量口径）
 
 - ERC：0 → 0；新增 0 条
-- PCB DRC：15 → 15
-  - 基线分类：`{'Common:No Connection': 14, 'Import Changes:Netlist Error': 1}`
-  - 改后分类：`{'Common:No Connection': 14, 'Import Changes:Netlist Error': 1}`
+- PCB DRC：0 → 0
+  - 基线分类：`{}`
+  - 改后分类：`{}`
   - 允许的新增：`none`（实际 0 条）
   - 禁止的新增：0 条
   - 消除的基线问题：0 条
 
 ### 官方格式校验（lenient，改版文件）
 
+- `pcb/PCB1.epcb2`：基线 errors=0 → 改后 errors=0，新增错误码 无
 - `sch/Schematic1/P1.esch2`：基线 errors=1 → 改后 errors=1，新增错误码 无
 
-- **落盘变更**：修改 ['eprj3-example.eprj3', 'sch/Schematic1/P1.esch2']；新增 []；删除 []
+- **落盘变更**：修改 ['eprj3-example.eprj3', 'pcb/PCB1.epcb2', 'sch/Schematic1/P1.esch2']；新增 []；删除 []
 
 ## 6. 改后读回摘要
 
-- 器件 12 / 网络 2 / PCB 器件 12 / ERC 0 / PCB DRC 15（failed）
+- 器件 12 / 网络 2 / PCB 器件 12 / ERC 0 / PCB DRC 0（passed）
 - 器件 `R1` 值：`4.7kΩ` → `10kΩ`
 
 ## 7. 约束锁复核

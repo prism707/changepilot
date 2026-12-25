@@ -1,7 +1,7 @@
 {
   "status": "rejected_plan",
   "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-reject-remove-locked-u1",
-  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261225-224142\\real-reject-remove-locked-u1\\typec_555_breath_led.eprj3",
+  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261226-002527\\real-reject-remove-locked-u1\\typec_555_breath_led.eprj3",
   "request": {
     "intent": "remove_component",
     "target": "U1",
@@ -24,9 +24,9 @@
     "model": null,
     "error": null
   },
-  "plan_id": "CP-20261225-224517-d8a951",
+  "plan_id": "CP-20261226-002952-d8a951",
   "plan": {
-    "plan_id": "CP-20261225-224517-d8a951",
+    "plan_id": "CP-20261226-002952-d8a951",
     "status": "rejected",
     "summary": "移除器件：U1",
     "request": {
@@ -79,10 +79,10 @@
   "rollback": null,
   "error": null,
   "timings": {
-    "started_at": "2026-12-25T22:44:50+0800",
-    "baseline_open_probe_sec": 27.09,
-    "plan_sec": 0.01,
-    "total_sec": 28.83
+    "started_at": "2026-12-26T00:29:27+0800",
+    "baseline_open_probe_sec": 24.9,
+    "plan_sec": 0.0,
+    "total_sec": 26.58
   },
   "before_summary": {
     "project": "/typec_555_breath_led",
@@ -90,15 +90,12 @@
     "components": 10,
     "nets": 8,
     "pcb_components": 10,
-    "erc_total": 1,
+    "erc_total": 0,
     "erc_errors": 0,
-    "erc_warnings": 1,
-    "pcb_drc_total": 27,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 26,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "erc_warnings": 0,
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "after_summary": null,
   "eco": {

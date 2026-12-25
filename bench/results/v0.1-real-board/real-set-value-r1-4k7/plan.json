@@ -1,5 +1,5 @@
 {
-  "plan_id": "CP-20261225-224205-817ec1",
+  "plan_id": "CP-20261226-002557-817ec1",
   "status": "ready",
   "summary": "改值：R1 → 4.7kΩ",
   "request": {
@@ -171,9 +171,7 @@
         "designator": "R1",
         "properties_patch": {
           "LCSC Part Name": "4.7kΩ ±1% 100mW",
-          "Supplier Part": "C269713",
           "Manufacturer": "Tyohm(幸亚电阻)",
-          "Manufacturer Part": "RMC 0603 4K7 F N",
           "Supplier Footprint": "0603",
           "JLCPCB Part Class": "Extended Part",
           "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
@@ -189,11 +187,19 @@
         "expected_value": "4.7kΩ",
         "strategy": "bom_alternate"
       }
+    },
+    {
+      "type": "sync_pcb",
+      "description": "将属性变更同步到 PCB（importChanges），清除原理图/PCB 之间的 Netlist Error 并保持既有布线",
+      "params": {
+        "import_changes": true
+      }
     }
   ],
   "blockers": [],
   "warnings": [
-    "器件库检索词: 4.7kΩ 0603 resistor"
+    "器件库检索词: 4.7kΩ 0603 resistor",
+    "R1 所在工程的器件库没有标准化供应商元数据；已跳过写入组件级 Supplier Part / Manufacturer Part 覆写，避免引入 ERC ATTRMATCHCODE 告警；Value / Manufacturer / LCSC Part Name 等字段照常更新。"
   ],
   "precheck_locks": []
 }

@@ -91,6 +91,18 @@ def extract_json_object(stdout: str, stderr: str = "") -> dict[str, Any]:
     raise EdaCliError(f"无法解析 lceda-pro CLI 输出: {detail}")
 
 
+def _default_tmpdir() -> Path:
+    """Keep transient invoke scripts beside the repo instead of the system temp drive.
+
+    The project lives on D: while Windows %TEMP% is on C:, and C: is space
+    constrained.  ``CHANGEPILOT_TMPDIR`` overrides the default if needed.
+    """
+    env = os.environ.get("CHANGEPILOT_TMPDIR")
+    if env:
+        return Path(env).expanduser()
+    return Path(__file__).resolve().parent.parent / ".tmp"
+
+
 class EdaCLI:
     """Stateful launcher for the official CLI.  Sessions are explicit."""
 
@@ -100,9 +112,8 @@ class EdaCLI:
         tmpdir: str | os.PathLike[str] | None = None,
     ) -> None:
         self.exe = find_eda_exe(exe)
-        self.tmpdir = Path(tmpdir) if tmpdir else None
-        if self.tmpdir:
-            self.tmpdir.mkdir(parents=True, exist_ok=True)
+        self.tmpdir = Path(tmpdir).expanduser() if tmpdir else _default_tmpdir()
+        self.tmpdir.mkdir(parents=True, exist_ok=True)
 
     # ------------------------------------------------------------------
     # low-level process helper
@@ -245,14 +256,9 @@ class EdaCLI:
 
     def invoke(self, session_id: str, code: str, *, timeout: float = 120.0) -> Any:
         """Run a JS async function body inside the real EDA editor session."""
-        if self.tmpdir:
-            fd, name = tempfile.mkstemp(prefix="cp_", suffix=".js", dir=str(self.tmpdir))
-            os.close(fd)
-            path = Path(name)
-        else:
-            fd, name = tempfile.mkstemp(prefix="cp_", suffix=".js")
-            os.close(fd)
-            path = Path(name)
+        fd, name = tempfile.mkstemp(prefix="cp_", suffix=".js", dir=str(self.tmpdir))
+        os.close(fd)
+        path = Path(name)
         try:
             path.write_text(code, encoding="utf-8")
             payload = self._exec(
@@ -276,14 +282,9 @@ class EdaCLI:
 
     def invoke_with_meta(self, session_id: str, code: str, *, timeout: float = 120.0) -> dict[str, Any]:
         """Like :meth:`invoke` but keeps duration/logs metadata from the CLI."""
-        if self.tmpdir:
-            fd, name = tempfile.mkstemp(prefix="cp_", suffix=".js", dir=str(self.tmpdir))
-            os.close(fd)
-            path = Path(name)
-        else:
-            fd, name = tempfile.mkstemp(prefix="cp_", suffix=".js")
-            os.close(fd)
-            path = Path(name)
+        fd, name = tempfile.mkstemp(prefix="cp_", suffix=".js", dir=str(self.tmpdir))
+        os.close(fd)
+        path = Path(name)
         try:
             path.write_text(code, encoding="utf-8")
             payload = self._exec(

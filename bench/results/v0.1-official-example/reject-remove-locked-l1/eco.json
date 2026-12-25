@@ -1,10 +1,10 @@
 {
-  "eco_id": "CP-20261225-223742-2931bf",
+  "eco_id": "CP-20261226-003958-2931bf",
   "status": "rejected_plan",
-  "generated_at": "2026-12-25 22:37:43",
-  "elapsed_sec": 20.96,
+  "generated_at": "2026-12-26 00:40:00",
+  "elapsed_sec": 43.09,
   "request": {
-    "plan_id": "CP-20261225-223742-2931bf",
+    "plan_id": "CP-20261226-003958-2931bf",
     "status": "rejected",
     "summary": "移除器件：L1",
     "request": {
@@ -63,12 +63,9 @@
     "erc_total": 0,
     "erc_errors": 0,
     "erc_warnings": 0,
-    "pcb_drc_total": 15,
-    "pcb_drc_by_rule": {
-      "Common:No Connection": 14,
-      "Import Changes:Netlist Error": 1
-    },
-    "pcb_drc_state": "failed"
+    "pcb_drc_total": 0,
+    "pcb_drc_by_rule": {},
+    "pcb_drc_state": "passed"
   },
   "after_summary": null,
   "verification_passed": null,
