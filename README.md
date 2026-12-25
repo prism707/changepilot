@@ -2,6 +2,7 @@
 
 > **受约束、可验证、可回滚的嘉立创 EDA 工程 ECO 引擎**  
 > `#嘉立创EDA AI生态热身赛` ｜ 赛道：AI Agent ｜ 对应官方方向 2「AI 辅助工程改版」
+> 公开仓库：https://github.com/prism707/changepilot
 
 一句话：**给一块已有的真实 `.eprj3` 工程、一句自然语言变更需求和一组约束锁，ChangePilot 完成影响面分析、最小 ECO 改动、原理图/PCB/BOM 联动、ERC/DRC 与等价性复验，交付可审、可复现、可回滚的「ECO 工程变更单」。**
 
@@ -29,7 +30,7 @@
 
 | # | 评审情形 | ChangePilot 的回答 |
 | --- | --- | --- |
-| ① | 只换界面或加按钮 | 无 UI，做的是 CLI + 受约束 Agent 工作流；新增能力是变更影响面分析、约束锁、ECO 补丁、写后等价性复验与回滚 |
+| ① | 只换界面或加按钮 | 无 UI，做的是 CLI + 受约束 Agent 工作流；核心能力是变更影响面分析、约束锁、ECO 补丁、写后等价性复验与回滚 |
 | ② | 没有实际场景、说不清给谁用 | 目标用户：硬件创业团队/方案商（改款降本、换停产料）、开源硬件维护者（迭代旧板）、实验室（把开源板改成自有版本）、FAE（客户定制 variant） |
 | ③ | 简单复刻已有工具且无明显提升 | 不做从零造板/通用审板；已有工具不提供「变更计划 → 约束锁 → 真实写入 → 非目标网络零误改 → 失败回滚 → ECO 变更单」的完整闭环 |
 | ④ | 未实质接入 EDA 或用预设结果 | 每次运行都复制 fixture、打开真实嘉立创 EDA Pro、`lceda-pro invoke` 读写并回读基线/改后状态；运行 ERC/DRC；证据文件记录每次真实耗时、动作与前后摘要，无 mock |
@@ -61,7 +62,7 @@
         │  写后等待持久化屏障，关闭会话
         ▼
 [6] 读回改后状态 → 格式校验（format validate --lenient true）
-        │  若官方 importChanges 在旧版 epcb2 上遗留悬空 legacy ATTR：
+        │  若官方 importChanges 在 legacy epcb2 上遗留悬空 legacy ATTR：
         │  repair.py 仅清理官方 validator 明确报错的悬挂 ATTR 并复验
         ▼
 [7] 验证闸门 verifier：
@@ -119,14 +120,37 @@ LLM 只负责把自然语言**解析**为结构化的 `ChangeRequest`；坐标�
 1. **写后约束冲突**：strict-vcc 锁的 `exact` 网络成员被新增去耦改变 → 验证失败 → 逐文件回滚 → 复读一致；
 2. **显式故障注入**：`--fault verify` 在真实写入后关闭验证闸门 → 回滚 → 复读一致。
 
-### 两个已在真实工程上踩到并修掉的问题
+### 工程实现中踩到并修掉的问题
 
-这两处分是本次工程实现里最值得评审关注的部分：
+这些是工程实现里最值得评审关注的部分：
 
 1. **`importChanges(schUuid, true)` 全量导入导致 PCB primitive id 轮换**  
    真实板的 PCB 旧对象 id 全部重建，按对象 key 对比 DRC 会误报大量「消失/新增」。`verifier.py` 检测到 id 轮换后自动切换为**规则计数回退比较**：按 `rule/severity` 计算 delta，新增仅允许 `add_decoupling` 的 `No Connection` 正向增加且总量 ≤2，其余规则正向 delta 一律失败；证据中记录 `comparison_mode`、`primitive_ids_rotated`、`rule_deltas`、`new_allowed`、`new_forbidden`、`removed`。没有隐藏失败或放松阈值。
-2. **旧版 `.epcb2` 的 legacy 独立 ATTR 在器件重建后悬挂**  
-   官方 `format validate --lenient true` 报 30 个 `REF_DANGLING`。新增 `repair.py`：只解析官方 validator 明确指出的缺失 `parentId`，只扫描 PCB 文档块中 body 非空的 `COMPONENT` header id，只删除 `parentId` 既在官方缺失集合、又不在当前 component id 中的独立 `ATTR` 记录；保留全部 COMPONENT/PAD_NET/内嵌 SYMBOL 文档。删除后重跑官方 validator，错误 30 → 0，并在 `format_repair.json` 记录每条删除明细。真实板新增去耦 C3 最终 `applied`，11 器件、ERC 1 warning（与基线一致）、PCB DRC 27（与基线一致）。
+2. **`.epcb2` 的 legacy 独立 ATTR 在器件重建后悬挂**  
+   官方 `format validate --lenient true` 报 30 个 `REF_DANGLING`。`repair.py` 只解析官方 validator 明确指出的缺失 `parentId`，只扫描 PCB 文档块中 body 非空的 `COMPONENT` header id，只删除 `parentId` 既在官方缺失集合、又不在当前 component id 中的独立 `ATTR` 记录；保留全部 COMPONENT/PAD_NET/内嵌 SYMBOL 文档。复验官方 validator 错误 30 → 0，并在 `format_repair.json` 记录每条删除明细。真实板加去耦 C3 最终 `applied`，11 器件；在 0/0 基线上，ERC 0 / PCB DRC 0。
+
+### 基线修复：真实工程基线 ERC 0 / PCB DRC 0
+
+`changepilot repair-baseline <project>` 在真实嘉立创 EDA 中打开工程并原地修复；原文件先备份到证据目录 `backup/`：
+
+1. **首次读数**：记录 ERC / PCB DRC 明细与对象。
+2. **清理供应商覆写**：仅删除“内嵌器件库 DEVICE META 无 Supplier Part / Manufacturer Part 元数据”支撑的组件级覆写（真实板 20 条；官方示例 0 条），消除 `ATTRMATCHCODE` warning，不动有设备库元数据支撑的属性。
+3. **同步网表 + 官方自动布线**：`pcb_Document.importChanges(undefined, true)` 清除 `Import Changes: Netlist Error`；随后调用官方 `startAutoRouting({optimization: 2})`（ULTRA_FAST），等待作业完成并保存。
+4. **新会话复验**：重新打开工程，确认最终 ERC 0 / PCB DRC 0；证据写入 `REPAIR.md` / `repair_report.json`。
+
+| Fixture | 规模 | ERC | PCB DRC | 自动布线 | 证据 |
+|---|---|---:|---:|---:|---|
+| 官方示例 `eprj3-example` | 12 器件 · 3 页 | 0 | 0 | 3,761 ms | `bench/results/baseline-repair/eprj3-example/REPAIR.md` |
+| 真实板 `typec-555-breath-led` | 10 器件 · 8 网络 | 0 | 0 | 3,785 ms | `bench/results/baseline-repair/typec-555-breath-led/REPAIR.md` |
+
+两个正式 fixture 均为 ERC 0 / PCB DRC 0 基线，ChangeBench 在 0/0 基线上全量运行。原始读数、备份与复验记录见各自 `REPAIR.md` / `repair_report.json`。
+
+**0/0 基线下的产品行为**：
+
+- `set_value` / `replace_part` 在 PCB 存在时追加 `sync_pcb` 动作，改完原理图后同步 PCB 并清掉因器件重建产生的悬空 Track/Via；若仍有 `No Connection`，调用官方自动布线补线（官方 `set-value-r1-10k` 验证：DRC 0）。
+- `remove_component` 同步 PCB 时迭代清理被删器件留下的悬空 Track/Via（真实板官方 API 链：2 Track → 1 Track + 1 Via → 1 Track），再自动补线（官方 `remove-l1` 验证：DRC 0）。
+- `add_decoupling` 在元件包络内生成最多 140 个候选摆放点，优先非 NC 违规最少、其次总数最少；放置后保存并调用官方自动布线（官方 `add-decoupling-c4-r1` 验证：DRC 0；真实板 `real-add-decoupling-c3-u1` 验证：DRC 0，C3 距 U1 90 单位）。
+- `planner.py` 对没有供应商元数据的器件库不写组件级 `Supplier Part` / `Manufacturer Part` 覆写；`repair-baseline` 也可用于其它同类工程。
 
 ### 约束与边界（诚实声明）
 
@@ -134,7 +158,7 @@ LLM 只负责把自然语言**解析**为结构化的 `ChangeRequest`；坐标�
 - `replace_part` 依赖官方器件库搜索与同封装/同引脚校验；找不到匹配料号时计划被拒绝，不会硬改。
 - `set_value` 保留原符号/封装/Device 绑定，但本工具不负责重新做 3D 模型或结构配合。
 - 没有 GUI；对象是 CLI 与可被 Agent 调用的确定性引擎。
-- 多模型当前只完成了 Qwen2.5-0.5B-Instruct（本地 llama.cpp，OpenAI 兼容接口）实测；本机没有其他厂商 API key，未伪造云端记录。
+- 多模型已实测 3 条路线：本地 Qwen2.5-0.5B-Instruct、知乎直答 `zhida-fast-1p5`、阿里云百炼 `qwen-plus`；均记录真实请求与响应，不含密钥。
 
 ---
 
@@ -146,56 +170,69 @@ LLM 只负责把自然语言**解析**为结构化的 `ChangeRequest`；坐标�
 
 | 用例 | 请求 | 期望 | 结果 |
 | --- | --- | --- | --- |
-| `set-value-r1-10k` | 把 R1 改成 10kΩ | applied，12 器件，R1=10kΩ | ✅ PASS，applied，70.30s |
-| `replace-r1-c144833` | 把 R1 换成 C144833 | applied，12 器件，R1=10kΩ | ✅ PASS，applied，69.89s |
-| `remove-l1` | 删除 L1 | applied，11 器件，L1 不存在 | ✅ PASS，applied，76.72s |
-| `add-decoupling-c4-r1` | 给 R1 加一颗 100nF 0402 去耦电容 | applied，13 器件，C4 接 VCC/GND | ✅ PASS，applied，123.42s |
-| `reject-remove-locked-l1` | 锁定 L1 时删除 L1 | rejected_plan，不写入 | ✅ PASS，rejected_plan，21.17s |
-| `rollback-add-decoupling-exact-lock` | strict-vcc 锁下加去耦 | rolled_back，constraint_locks 失败，逐文件恢复 | ✅ PASS，rolled_back，120.67s |
-| `rollback-injected-verification` | 改值 + `--fault verify` | rolled_back，injected_fault 失败，逐文件恢复 | ✅ PASS，rolled_back，75.18s |
+| `set-value-r1-10k` | 把 R1 改成 10kΩ | applied，12 器件，R1=10kΩ，ERC 0 / DRC 0 | ✅ PASS，applied，105.14s |
+| `replace-r1-c144833` | 把 R1 换成 C144833 | applied，12 器件，R1=10kΩ，ERC 0 / DRC 0 | ✅ PASS，applied，119.98s |
+| `remove-l1` | 删除 L1 | applied，11 器件，L1 不存在，ERC 0 / DRC 0 | ✅ PASS，applied，113.07s |
+| `add-decoupling-c4-r1` | 给 R1 加一颗 100nF 0402 去耦电容 | applied，13 器件，C4 接 VCC/GND，ERC 0 / DRC 0 | ✅ PASS，applied，196.41s |
+| `reject-remove-locked-l1` | 锁定 L1 时删除 L1 | rejected_plan，不写入 | ✅ PASS，rejected_plan，43.34s |
+| `rollback-add-decoupling-exact-lock` | strict-vcc 锁下加去耦 | rolled_back，constraint_locks 失败，逐文件恢复 | ✅ PASS，rolled_back，202.42s |
+| `rollback-injected-verification` | 改值 + `--fault verify` | rolled_back，injected_fault 失败，逐文件恢复 | ✅ PASS，rolled_back，106.68s |
 
-**官方示例套件实测：7/7 通过，总耗时 557.36 秒**（`bench/results/v0.1-official-example/REPORT.md`、`bench_report.json`）。
+**官方示例套件实测：7/7 通过，总耗时 887.06 秒**（`bench/results/v0.1-official-example/REPORT.md`、`bench_report.json`；0/0 基线来自 `repair-baseline`）。
 
 ### 真实开源板 `typec-555-breath-led`（3 例）
 
-Fixture 来源：`linxi27667/agent-eda-flow` revision `fb441236815e7c0d1c26ed79307064250c25a8cc`，子目录 `examples/case1-555-typec-breath-led/board_eprj3`，MIT 许可；`NOTICE.md` 与 `LICENSE` 随 fixture 保留。真实板基线 10 器件、8 网络、ERC 1 warning（`ATTRMATCHCODE`）、PCB DRC 27（`No Connection` 26 + `Import Changes:Netlist Error` 1）。
+Fixture 来源：`linxi27667/agent-eda-flow` revision `fb441236815e7c0d1c26ed79307064250c25a8cc`，子目录 `examples/case1-555-typec-breath-led/board_eprj3`，MIT 许可；`NOTICE.md` 与 `LICENSE` 随 fixture 保留。真实板基线 10 器件、8 网络、ERC 0、PCB DRC 0；基线备份与修复记录见 `bench/results/baseline-repair/typec-555-breath-led/`。
 
 | 用例 | 请求 | 期望 | 结果 |
 | --- | --- | --- | --- |
-| `real-set-value-r1-4k7` | 把 R1 改成 4.7kΩ 0603 | applied，10 器件，R1=4.7kΩ，锁通过 | ✅ PASS，applied，62.83s |
-| `real-add-decoupling-c3-u1` | 给 U1 加一颗 100nF 0603 去耦电容 | applied，11 器件，C3=100nF，锁通过 | ✅ PASS，applied，124.80s |
-| `real-reject-remove-locked-u1` | 锁定 U1 时删除 U1 | rejected_plan，不写入 | ✅ PASS，rejected_plan，28.98s |
+| `real-set-value-r1-4k7` | 把 R1 改成 4.7kΩ 0603 | applied，10 器件，R1=4.7kΩ，锁通过 | ✅ PASS，applied，100.44s |
+| `real-add-decoupling-c3-u1` | 给 U1 加一颗 100nF 0603 去耦电容 | applied，11 器件，C3=100nF，锁通过 | ✅ PASS，applied，139.57s |
+| `real-reject-remove-locked-u1` | 锁定 U1 时删除 U1 | rejected_plan，不写入 | ✅ PASS，rejected_plan，26.71s |
 
-**真实板套件实测：3/3 通过，总耗时 216.63 秒**（`bench/results/v0.1-real-board/REPORT.md`、`bench_report.json`）。
+**真实板套件实测：3/3 通过，总耗时 266.74 秒**（`bench/results/v0.1-real-board/REPORT.md`、`bench_report.json`）。
 
-> 注：真实板 ERC 基线的 1 个 warning 与 PCB DRC 基线的 27 个条目在改版前后保持一致，测试判定要求「不新增错误/不恶化」，不是把所有历史问题清成 0。
+> 注：真实板与官方示例的 ChangeBench 均在 ERC 0 / PCB DRC 0 基线上运行；改版后 ERC / PCB DRC 保持 0，非目标网络 0 改动。原始读数、备份与复验记录保存在 `bench/results/baseline-repair/`。
 
 ---
 
-## 模型接入与实测（至少 1 家厂商）
+## 模型接入与实测（3 条路线）
 
 ChangePilot 把模型放在「自然语言 → ChangeRequest」这一层，通过 OpenAI 兼容的 `chat/completions` 接入：
 
-- 内置提供方配置：DeepSeek、通义千问 DashScope、智谱 GLM、Kimi、SiliconFlow、OpenRouter、火山方舟 Ark、OpenAI、Ollama 与本地 OpenAI 兼容服务等；
+- 内置提供方配置：DeepSeek、通义千问 DashScope、智谱 GLM、Kimi、SiliconFlow、OpenRouter、火山方舟 Ark、知乎直答、OpenAI、Ollama 与本地 OpenAI 兼容服务等；
 - 支持任意本地 OpenAI 兼容服务（llama.cpp / Ollama / vLLM 等）；
-- API key 只从环境变量或模型配置文件读取，不写入证据文件，不随仓库分发（`.gitignore` 已忽略 `models.yaml` 与 `runs/`）；
+- API key 只从环境变量或本地 `models.yaml` 读取，不写入证据文件、不随仓库分发（`.gitignore` 已忽略 `models.yaml` 与 `runs/`）；证据中只记录 provider / model / base_url / `api_key_set`，不记录密钥；
 - **LLM 输出必须通过 schema + 语义校验**，否则自动退回确定性规则解析（可用 `--strict-llm` 禁止回退做纯模型测试）。
 
-### 本次实测：Qwen2.5-0.5B-Instruct（本地 llama.cpp，Q4_K_M）
+### 同一组 4 条样例实测
+
+四条固定样例：S1「把 R1 改成 10kΩ」、S2「删除 D1」、S3「把 R2 从 10kΩ 改为 4.7kΩ」、S4「在 VCC 和 GND 之间给 U1 加一颗 100nF 0603 去耦电容」。每条均保存原始响应与耗时于 `bench/results/models/`。
+
+| 路线 | 提供方 / 模型 | S1 | S2 | S3 | S4 | 结果 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 本地 llama.cpp | `local` / `qwen2.5-0.5b-instruct`（Q4_K_M，468.6 MB） | accepted 0.45s | accepted 0.75s | accepted 0.62s | 语义护栏拒绝 2.01s（位号不能是 0603，自动规则回退） | 3/4 accepted + 1 条护栏拦截证据 |
+| 知乎直答 | `zhihu` / `zhida-fast-1p5` | accepted 1.81s | accepted 2.23s | accepted 1.79s | accepted 1.81s | 4/4 accepted |
+| 阿里云百炼 | `dashscope` / `qwen-plus` | accepted 1.03s | accepted 0.74s | accepted 0.87s | accepted 1.34s | 4/4 accepted |
+
+接入适配：
+
+- **知乎直答**：鉴权要求 `Authorization: Bearer` + `X-Request-Timestamp`（秒级 Unix 时间戳），请求体只发送官方支持的 `model` / `messages` / `stream`；其接口忽略 `system` 角色，客户端把系统提示词合并进单条用户消息，模型稳定输出严格 JSON。
+- **阿里云百炼**：标准 OpenAI 兼容 `/chat/completions`，使用百炼工作空间专属兼容 endpoint（`provider` 名称 `dashscope`）。
+
+### 真实 EDA 端到端（`--strict-llm`，禁止规则回退）
+
+| 提供方 / 模型 | 样例 | 结果 | 耗时 | 复验 | 证据目录 |
+| --- | --- | --- | ---: | --- | --- |
+| 知乎直答 / `zhida-fast-1p5` | 把 R1 改成 10kΩ | applied，LLM accepted，fallback=false，12 器件 | 91.7s | ERC 0 / PCB DRC 0 | `bench/results/models/e2e_zhihu_zhida_fast_1p5_set_value_r1_10k/` |
+| 阿里云百炼 / `qwen-plus` | 把 R1 改成 10kΩ | applied，LLM accepted，fallback=false，12 器件 | 89.23s | ERC 0 / PCB DRC 0 | `bench/results/models/e2e_dashscope_qwen_plus_set_value_r1_10k/` |
+
+### 本地 Qwen2.5-0.5B-Instruct 补充说明
 
 - 模型文件：`qwen2.5-0.5b-instruct-q4_k_m.gguf`（ModelScope 公开权重，468.6 MB）
 - 推理引擎：llama.cpp `b13710`，`llama-server` 监听 `127.0.0.1:8080`，OpenAI 兼容接口
 - 模型名：`qwen2.5-0.5b-instruct`
-- 同版本代码、同一组自然语言样例的实测记录位于 `bench/results/models/`：
-
-| 记录 | 输入 | 模型原始输出 | 结果 |
-| --- | --- | --- | --- |
-| `models_local_set_value_r1_10k.json` | 把 R1 改成 10kΩ | `{"intent":"set_value","target":"R1","value":"10kΩ"}` | accepted，0.45s |
-| `models_local_remove_d1.json` | 删除 D1 | `{"intent":"remove_component","target":"D1"}` | accepted，0.75s |
-| `models_local_set_value_r2_4k7.json` | 把 R2 从 10kΩ 改为 4.7kΩ | `{"intent":"set_value","target":"R2","value":"4.7kΩ"}` | accepted，0.62s |
-| `models_local_add_decoupling_guardrail.json` | 在 VCC 和 GND 之间给 U1 加一颗 100nF 0603 去耦电容 | `... "designator":"0603" ...` | rejected：语义校验拒绝（位号不能是 0603），实际运行改由规则解析回退 |
-
-**边界说明**：0.5B 小模型能稳定解析简单句式，复杂句式会把封装值写进位号或把位号写进网络列表；这正是保留语义校验与规则回退的原因。我们如实记录这次拦截证据，没有把 `accepted:false` 的样本算作模型成功解析；端到端运行中由规则回退兜底。
+- 0.5B 小模型能稳定解析简单句式；S4 复杂句把封装值 `0603` 写进位号，被语义校验拦截并自动回退规则解析。`accepted:false` 的样本不计作模型成功解析，该记录保留为护栏证据。
 
 ### 复现命令
 
@@ -212,16 +249,19 @@ D:\Apps\llm\llama.cpp\llama-server.exe `
 测试模型真实解析（生成证据 JSON 到 `bench/results/models/`）：
 
 ```powershell
-changepilot models test `
-  --provider local `
-  --base-url http://127.0.0.1:8080/v1 `
-  --model qwen2.5-0.5b-instruct `
-  --text "把 R1 改成 10kΩ"
+# 本地 Qwen
+changepilot models test --provider local --model qwen2.5-0.5b-instruct --text "把 R1 改成 10kΩ"
+
+# 知乎直答（Access Secret 放在环境变量 ZHIHU_ACCESS_SECRET）
+changepilot models test --provider zhihu --model zhida-fast-1p5 --text "把 R1 改成 10kΩ"
+
+# 阿里云百炼 qwen-plus（API Key 放在环境变量 DASHSCOPE_API_KEY；地址从百炼控制台复制）
+changepilot models test --provider dashscope `
+  --base-url "https://<你的百炼工作空间>.maas.aliyuncs.com/compatible-mode/v1" `
+  --model qwen-plus --text "把 R1 改成 10kΩ"
 ```
 
-`plan` / `run` / `bench` 都可附加 `--provider local --base-url http://127.0.0.1:8080/v1 --model qwen2.5-0.5b-instruct`，让 LLM 先解析、语义校验失败后再走规则回退。
-
-> 说明：当前没有云端厂商 API key，因此「多厂商兼容加分」尚未计入；已实现的接入层与配置模板支持后续在不改核心代码的情况下补测其他厂商。
+`plan` / `run` / `bench` 都可附加 `--provider ... --model ... --strict-llm`；云端模型接入命令与 `models test` 相同。也可把多家配置与密钥写进本地 `models.yaml`（已被 `.gitignore` 排除），用 `--llm-config models.yaml` 加载；证据文件不含密钥。
 
 ---
 
@@ -231,7 +271,7 @@ changepilot models test `
 
 - Windows 10/11（当前验证环境 Windows 本地）
 - Python ≥ 3.11
-- 嘉立创 EDA 专业版 ≥ 4.1.70（本次实测 4.1.140；需要已登录并能在桌面打开主窗口）
+- 嘉立创 EDA 专业版 ≥ 4.1.70（验证版本 4.1.140；需要已登录并能在桌面打开主窗口）
 - 官方 `lceda-pro.exe`（安装器自带 CLI 子命令）
 - 无需任何云端 API key 即可跑完整 ChangeBench；只有 `models test` 调用云端模型时才需要 key
 
@@ -250,6 +290,8 @@ pip install -e ".[dev]"
 $env:CHANGEPILOT_EDA_EXE = "D:\Apps\lceda-pro\lceda-pro.exe"
 ```
 
+> 临时文件不写系统临时目录（默认在 C 盘）：EDA invoke 的临时 JS 默认落在仓库内 `.tmp/`，pytest 临时目录为 `.pytest_tmp/`；如需改位置可设置 `CHANGEPILOT_TMPDIR`。本项目整体放在 D 盘，避免占用 C 盘空间。
+
 检查与官方 CLI 的连接：
 
 ```powershell
@@ -264,7 +306,7 @@ changepilot doctor
 pytest -q
 ```
 
-当前为 **32 passed**，覆盖请求解析、模型输出语义校验、器件值等价、约束锁/区域封锁/diff、LLM 配置与密钥不落盘、legacy ATTR 定向清理等纯逻辑。
+当前为 **40 passed**，覆盖请求解析、模型输出语义校验、知乎直答协议适配、器件值等价、约束锁/区域封锁/diff、LLM 配置与密钥不落盘、legacy ATTR 定向清理、供应商覆写定向清理等纯逻辑。
 
 ### 01 · 读取真实工程（语义图）
 
@@ -298,6 +340,16 @@ changepilot bench run --cases bench/cases-real-board.yaml `
 ```
 
 > 运行前请关闭正在编辑同一工程的窗口或会话；`bench` 会串行打开工程，避免多个 session 冲突。单次完整 bench 建议留足 10 分钟，后台运行更稳妥。
+
+### 04·补 · 修复/复核工程基线（可选，会原地修改工程）
+
+```powershell
+# 先自动备份原工程到证据目录，再清理无设备库元数据支撑的供应商覆写、同步网表、官方自动布线并复验
+changepilot repair-baseline bench/fixtures/typec-555-breath-led
+# 只读取数、不做修复时使用 inspect；不自动布线可加 --no-route
+```
+
+两个正式 fixture 已经修复为 ERC 0 / PCB DRC 0；原文件备份保存在 `bench/results/baseline-repair/<工程名>/backup/`，修复报告为同目录 `REPAIR.md` / `repair_report.json`。
 
 ### 05 · 运行官方示例套件（7 例）
 
@@ -337,16 +389,16 @@ changepilot run bench/fixtures/eprj3-example "把 R1 改成 10kΩ" `
 | 6 | 约束锁：锁定项一个不变 | `changepilot diff --strict`；`reject-*` / `rollback-*` 用例 | 锁命中写前拒绝；写后冲突必须回滚 | ✅ 已通过 3 个锁相关用例（1 拒绝 + 1 写后回滚 + 1 真实板拒绝） |
 | 7 | 非目标网络零误改 | `verifier.py` / `verification.json` / `diff --strict` | 非目标网络等价性检查通过 | ✅ 已实现（含 primitive id 轮换时的规则计数回退） |
 | 8 | 失败回滚 | `rollback-injected-verification`、真实板格式修复失败回滚路径 | 回滚后工程与快照一致 | ✅ 两种真实路径均已验证 `restored_identical=true` |
-| 9 | 多模型实测（目标 ≥6 家） | `bench/results/models/`；`changepilot models test` | 写清模型名+版本、样例、预期、命令 | 🟡 已完成 1 家（Qwen2.5-0.5B-Instruct 本地）；无其他厂商 key，未补测 |
-| 10 | ≥3 个可运行测试案例 + ChangeBench | `pytest -q`；两份 bench 套件 | README 写明安装、运行命令、预期结果 | ✅ 10 个真实工程用例 + 32 个纯逻辑测试 |
+| 9 | 多模型实测（目标 ≥6 家） | `bench/results/models/`；`changepilot models test` | 写清模型名+版本、样例、预期、命令 | 🟡 已实测 3 条路线：本地 Qwen2.5-0.5B-Instruct、知乎直答 `zhida-fast-1p5`、阿里云百炼 `qwen-plus`（云端 2 家） |
+| 10 | ≥3 个可运行测试案例 + ChangeBench | `pytest -q`；两份 bench 套件 | README 写明安装、运行命令、预期结果 | ✅ 10 个真实工程用例 + 40 个纯逻辑测试 |
 
-**当前加权完成度自评**：核心闭环（语义图、四类改版、约束锁、等价复验、回滚、ChangeBench、真实板、单元测试）已落地并有可复现证据；演示视频字幕演示版已生成（1920×1080 / 24fps / 2 分 19 秒 / H.264），待上传公开平台；接口改版、整路电源改版、多厂商扩展与 GitHub 公开推送仍在推进。未把未完成项写成已通过。
+**当前加权完成度自评**：核心闭环（语义图、四类改版、约束锁、等价复验、回滚、ChangeBench、真实板、基线修复、单元测试、多模型接入）已落地并有可复现证据；演示视频（1920×1080 / 24fps / H.264 / 含原创 BGM）已生成，待上传公开平台；GitHub 公开仓库已推送至 https://github.com/prism707/changepilot ；接口改版、整路电源改版与更多模型厂商实测仍在推进。未把未完成项写成已通过。
 
 ## 演示视频
 
-- **本地成品**：`ChangePilot_演示视频_1080p.mp4`（1920×1080，24fps，H.264，2 分 19 秒，约 5.2 MB，字幕演示版）。
-- **内容结构**：① 定位与六条不予立项差异；② 受约束改版流水线（请求解析→基线/影响面→约束锁→快照+真实写入→回读验证→ECO/回滚）；③ 官方示例 7/7 PASS（总耗时 557.36s）；④ MIT 真实开源板 3/3 PASS（总耗时 216.63s，含 primitive id 轮换与 30 条 legacy ATTR 定向修复）；⑤ 写前拦截与两条写后回滚证据；⑥ Qwen2.5-0.5B-Instruct 本地 4 条实测与语义护栏。
-- **数据来源**：视频内所有耗时、状态、原始 JSON 与判定均来自 `bench/results/` 的真实运行证据文件，未使用预设或伪造结果；画面为基于证据文件渲染的字幕演示版。
+- **本地成品**：`ChangePilot_演示视频_1080p.mp4`（2 分 23 秒 / 约 36.0 MB；1920×1080，24fps，H.264 High / yuv420p，AAC 44.1kHz 立体声，含原创程序化 BGM）。
+- **内容结构**：① 定位与六条不予立项差异；② 受约束改版流水线（请求解析→基线/影响面→约束锁→快照+真实写入→回读验证→ECO/回滚）；③ 基线修复（两个 fixture 基线 ERC 0 / PCB DRC 0，`repair-baseline` 全流程）；④ 官方示例 7/7 PASS（0/0 基线，总耗时 887.06s）；⑤ MIT 真实开源板 3/3 PASS（0/0 基线，总耗时 266.74s，含 primitive id 轮换与 30 条 legacy ATTR 定向修复）；⑥ 写前拦截与两条写后回滚证据；⑦ 模型接入实测（本地 Qwen2.5-0.5B-Instruct、知乎直答 `zhida-fast-1p5`、阿里云百炼 `qwen-plus`）与真实 EDA 端到端结果。
+- **数据来源**：视频内所有耗时、状态、原始 JSON 与判定均来自 `bench/results/` 的真实运行证据文件，未使用预设或伪造结果；画面为基于证据文件渲染的 9 段动态图文，背景音乐为本地程序化合成的原创轻电子配乐（无第三方采样/素材）。
 - **待办**：上传至公开视频平台（B 站 / 抖音 / 小红书 / 知乎视频等），视频标题或简介保留 `#嘉立创EDA AI生态热身赛`，并将链接补到本 README 与报名表。
 
 ## 仓库结构
@@ -354,7 +406,7 @@ changepilot run bench/fixtures/eprj3-example "把 R1 改成 10kΩ" `
 ```text
 changepilot/
 ├─ changepilot/
-│  ├─ cli.py          # 命令行入口：doctor/inspect/plan/run/diff/models/bench
+│  ├─ cli.py          # 命令行入口：doctor/inspect/plan/run/diff/models/bench/repair-baseline
 │  ├─ eda_cli.py      # 官方 lceda-pro CLI 封装（doctor/session/invoke/format validate）
 │  ├─ eprj3.py        # .eprj3 解包、快照与文件级读取
 │  ├─ state.py        # 工程状态采集（原理图/PCB/ERC/DRC）
@@ -365,6 +417,7 @@ changepilot/
 │  ├─ library.py      # 官方器件库搜索、选型、封装/引脚兼容、值等价
 │  ├─ planner.py      # 类型化计划 + 影响面 + 写前锁检查
 │  ├─ executor.py     # 真实写入：改值/换料/删除/去耦（符号+连线+PCB）
+│  ├─ baseline_repair.py # 基线修复：供应商覆写清理 + 网表同步 + 官方自动布线
 │  ├─ repair.py       # 官方 validator 指导的 PCB legacy 悬挂 ATTR 定向清理
 │  ├─ verifier.py     # 验证闸门（锁/网络/ERC/DRC/格式）
 │  ├─ runner.py       # 编排：快照→计划→写入→读回→修复→验证→ECO/回滚
@@ -373,10 +426,10 @@ changepilot/
 ├─ bench/
 │  ├─ cases.yaml              # 官方示例工程 7 例
 │  ├─ cases-real-board.yaml   # MIT 真实开源板 3 例
-│  ├─ fixtures/               # 两个测试工程（原始文件，不手改）
-│  └─ results/                # 证据与报告（v0.1-official-example / v0.1-real-board / models）
+│  ├─ fixtures/               # 两个测试工程（0/0 基线；原文件备份在 baseline-repair/）
+│  └─ results/                # 证据与报告（v0.1-official-example / v0.1-real-board / baseline-repair / models）
 ├─ examples/locks/            # 约束锁 YAML 与说明
-├─ tests/                     # pytest 单元测试（32 passed）
+├─ tests/                     # pytest 单元测试（40 passed）
 ├─ models.example.yaml        # 多厂商模型配置模板（不含密钥）
 ├─ pyproject.toml
 └─ README.md
@@ -388,10 +441,10 @@ changepilot/
 
 1. **接口改版 / 针脚数量变更**：尚未实现；下一步将增加连接器引脚映射表与多引脚网络重连计划器。
 2. **整路电源改版**：先做单器件去耦与稳压器替换，再扩展到多器件协同的电源树变更。
-3. **多厂商模型实测**：接入层已完成，需在有 API key 后补测 DashScope、DeepSeek、智谱、Kimi、火山方舟等；同一测试样例与同一版本代码。
-4. **演示视频**：字幕演示版已生成（2 分 19 秒，1080p，H.264），待上传公开平台并回填链接；若后续补录真实桌面操作，可作为第二版补充。
-5. **GitHub 公开仓库**：本地 git 已初始化并完成首次提交准备，待老板登录 GitHub 新建公开仓库并授权推送。
-6. **真实板 DRC 基线问题**：真实板自带 26 个 `No Connection` 与 1 个 `Netlist Error`，本工具验证口径是「不新增错误」，不会假装修复了历史问题。
+3. **更多厂商模型实测**：已实测本地 Qwen2.5-0.5B-Instruct、知乎直答 `zhida-fast-1p5`、阿里云百炼 `qwen-plus`（云端 2 家）；接入层与配置模板可继续实测 DeepSeek、智谱、Kimi、火山方舟等，同一组样例与同一版本代码。
+4. **演示视频**：动态图文演示已生成（1080p，24fps，H.264，含原创 BGM），待上传公开平台并回填链接；若后续补录真实桌面操作，可作为补充材料。
+5. **GitHub 公开仓库**：已创建并推送至 https://github.com/prism707/changepilot （Public，`main` 分支，保留连续提交记录）。
+6. **基线修复的边界**：两个正式 fixture 的 ERC / PCB DRC 均为 0/0；`repair-baseline` 只处理“无设备库元数据支撑的供应商覆写 + 网表未同步 + 未布线”，不是任意 DRC 违规的万能修复器。无法自动收敛的违规仍会保留在报告里，验证闸门按 0 新增（或明确允许项）判定，不会隐藏失败。
 
 ---
 
