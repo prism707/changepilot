@@ -1,0 +1,108 @@
+{
+  "status": "rejected_plan",
+  "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-reject-remove-locked-u1",
+  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261225-224142\\real-reject-remove-locked-u1\\typec_555_breath_led.eprj3",
+  "request": {
+    "intent": "remove_component",
+    "target": "U1",
+    "value": null,
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "rule-parsed"
+  },
+  "llm_info": {
+    "mode": "rules",
+    "used_llm": false,
+    "fallback_used": false,
+    "provider": null,
+    "model": null,
+    "error": null
+  },
+  "plan_id": "CP-20261225-224517-d8a951",
+  "plan": {
+    "plan_id": "CP-20261225-224517-d8a951",
+    "status": "rejected",
+    "summary": "移除器件：U1",
+    "request": {
+      "intent": "remove_component",
+      "target": "U1",
+      "value": null,
+      "lcsc": null,
+      "query": null,
+      "package": null,
+      "between": [],
+      "near": null,
+      "designator": null,
+      "page": null,
+      "request_id": null,
+      "notes": "rule-parsed"
+    },
+    "target_components": [
+      "U1"
+    ],
+    "target_nets": [
+      "CTRL_CAP",
+      "DISCH_N",
+      "GND",
+      "PWM_OUT",
+      "TIM_RC",
+      "VBUS5V"
+    ],
+    "impact": {},
+    "device": null,
+    "actions": [],
+    "blockers": [
+      "约束冲突：U1 被 locked_components 锁定，不能修改"
+    ],
+    "warnings": [],
+    "precheck_locks": [
+      {
+        "kind": "component",
+        "name": "U1",
+        "passed": false,
+        "reasons": [
+          "目标被锁定"
+        ]
+      }
+    ]
+  },
+  "verification_passed": null,
+  "failed_checks": null,
+  "fault_injection": null,
+  "format_repair": null,
+  "rollback": null,
+  "error": null,
+  "timings": {
+    "started_at": "2026-12-25T22:44:50+0800",
+    "baseline_open_probe_sec": 27.09,
+    "plan_sec": 0.01,
+    "total_sec": 28.83
+  },
+  "before_summary": {
+    "project": "/typec_555_breath_led",
+    "pages": 1,
+    "components": 10,
+    "nets": 8,
+    "pcb_components": 10,
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 26,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "after_summary": null,
+  "eco": {
+    "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-reject-remove-locked-u1\\ECO.md",
+    "eco_json": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-reject-remove-locked-u1\\eco.json"
+  }
+}

@@ -1,0 +1,207 @@
+[
+  {
+    "action": {
+      "type": "set_component_properties",
+      "description": "保持符号/封装/Unique ID 不变，更新 R1 的商业属性为 AC0201FR-0710KL（10kΩ）",
+      "params": {
+        "designator": "R1",
+        "properties_patch": {
+          "LCSC Part Name": "10kΩ ±1%",
+          "Supplier Part": "C144833",
+          "Manufacturer": "YAGEO(国巨)",
+          "Manufacturer Part": "AC0201FR-0710KL",
+          "Supplier Footprint": "0201",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Body Length": "-",
+          "Tolerance": "±1%",
+          "Operating Temperature Range": "-55℃~+155℃",
+          "φD": "-",
+          "Temperature Coefficient": "±200ppm/℃",
+          "Body Height": "-",
+          "Body Width": "-",
+          "Overload Voltage (Max)": "25V",
+          "Type": "厚膜电阻",
+          "Value": "10kΩ",
+          "Power(Watts)": "50mW",
+          "Name": "={Value}",
+          "Description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;"
+        },
+        "expected_value": "10kΩ",
+        "strategy": "bom_alternate"
+      }
+    },
+    "started_at": "2026-12-25T22:40:17",
+    "ok": true,
+    "result": {
+      "primitiveId": "6797984a16179876",
+      "old_value": "4.7kΩ",
+      "updated": {
+        "primitiveId": "6797984a16179876",
+        "designator": "R1"
+      },
+      "readback_value": "10kΩ",
+      "readback_properties": {
+        "LCSC Part Name": "10kΩ ±1%",
+        "Supplier Part": "C144833",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "AC0201FR-0710KL",
+        "Supplier Footprint": "0201",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "cb60ec396d334cce",
+        "Designator": "R1",
+        "Footprint": "5b9c0c9f42a20be8",
+        "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+        "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "50mW",
+        "Voltage-Supply(Max)": "15V",
+        "Temperature Coefficient": "±200ppm/℃",
+        "Operating Temperature": "-55℃~+125℃",
+        "Name": "={Value}",
+        "Description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+        "Device": "d40a1c0aef689150",
+        "Unique ID": "gge1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "",
+        "Body Length": "-",
+        "Operating Temperature Range": "-55℃~+155℃",
+        "φD": "-",
+        "Body Height": "-",
+        "Body Width": "-",
+        "Overload Voltage (Max)": "25V"
+      },
+      "patch_matched": {
+        "LCSC Part Name": {
+          "expected": "10kΩ ±1%",
+          "actual": "10kΩ ±1%",
+          "equal": true
+        },
+        "Supplier Part": {
+          "expected": "C144833",
+          "actual": "C144833",
+          "equal": true
+        },
+        "Manufacturer": {
+          "expected": "YAGEO(国巨)",
+          "actual": "YAGEO(国巨)",
+          "equal": true
+        },
+        "Manufacturer Part": {
+          "expected": "AC0201FR-0710KL",
+          "actual": "AC0201FR-0710KL",
+          "equal": true
+        },
+        "Supplier Footprint": {
+          "expected": "0201",
+          "actual": "0201",
+          "equal": true
+        },
+        "JLCPCB Part Class": {
+          "expected": "Extended Part",
+          "actual": "Extended Part",
+          "equal": true
+        },
+        "Datasheet": {
+          "expected": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+          "actual": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+          "equal": true
+        },
+        "Supplier": {
+          "expected": "LCSC",
+          "actual": "LCSC",
+          "equal": true
+        },
+        "Add into BOM": {
+          "expected": "yes",
+          "actual": "yes",
+          "equal": true
+        },
+        "Convert to PCB": {
+          "expected": "yes",
+          "actual": "yes",
+          "equal": true
+        },
+        "Body Length": {
+          "expected": "-",
+          "actual": "-",
+          "equal": true
+        },
+        "Tolerance": {
+          "expected": "±1%",
+          "actual": "±1%",
+          "equal": true
+        },
+        "Operating Temperature Range": {
+          "expected": "-55℃~+155℃",
+          "actual": "-55℃~+155℃",
+          "equal": true
+        },
+        "φD": {
+          "expected": "-",
+          "actual": "-",
+          "equal": true
+        },
+        "Temperature Coefficient": {
+          "expected": "±200ppm/℃",
+          "actual": "±200ppm/℃",
+          "equal": true
+        },
+        "Body Height": {
+          "expected": "-",
+          "actual": "-",
+          "equal": true
+        },
+        "Body Width": {
+          "expected": "-",
+          "actual": "-",
+          "equal": true
+        },
+        "Overload Voltage (Max)": {
+          "expected": "25V",
+          "actual": "25V",
+          "equal": true
+        },
+        "Type": {
+          "expected": "厚膜电阻",
+          "actual": "厚膜电阻",
+          "equal": true
+        },
+        "Value": {
+          "expected": "10kΩ",
+          "actual": "10kΩ",
+          "equal": true
+        },
+        "Power(Watts)": {
+          "expected": "50mW",
+          "actual": "50mW",
+          "equal": true
+        },
+        "Name": {
+          "expected": "={Value}",
+          "actual": "={Value}",
+          "equal": true
+        },
+        "Description": {
+          "expected": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+          "actual": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+          "equal": true
+        }
+      },
+      "rotation": 90,
+      "x": 325,
+      "y": 545
+    }
+  }
+]

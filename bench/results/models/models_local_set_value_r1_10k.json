@@ -1,0 +1,44 @@
+{
+  "tested_at": "2026-12-25T22:35:19+0800",
+  "text": "把 R1 改成 10kΩ",
+  "provider": {
+    "name": "local",
+    "label": "本地 llama.cpp / OpenAI 兼容服务",
+    "base_url": "http://127.0.0.1:8080/v1",
+    "model": "qwen2.5-0.5b-instruct",
+    "api_key_env": null,
+    "api_key_set": false
+  },
+  "accepted": true,
+  "used_llm": true,
+  "latency_sec": 0.45,
+  "error": null,
+  "raw_response": "{\"intent\":\"set_value\",\"target\":\"R1\",\"value\":\"10kΩ\"}",
+  "parsed": {
+    "intent": "set_value",
+    "target": "R1",
+    "value": "10kΩ"
+  },
+  "parsed_request": {
+    "intent": "set_value",
+    "target": "R1",
+    "value": "10kΩ",
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "llm:local:qwen2.5-0.5b-instruct"
+  },
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 424,
+    "total_tokens": 443,
+    "prompt_tokens_details": {
+      "cached_tokens": 410
+    }
+  }
+}

@@ -1,0 +1,690 @@
+{
+  "eco_id": "CP-20261225-224205-817ec1",
+  "status": "applied",
+  "generated_at": "2026-12-25 22:42:45",
+  "elapsed_sec": 62.72,
+  "request": {
+    "plan_id": "CP-20261225-224205-817ec1",
+    "status": "ready",
+    "summary": "改值：R1 → 4.7kΩ",
+    "request": {
+      "intent": "set_value",
+      "target": "R1",
+      "value": "4.7kΩ",
+      "lcsc": null,
+      "query": null,
+      "package": null,
+      "between": [],
+      "near": null,
+      "designator": null,
+      "page": null,
+      "request_id": null,
+      "notes": "rule-parsed"
+    },
+    "target_components": [
+      "R1"
+    ],
+    "target_nets": [
+      "PWR_LED_A",
+      "VBUS5V"
+    ],
+    "impact": {
+      "device": {
+        "name": "RMC 0603 4K7 F N",
+        "uuid": "07c37612a1ad4b13aac7f211fdd41440",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "supplier_id": "C269713",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturer_id": "RMC 0603 4K7 F N",
+        "value": "4.7kΩ",
+        "footprint_name": "R0603",
+        "footprint_uuid": "50b4943912284dab97752312e589e9e2",
+        "symbol_name": "RMC06034.7K1%N",
+        "symbol_uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+        "description": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+        "raw": {
+          "uuid": "07c37612a1ad4b13aac7f211fdd41440",
+          "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电阻",
+            "贴片电阻"
+          ],
+          "name": "RMC 0603 4K7 F N",
+          "symbol_name": "RMC06034.7K1%N",
+          "symbol_uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+          "footprint_name": "R0603",
+          "footprint_uuid": "50b4943912284dab97752312e589e9e2",
+          "description": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+          "manufacturer": "Tyohm(幸亚电阻)",
+          "manufacturer_id": "RMC 0603 4K7 F N",
+          "supplier": "LCSC",
+          "supplier_id": "C269713",
+          "other_property": {
+            "LCSC Part Name": "4.7kΩ ±1% 100mW",
+            "Supplier Part": "C269713",
+            "Manufacturer": "Tyohm(幸亚电阻)",
+            "Manufacturer Part": "RMC 0603 4K7 F N",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "e1ae5106bc9b4e2a95bf150a459b6135",
+            "Designator": "R?",
+            "Footprint": "50b4943912284dab97752312e589e9e2",
+            "3D Model": "3281a289d46d4bb1877be1eabd090e13",
+            "3D Model Title": "R0603_L1.6-W0.8-H0.8",
+            "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+            "Value": "4.7kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Name": "={Value}"
+          },
+          "symbol": {
+            "name": "RMC06034.7K1%N",
+            "uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+          }
+        }
+      },
+      "target": "R1",
+      "neighbors": [
+        "D1",
+        "J1",
+        "R2",
+        "U1"
+      ],
+      "target_nets": [
+        "PWR_LED_A",
+        "VBUS5V"
+      ],
+      "collateral_nets": [
+        "BREATH_LED_A",
+        "CTRL_CAP",
+        "DISCH_N",
+        "GND",
+        "PWM_OUT",
+        "TIM_RC"
+      ],
+      "expected_net_effect": "none (pin→net topology must stay identical)"
+    },
+    "device": {
+      "name": "RMC 0603 4K7 F N",
+      "uuid": "07c37612a1ad4b13aac7f211fdd41440",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "supplier_id": "C269713",
+      "manufacturer": "Tyohm(幸亚电阻)",
+      "manufacturer_id": "RMC 0603 4K7 F N",
+      "value": "4.7kΩ",
+      "footprint_name": "R0603",
+      "footprint_uuid": "50b4943912284dab97752312e589e9e2",
+      "symbol_name": "RMC06034.7K1%N",
+      "symbol_uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+      "description": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+      "raw": {
+        "uuid": "07c37612a1ad4b13aac7f211fdd41440",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电阻",
+          "贴片电阻"
+        ],
+        "name": "RMC 0603 4K7 F N",
+        "symbol_name": "RMC06034.7K1%N",
+        "symbol_uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+        "footprint_name": "R0603",
+        "footprint_uuid": "50b4943912284dab97752312e589e9e2",
+        "description": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturer_id": "RMC 0603 4K7 F N",
+        "supplier": "LCSC",
+        "supplier_id": "C269713",
+        "other_property": {
+          "LCSC Part Name": "4.7kΩ ±1% 100mW",
+          "Supplier Part": "C269713",
+          "Manufacturer": "Tyohm(幸亚电阻)",
+          "Manufacturer Part": "RMC 0603 4K7 F N",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "e1ae5106bc9b4e2a95bf150a459b6135",
+          "Designator": "R?",
+          "Footprint": "50b4943912284dab97752312e589e9e2",
+          "3D Model": "3281a289d46d4bb1877be1eabd090e13",
+          "3D Model Title": "R0603_L1.6-W0.8-H0.8",
+          "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+          "Value": "4.7kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Name": "={Value}"
+        },
+        "symbol": {
+          "name": "RMC06034.7K1%N",
+          "uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    },
+    "actions": [
+      {
+        "type": "set_component_properties",
+        "description": "保持符号/封装/Unique ID 不变，更新 R1 的商业属性为 RMC 0603 4K7 F N（4.7kΩ）",
+        "params": {
+          "designator": "R1",
+          "properties_patch": {
+            "LCSC Part Name": "4.7kΩ ±1% 100mW",
+            "Supplier Part": "C269713",
+            "Manufacturer": "Tyohm(幸亚电阻)",
+            "Manufacturer Part": "RMC 0603 4K7 F N",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Value": "4.7kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Name": "={Value}",
+            "Description": "阻值:4.7kΩ;精度:±1%;功率:100mW;"
+          },
+          "expected_value": "4.7kΩ",
+          "strategy": "bom_alternate"
+        }
+      }
+    ],
+    "blockers": [],
+    "warnings": [
+      "器件库检索词: 4.7kΩ 0603 resistor"
+    ],
+    "precheck_locks": []
+  },
+  "llm_info": {
+    "mode": "rules",
+    "used_llm": false,
+    "fallback_used": false,
+    "provider": null,
+    "model": null,
+    "error": null
+  },
+  "before_summary": {
+    "project": "/typec_555_breath_led",
+    "pages": 1,
+    "components": 10,
+    "nets": 8,
+    "pcb_components": 10,
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 26,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "after_summary": {
+    "project": "/typec_555_breath_led",
+    "pages": 1,
+    "components": 10,
+    "nets": 8,
+    "pcb_components": 10,
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 26,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "verification_passed": true,
+  "verification": {
+    "passed": true,
+    "failed_checks": [],
+    "checks": [
+      {
+        "id": "target_effect",
+        "name": "目标变更效果（读回）",
+        "passed": true,
+        "detail": {
+          "designator": "R1",
+          "strategy": "bom_alternate (symbol/footprint/pin-map fixed)",
+          "before_value": "5.1kΩ",
+          "after_value": "4.7kΩ",
+          "expected_value": "4.7kΩ",
+          "identity_unchanged": true,
+          "before_identity": {
+            "designator": "R1",
+            "unique_id": "gge2",
+            "page": "Schematic1/P1",
+            "footprint": "R0603",
+            "device": "RES",
+            "symbol": "dd106a1f05582744",
+            "pins": {
+              "1": "VBUS5V",
+              "2": "PWR_LED_A"
+            }
+          },
+          "after_identity": {
+            "designator": "R1",
+            "unique_id": "gge2",
+            "page": "Schematic1/P1",
+            "footprint": "R0603",
+            "device": "RES",
+            "symbol": "dd106a1f05582744",
+            "pins": {
+              "1": "VBUS5V",
+              "2": "PWR_LED_A"
+            }
+          },
+          "value_matches": true,
+          "property_mismatches": [],
+          "checked_properties": 15,
+          "after_bom_identity": {
+            "LCSC Part Name": "4.7kΩ ±1% 100mW",
+            "Supplier Part": "C269713",
+            "Manufacturer": "Tyohm(幸亚电阻)",
+            "Manufacturer Part": "RMC 0603 4K7 F N",
+            "Supplier Footprint": "0603",
+            "Value": "4.7kΩ"
+          }
+        }
+      },
+      {
+        "id": "net_topology",
+        "name": "非目标网络等价性 / 目标网络精确增量",
+        "passed": true,
+        "detail": {
+          "baseline_nets": 8,
+          "after_nets": 8,
+          "target_nets": [
+            "PWR_LED_A",
+            "VBUS5V"
+          ],
+          "collateral_nets": [
+            "BREATH_LED_A",
+            "CTRL_CAP",
+            "DISCH_N",
+            "GND",
+            "PWM_OUT",
+            "TIM_RC"
+          ],
+          "baseline_pin_count": 26,
+          "after_pin_count": 26,
+          "allowed_removed_pins": [],
+          "allowed_added_pins": [],
+          "lost_pins": [],
+          "gained_pins": [],
+          "unexplained_lost_pins": [],
+          "unexplained_gained_pins": [],
+          "new_pins_outside_target_nets": [],
+          "net_mutations": [],
+          "collateral_net_mutations": 0,
+          "target_net_mutations": 0
+        }
+      },
+      {
+        "id": "constraint_locks",
+        "name": "constraints.lock.yaml 约束锁",
+        "passed": true,
+        "detail": {
+          "lock_count": 5,
+          "passed": true,
+          "results": [
+            {
+              "kind": "component",
+              "name": "U1",
+              "passed": true,
+              "before_hash": "1c4a8d611a21ba45cc3387182b06f74916e7c8a05a62559b19679c0cd26ac526",
+              "after_hash": "1c4a8d611a21ba45cc3387182b06f74916e7c8a05a62559b19679c0cd26ac526",
+              "reasons": []
+            },
+            {
+              "kind": "component",
+              "name": "J1",
+              "passed": true,
+              "before_hash": "b918c2328c7becbce40031fe2fa44f0712ff025dd91e76c36eef52e0609ddb29",
+              "after_hash": "b918c2328c7becbce40031fe2fa44f0712ff025dd91e76c36eef52e0609ddb29",
+              "reasons": []
+            },
+            {
+              "kind": "net",
+              "name": "GND",
+              "mode": "preserve_members",
+              "passed": true,
+              "reasons": []
+            },
+            {
+              "kind": "net",
+              "name": "VBUS5V",
+              "mode": "preserve_members",
+              "passed": true,
+              "reasons": []
+            },
+            {
+              "kind": "region",
+              "name": "usb_connector_zone",
+              "passed": true,
+              "baseline_members": [
+                "J1"
+              ],
+              "reasons": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "erc_clean",
+        "name": "ERC 复验：无新增错误或警告",
+        "passed": true,
+        "detail": {
+          "before_total": 1,
+          "after_total": 1,
+          "new": [],
+          "removed": []
+        }
+      },
+      {
+        "id": "pcb_drc_delta",
+        "name": "PCB DRC 增量复验（对标基线，不伪造 0 违规）",
+        "passed": true,
+        "detail": {
+          "before_total": 27,
+          "after_total": 27,
+          "before_by_rule": {
+            "Common:No Connection": 26,
+            "Import Changes:Netlist Error": 1
+          },
+          "after_by_rule": {
+            "Common:No Connection": 26,
+            "Import Changes:Netlist Error": 1
+          },
+          "baseline_state": "failed",
+          "after_state": "failed",
+          "allowed_rule": "none",
+          "comparison_mode": "per_object_key",
+          "new_forbidden": [],
+          "new_allowed": [],
+          "removed": [],
+          "passed": true
+        }
+      },
+      {
+        "id": "file_format_valid",
+        "name": "官方 format validate（lenient）改版文件相对基线无新增 error",
+        "passed": true,
+        "detail": {
+          "changed_source_files": [
+            "sch/Schematic1/P1.esch2"
+          ],
+          "rows": [
+            {
+              "file": "sch/Schematic1/P1.esch2",
+              "baseline": {
+                "ok": false,
+                "errors": 1,
+                "warnings": 49,
+                "error_codes": [
+                  "REF_DANGLING"
+                ],
+                "warning_codes": [
+                  "COMPANION_MISSING",
+                  "SCHEMA_REQUIRED"
+                ],
+                "error_samples": [
+                  {
+                    "severity": "error",
+                    "code": "REF_DANGLING",
+                    "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                  }
+                ]
+              },
+              "after": {
+                "ok": false,
+                "errors": 1,
+                "warnings": 49,
+                "error_codes": [
+                  "REF_DANGLING"
+                ],
+                "warning_codes": [
+                  "COMPANION_MISSING",
+                  "SCHEMA_REQUIRED"
+                ],
+                "error_samples": [
+                  {
+                    "severity": "error",
+                    "code": "REF_DANGLING",
+                    "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                  }
+                ]
+              },
+              "new_error_codes": [],
+              "passed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "on_disk_change",
+        "name": "工程文件确有落盘修改",
+        "passed": true,
+        "detail": {
+          "added": [],
+          "removed": [],
+          "modified": [
+            "sch/Schematic1/P1.esch2",
+            "typec_555_breath_led.eprj3"
+          ],
+          "unchanged_count": 5
+        }
+      }
+    ],
+    "details": {
+      "target_effect": {
+        "designator": "R1",
+        "strategy": "bom_alternate (symbol/footprint/pin-map fixed)",
+        "before_value": "5.1kΩ",
+        "after_value": "4.7kΩ",
+        "expected_value": "4.7kΩ",
+        "identity_unchanged": true,
+        "before_identity": {
+          "designator": "R1",
+          "unique_id": "gge2",
+          "page": "Schematic1/P1",
+          "footprint": "R0603",
+          "device": "RES",
+          "symbol": "dd106a1f05582744",
+          "pins": {
+            "1": "VBUS5V",
+            "2": "PWR_LED_A"
+          }
+        },
+        "after_identity": {
+          "designator": "R1",
+          "unique_id": "gge2",
+          "page": "Schematic1/P1",
+          "footprint": "R0603",
+          "device": "RES",
+          "symbol": "dd106a1f05582744",
+          "pins": {
+            "1": "VBUS5V",
+            "2": "PWR_LED_A"
+          }
+        },
+        "value_matches": true,
+        "property_mismatches": [],
+        "checked_properties": 15,
+        "after_bom_identity": {
+          "LCSC Part Name": "4.7kΩ ±1% 100mW",
+          "Supplier Part": "C269713",
+          "Manufacturer": "Tyohm(幸亚电阻)",
+          "Manufacturer Part": "RMC 0603 4K7 F N",
+          "Supplier Footprint": "0603",
+          "Value": "4.7kΩ"
+        }
+      },
+      "net_topology": {
+        "baseline_nets": 8,
+        "after_nets": 8,
+        "target_nets": [
+          "PWR_LED_A",
+          "VBUS5V"
+        ],
+        "collateral_nets": [
+          "BREATH_LED_A",
+          "CTRL_CAP",
+          "DISCH_N",
+          "GND",
+          "PWM_OUT",
+          "TIM_RC"
+        ],
+        "baseline_pin_count": 26,
+        "after_pin_count": 26,
+        "allowed_removed_pins": [],
+        "allowed_added_pins": [],
+        "lost_pins": [],
+        "gained_pins": [],
+        "unexplained_lost_pins": [],
+        "unexplained_gained_pins": [],
+        "new_pins_outside_target_nets": [],
+        "net_mutations": [],
+        "collateral_net_mutations": 0,
+        "target_net_mutations": 0
+      },
+      "locks": [
+        {
+          "kind": "component",
+          "name": "U1",
+          "passed": true,
+          "before_hash": "1c4a8d611a21ba45cc3387182b06f74916e7c8a05a62559b19679c0cd26ac526",
+          "after_hash": "1c4a8d611a21ba45cc3387182b06f74916e7c8a05a62559b19679c0cd26ac526",
+          "reasons": []
+        },
+        {
+          "kind": "component",
+          "name": "J1",
+          "passed": true,
+          "before_hash": "b918c2328c7becbce40031fe2fa44f0712ff025dd91e76c36eef52e0609ddb29",
+          "after_hash": "b918c2328c7becbce40031fe2fa44f0712ff025dd91e76c36eef52e0609ddb29",
+          "reasons": []
+        },
+        {
+          "kind": "net",
+          "name": "GND",
+          "mode": "preserve_members",
+          "passed": true,
+          "reasons": []
+        },
+        {
+          "kind": "net",
+          "name": "VBUS5V",
+          "mode": "preserve_members",
+          "passed": true,
+          "reasons": []
+        },
+        {
+          "kind": "region",
+          "name": "usb_connector_zone",
+          "passed": true,
+          "baseline_members": [
+            "J1"
+          ],
+          "reasons": []
+        }
+      ],
+      "erc_delta": {
+        "before_count": 1,
+        "after_count": 1,
+        "new": [],
+        "removed": [],
+        "unchanged": 1
+      },
+      "pcb_drc_delta": {
+        "before_total": 27,
+        "after_total": 27,
+        "before_by_rule": {
+          "Common:No Connection": 26,
+          "Import Changes:Netlist Error": 1
+        },
+        "after_by_rule": {
+          "Common:No Connection": 26,
+          "Import Changes:Netlist Error": 1
+        },
+        "baseline_state": "failed",
+        "after_state": "failed",
+        "allowed_rule": "none",
+        "comparison_mode": "per_object_key",
+        "new_forbidden": [],
+        "new_allowed": [],
+        "removed": [],
+        "passed": true
+      },
+      "format": {
+        "rows": [
+          {
+            "file": "sch/Schematic1/P1.esch2",
+            "baseline": {
+              "ok": false,
+              "errors": 1,
+              "warnings": 49,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
+              "warning_codes": [
+                "COMPANION_MISSING",
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                }
+              ]
+            },
+            "after": {
+              "ok": false,
+              "errors": 1,
+              "warnings": 49,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
+              "warning_codes": [
+                "COMPANION_MISSING",
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                }
+              ]
+            },
+            "new_error_codes": [],
+            "passed": true
+          }
+        ]
+      }
+    },
+    "manifest_diff": {
+      "added": [],
+      "removed": [],
+      "modified": [
+        "sch/Schematic1/P1.esch2",
+        "typec_555_breath_led.eprj3"
+      ],
+      "unchanged_count": 5
+    },
+    "verdict": "APPLIED"
+  },
+  "rollback": {
+    "performed": false
+  },
+  "error": null
+}

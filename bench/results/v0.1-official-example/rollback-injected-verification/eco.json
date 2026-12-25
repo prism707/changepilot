@@ -1,0 +1,713 @@
+{
+  "eco_id": "CP-20261225-224011-900b38",
+  "status": "rolled_back",
+  "generated_at": "2026-12-25 22:40:59",
+  "elapsed_sec": 74.98,
+  "request": {
+    "plan_id": "CP-20261225-224011-900b38",
+    "status": "ready",
+    "summary": "改值：R1 → 10kΩ",
+    "request": {
+      "intent": "set_value",
+      "target": "R1",
+      "value": "10kΩ",
+      "lcsc": null,
+      "query": null,
+      "package": null,
+      "between": [],
+      "near": null,
+      "designator": null,
+      "page": null,
+      "request_id": null,
+      "notes": "rule-parsed"
+    },
+    "target_components": [
+      "R1"
+    ],
+    "target_nets": [
+      "GND",
+      "VCC"
+    ],
+    "impact": {
+      "device": {
+        "name": "AC0201FR-0710KL",
+        "uuid": "132d75f80d6049718a6025ce39518ec2",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "supplier_id": "C144833",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturer_id": "AC0201FR-0710KL",
+        "value": "10kΩ",
+        "footprint_name": "R0201",
+        "footprint_uuid": "06a23c486b334e92b418046d48fbfed7",
+        "symbol_name": "AC0201FR-0710KL",
+        "symbol_uuid": "34e015355c684866ad1f78055aa507a4",
+        "description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+        "raw": {
+          "uuid": "132d75f80d6049718a6025ce39518ec2",
+          "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电阻",
+            "贴片电阻"
+          ],
+          "name": "AC0201FR-0710KL",
+          "symbol_name": "AC0201FR-0710KL",
+          "symbol_uuid": "34e015355c684866ad1f78055aa507a4",
+          "footprint_name": "R0201",
+          "footprint_uuid": "06a23c486b334e92b418046d48fbfed7",
+          "description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+          "manufacturer": "YAGEO(国巨)",
+          "manufacturer_id": "AC0201FR-0710KL",
+          "supplier": "LCSC",
+          "supplier_id": "C144833",
+          "other_property": {
+            "LCSC Part Name": "10kΩ ±1%",
+            "Supplier Part": "C144833",
+            "Manufacturer": "YAGEO(国巨)",
+            "Manufacturer Part": "AC0201FR-0710KL",
+            "Supplier Footprint": "0201",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "34e015355c684866ad1f78055aa507a4",
+            "Designator": "R?",
+            "Footprint": "06a23c486b334e92b418046d48fbfed7",
+            "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb",
+            "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+            "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+            "Body Length": "-",
+            "Tolerance": "±1%",
+            "Operating Temperature Range": "-55℃~+155℃",
+            "φD": "-",
+            "Temperature Coefficient": "±200ppm/℃",
+            "Body Height": "-",
+            "Body Width": "-",
+            "Overload Voltage (Max)": "25V",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Power(Watts)": "50mW",
+            "Name": "={Value}"
+          },
+          "symbol": {
+            "name": "AC0201FR-0710KL",
+            "uuid": "34e015355c684866ad1f78055aa507a4",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+          }
+        }
+      },
+      "target": "R1",
+      "neighbors": [
+        "C1",
+        "C2",
+        "C3",
+        "L1",
+        "L2",
+        "L3",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "target_nets": [
+        "GND",
+        "VCC"
+      ],
+      "collateral_nets": [],
+      "expected_net_effect": "none (pin→net topology must stay identical)"
+    },
+    "device": {
+      "name": "AC0201FR-0710KL",
+      "uuid": "132d75f80d6049718a6025ce39518ec2",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "supplier_id": "C144833",
+      "manufacturer": "YAGEO(国巨)",
+      "manufacturer_id": "AC0201FR-0710KL",
+      "value": "10kΩ",
+      "footprint_name": "R0201",
+      "footprint_uuid": "06a23c486b334e92b418046d48fbfed7",
+      "symbol_name": "AC0201FR-0710KL",
+      "symbol_uuid": "34e015355c684866ad1f78055aa507a4",
+      "description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+      "raw": {
+        "uuid": "132d75f80d6049718a6025ce39518ec2",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电阻",
+          "贴片电阻"
+        ],
+        "name": "AC0201FR-0710KL",
+        "symbol_name": "AC0201FR-0710KL",
+        "symbol_uuid": "34e015355c684866ad1f78055aa507a4",
+        "footprint_name": "R0201",
+        "footprint_uuid": "06a23c486b334e92b418046d48fbfed7",
+        "description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;",
+        "manufacturer": "YAGEO(国巨)",
+        "manufacturer_id": "AC0201FR-0710KL",
+        "supplier": "LCSC",
+        "supplier_id": "C144833",
+        "other_property": {
+          "LCSC Part Name": "10kΩ ±1%",
+          "Supplier Part": "C144833",
+          "Manufacturer": "YAGEO(国巨)",
+          "Manufacturer Part": "AC0201FR-0710KL",
+          "Supplier Footprint": "0201",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "34e015355c684866ad1f78055aa507a4",
+          "Designator": "R?",
+          "Footprint": "06a23c486b334e92b418046d48fbfed7",
+          "3D Model": "0e006ba4c37b4b73b0e85d5d1c6800cb",
+          "3D Model Title": "R0201_L0.6-W0.3-H0.3",
+          "3D Model Transform": "23.622,11.811,0,0,0,0,0,-0.0005,0",
+          "Body Length": "-",
+          "Tolerance": "±1%",
+          "Operating Temperature Range": "-55℃~+155℃",
+          "φD": "-",
+          "Temperature Coefficient": "±200ppm/℃",
+          "Body Height": "-",
+          "Body Width": "-",
+          "Overload Voltage (Max)": "25V",
+          "Type": "厚膜电阻",
+          "Value": "10kΩ",
+          "Power(Watts)": "50mW",
+          "Name": "={Value}"
+        },
+        "symbol": {
+          "name": "AC0201FR-0710KL",
+          "uuid": "34e015355c684866ad1f78055aa507a4",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    },
+    "actions": [
+      {
+        "type": "set_component_properties",
+        "description": "保持符号/封装/Unique ID 不变，更新 R1 的商业属性为 AC0201FR-0710KL（10kΩ）",
+        "params": {
+          "designator": "R1",
+          "properties_patch": {
+            "LCSC Part Name": "10kΩ ±1%",
+            "Supplier Part": "C144833",
+            "Manufacturer": "YAGEO(国巨)",
+            "Manufacturer Part": "AC0201FR-0710KL",
+            "Supplier Footprint": "0201",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180403/C144833_FB179D8CE9F0B336E1C7C8D76C060832.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Body Length": "-",
+            "Tolerance": "±1%",
+            "Operating Temperature Range": "-55℃~+155℃",
+            "φD": "-",
+            "Temperature Coefficient": "±200ppm/℃",
+            "Body Height": "-",
+            "Body Width": "-",
+            "Overload Voltage (Max)": "25V",
+            "Type": "厚膜电阻",
+            "Value": "10kΩ",
+            "Power(Watts)": "50mW",
+            "Name": "={Value}",
+            "Description": "电阻长:-;精度:±1%;工作温度范围:-55℃~+155℃;电阻直径:-;温度系数:±200ppm/℃;电阻高:-;电阻宽:-;最大工作电压:25V;电阻类型:厚膜电阻;阻值:10kΩ;功率:50mW;"
+          },
+          "expected_value": "10kΩ",
+          "strategy": "bom_alternate"
+        }
+      }
+    ],
+    "blockers": [],
+    "warnings": [
+      "器件库检索词: 10kΩ 0201 resistor"
+    ],
+    "precheck_locks": []
+  },
+  "llm_info": {
+    "mode": "rules",
+    "used_llm": false,
+    "fallback_used": false,
+    "provider": null,
+    "model": null,
+    "error": null
+  },
+  "before_summary": {
+    "project": "/eprj3-example",
+    "pages": 3,
+    "components": 12,
+    "nets": 2,
+    "pcb_components": 12,
+    "erc_total": 0,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "pcb_drc_total": 15,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 14,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "after_summary": {
+    "project": "/eprj3-example",
+    "pages": 3,
+    "components": 12,
+    "nets": 2,
+    "pcb_components": 12,
+    "erc_total": 0,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "pcb_drc_total": 15,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 14,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "verification_passed": false,
+  "verification": {
+    "passed": false,
+    "failed_checks": [
+      "injected_fault"
+    ],
+    "checks": [
+      {
+        "id": "target_effect",
+        "name": "目标变更效果（读回）",
+        "passed": true,
+        "detail": {
+          "designator": "R1",
+          "strategy": "bom_alternate (symbol/footprint/pin-map fixed)",
+          "before_value": "4.7kΩ",
+          "after_value": "10kΩ",
+          "expected_value": "10kΩ",
+          "identity_unchanged": true,
+          "before_identity": {
+            "designator": "R1",
+            "unique_id": "gge1",
+            "page": "Schematic1/P1",
+            "footprint": "R0201",
+            "device": "CR0201-FW-4701GLF",
+            "symbol": "cb60ec396d334cce",
+            "pins": {
+              "1": "GND",
+              "2": "VCC"
+            }
+          },
+          "after_identity": {
+            "designator": "R1",
+            "unique_id": "gge1",
+            "page": "Schematic1/P1",
+            "footprint": "R0201",
+            "device": "CR0201-FW-4701GLF",
+            "symbol": "cb60ec396d334cce",
+            "pins": {
+              "1": "GND",
+              "2": "VCC"
+            }
+          },
+          "value_matches": true,
+          "property_mismatches": [],
+          "checked_properties": 23,
+          "after_bom_identity": {
+            "LCSC Part Name": "10kΩ ±1%",
+            "Supplier Part": "C144833",
+            "Manufacturer": "YAGEO(国巨)",
+            "Manufacturer Part": "AC0201FR-0710KL",
+            "Supplier Footprint": "0201",
+            "Value": "10kΩ"
+          }
+        }
+      },
+      {
+        "id": "net_topology",
+        "name": "非目标网络等价性 / 目标网络精确增量",
+        "passed": true,
+        "detail": {
+          "baseline_nets": 2,
+          "after_nets": 2,
+          "target_nets": [
+            "GND",
+            "VCC"
+          ],
+          "collateral_nets": [],
+          "baseline_pin_count": 24,
+          "after_pin_count": 24,
+          "allowed_removed_pins": [],
+          "allowed_added_pins": [],
+          "lost_pins": [],
+          "gained_pins": [],
+          "unexplained_lost_pins": [],
+          "unexplained_gained_pins": [],
+          "new_pins_outside_target_nets": [],
+          "net_mutations": [],
+          "collateral_net_mutations": 0,
+          "target_net_mutations": 0
+        }
+      },
+      {
+        "id": "constraint_locks",
+        "name": "constraints.lock.yaml 约束锁",
+        "passed": true,
+        "detail": {
+          "lock_count": 5,
+          "passed": true,
+          "results": [
+            {
+              "kind": "component",
+              "name": "L1",
+              "passed": true,
+              "before_hash": "a51c3909d5d0087b839cec41d7be81936764585db80b74066d67ffa720ba3fcc",
+              "after_hash": "a51c3909d5d0087b839cec41d7be81936764585db80b74066d67ffa720ba3fcc",
+              "reasons": []
+            },
+            {
+              "kind": "component",
+              "name": "C1",
+              "passed": true,
+              "before_hash": "e365c69700009e6a3213962a05f18025d2716934463a2289238d3cc256b5511a",
+              "after_hash": "e365c69700009e6a3213962a05f18025d2716934463a2289238d3cc256b5511a",
+              "reasons": []
+            },
+            {
+              "kind": "net",
+              "name": "GND",
+              "mode": "preserve_members",
+              "passed": true,
+              "reasons": []
+            },
+            {
+              "kind": "net",
+              "name": "VCC",
+              "mode": "preserve_members",
+              "passed": true,
+              "reasons": []
+            },
+            {
+              "kind": "region",
+              "name": "power_corner_keepout",
+              "passed": true,
+              "baseline_members": [
+                "C3"
+              ],
+              "reasons": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "erc_clean",
+        "name": "ERC 复验：无新增错误或警告",
+        "passed": true,
+        "detail": {
+          "before_total": 0,
+          "after_total": 0,
+          "new": [],
+          "removed": []
+        }
+      },
+      {
+        "id": "pcb_drc_delta",
+        "name": "PCB DRC 增量复验（对标基线，不伪造 0 违规）",
+        "passed": true,
+        "detail": {
+          "before_total": 15,
+          "after_total": 15,
+          "before_by_rule": {
+            "Common:No Connection": 14,
+            "Import Changes:Netlist Error": 1
+          },
+          "after_by_rule": {
+            "Common:No Connection": 14,
+            "Import Changes:Netlist Error": 1
+          },
+          "baseline_state": "failed",
+          "after_state": "failed",
+          "allowed_rule": "none",
+          "comparison_mode": "per_object_key",
+          "new_forbidden": [],
+          "new_allowed": [],
+          "removed": [],
+          "passed": true
+        }
+      },
+      {
+        "id": "file_format_valid",
+        "name": "官方 format validate（lenient）改版文件相对基线无新增 error",
+        "passed": true,
+        "detail": {
+          "changed_source_files": [
+            "sch/Schematic1/P1.esch2"
+          ],
+          "rows": [
+            {
+              "file": "sch/Schematic1/P1.esch2",
+              "baseline": {
+                "ok": false,
+                "errors": 1,
+                "warnings": 1,
+                "error_codes": [
+                  "REF_DANGLING"
+                ],
+                "warning_codes": [
+                  "COMPANION_MISSING"
+                ],
+                "error_samples": [
+                  {
+                    "severity": "error",
+                    "code": "REF_DANGLING",
+                    "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                  }
+                ]
+              },
+              "after": {
+                "ok": false,
+                "errors": 1,
+                "warnings": 1,
+                "error_codes": [
+                  "REF_DANGLING"
+                ],
+                "warning_codes": [
+                  "COMPANION_MISSING"
+                ],
+                "error_samples": [
+                  {
+                    "severity": "error",
+                    "code": "REF_DANGLING",
+                    "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                  }
+                ]
+              },
+              "new_error_codes": [],
+              "passed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "on_disk_change",
+        "name": "工程文件确有落盘修改",
+        "passed": true,
+        "detail": {
+          "added": [],
+          "removed": [],
+          "modified": [
+            "eprj3-example.eprj3",
+            "sch/Schematic1/P1.esch2"
+          ],
+          "unchanged_count": 11
+        }
+      },
+      {
+        "id": "injected_fault",
+        "passed": false,
+        "detail": {
+          "note": "显式注入验证失败（--fault verify），仅用于验证真实写入后的回滚路径；非真实工程结论。",
+          "fault_injection": "verify"
+        }
+      }
+    ],
+    "details": {
+      "target_effect": {
+        "designator": "R1",
+        "strategy": "bom_alternate (symbol/footprint/pin-map fixed)",
+        "before_value": "4.7kΩ",
+        "after_value": "10kΩ",
+        "expected_value": "10kΩ",
+        "identity_unchanged": true,
+        "before_identity": {
+          "designator": "R1",
+          "unique_id": "gge1",
+          "page": "Schematic1/P1",
+          "footprint": "R0201",
+          "device": "CR0201-FW-4701GLF",
+          "symbol": "cb60ec396d334cce",
+          "pins": {
+            "1": "GND",
+            "2": "VCC"
+          }
+        },
+        "after_identity": {
+          "designator": "R1",
+          "unique_id": "gge1",
+          "page": "Schematic1/P1",
+          "footprint": "R0201",
+          "device": "CR0201-FW-4701GLF",
+          "symbol": "cb60ec396d334cce",
+          "pins": {
+            "1": "GND",
+            "2": "VCC"
+          }
+        },
+        "value_matches": true,
+        "property_mismatches": [],
+        "checked_properties": 23,
+        "after_bom_identity": {
+          "LCSC Part Name": "10kΩ ±1%",
+          "Supplier Part": "C144833",
+          "Manufacturer": "YAGEO(国巨)",
+          "Manufacturer Part": "AC0201FR-0710KL",
+          "Supplier Footprint": "0201",
+          "Value": "10kΩ"
+        }
+      },
+      "net_topology": {
+        "baseline_nets": 2,
+        "after_nets": 2,
+        "target_nets": [
+          "GND",
+          "VCC"
+        ],
+        "collateral_nets": [],
+        "baseline_pin_count": 24,
+        "after_pin_count": 24,
+        "allowed_removed_pins": [],
+        "allowed_added_pins": [],
+        "lost_pins": [],
+        "gained_pins": [],
+        "unexplained_lost_pins": [],
+        "unexplained_gained_pins": [],
+        "new_pins_outside_target_nets": [],
+        "net_mutations": [],
+        "collateral_net_mutations": 0,
+        "target_net_mutations": 0
+      },
+      "locks": [
+        {
+          "kind": "component",
+          "name": "L1",
+          "passed": true,
+          "before_hash": "a51c3909d5d0087b839cec41d7be81936764585db80b74066d67ffa720ba3fcc",
+          "after_hash": "a51c3909d5d0087b839cec41d7be81936764585db80b74066d67ffa720ba3fcc",
+          "reasons": []
+        },
+        {
+          "kind": "component",
+          "name": "C1",
+          "passed": true,
+          "before_hash": "e365c69700009e6a3213962a05f18025d2716934463a2289238d3cc256b5511a",
+          "after_hash": "e365c69700009e6a3213962a05f18025d2716934463a2289238d3cc256b5511a",
+          "reasons": []
+        },
+        {
+          "kind": "net",
+          "name": "GND",
+          "mode": "preserve_members",
+          "passed": true,
+          "reasons": []
+        },
+        {
+          "kind": "net",
+          "name": "VCC",
+          "mode": "preserve_members",
+          "passed": true,
+          "reasons": []
+        },
+        {
+          "kind": "region",
+          "name": "power_corner_keepout",
+          "passed": true,
+          "baseline_members": [
+            "C3"
+          ],
+          "reasons": []
+        }
+      ],
+      "erc_delta": {
+        "before_count": 0,
+        "after_count": 0,
+        "new": [],
+        "removed": [],
+        "unchanged": 0
+      },
+      "pcb_drc_delta": {
+        "before_total": 15,
+        "after_total": 15,
+        "before_by_rule": {
+          "Common:No Connection": 14,
+          "Import Changes:Netlist Error": 1
+        },
+        "after_by_rule": {
+          "Common:No Connection": 14,
+          "Import Changes:Netlist Error": 1
+        },
+        "baseline_state": "failed",
+        "after_state": "failed",
+        "allowed_rule": "none",
+        "comparison_mode": "per_object_key",
+        "new_forbidden": [],
+        "new_allowed": [],
+        "removed": [],
+        "passed": true
+      },
+      "format": {
+        "rows": [
+          {
+            "file": "sch/Schematic1/P1.esch2",
+            "baseline": {
+              "ok": false,
+              "errors": 1,
+              "warnings": 1,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
+              "warning_codes": [
+                "COMPANION_MISSING"
+              ],
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                }
+              ]
+            },
+            "after": {
+              "ok": false,
+              "errors": 1,
+              "warnings": 1,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
+              "warning_codes": [
+                "COMPANION_MISSING"
+              ],
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                }
+              ]
+            },
+            "new_error_codes": [],
+            "passed": true
+          }
+        ]
+      }
+    },
+    "manifest_diff": {
+      "added": [],
+      "removed": [],
+      "modified": [
+        "eprj3-example.eprj3",
+        "sch/Schematic1/P1.esch2"
+      ],
+      "unchanged_count": 11
+    },
+    "verdict": "APPLIED",
+    "injected_fault": "verify"
+  },
+  "rollback": {
+    "performed": true,
+    "reason": "verification_failed",
+    "failed_checks": [
+      "injected_fault"
+    ],
+    "restored_identical": true,
+    "restored_files": 13
+  },
+  "error": null
+}

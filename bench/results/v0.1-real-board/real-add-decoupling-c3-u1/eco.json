@@ -1,0 +1,755 @@
+{
+  "eco_id": "CP-20261225-224308-e01a36",
+  "status": "applied",
+  "generated_at": "2026-12-25 22:44:50",
+  "elapsed_sec": 124.66,
+  "request": {
+    "plan_id": "CP-20261225-224308-e01a36",
+    "status": "ready",
+    "summary": "新增去耦电容：C3 → 100nF",
+    "request": {
+      "intent": "add_decoupling",
+      "target": null,
+      "value": "100nF",
+      "lcsc": null,
+      "query": null,
+      "package": "0603",
+      "between": [
+        "VBUS5V",
+        "GND"
+      ],
+      "near": "U1",
+      "designator": "C3",
+      "page": null,
+      "request_id": null,
+      "notes": "rule-parsed"
+    },
+    "target_components": [
+      "C3"
+    ],
+    "target_nets": [
+      "VBUS5V",
+      "GND"
+    ],
+    "impact": {
+      "target_components": [
+        "C3"
+      ],
+      "near": "U1",
+      "neighbors": [
+        "C1",
+        "C2",
+        "D1",
+        "D2",
+        "J1",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "target_nets": [
+        "VBUS5V",
+        "GND"
+      ],
+      "collateral_nets": [
+        "BREATH_LED_A",
+        "CTRL_CAP",
+        "DISCH_N",
+        "PWM_OUT",
+        "PWR_LED_A",
+        "TIM_RC"
+      ],
+      "expected_net_effect": "new target pins added to target nets only; all other nets exact"
+    },
+    "device": {
+      "name": "0603F104Z500CT_C83060",
+      "uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "supplier_id": "C83060",
+      "manufacturer": "Walsin(华新科)",
+      "manufacturer_id": "0603F104Z500CT",
+      "value": "100nF",
+      "footprint_name": "C0603",
+      "footprint_uuid": "76d6c29a47804db487f8a92b2621751b",
+      "symbol_name": "0603F104Z500",
+      "symbol_uuid": "5cecaf4c866b4793a3ad7406045e47da",
+      "description": "容值:100nF;精度:-20%~+80%;额定电压:50V;材质(温度系数):Y5V;",
+      "raw": {
+        "uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电容",
+          "贴片电容(MLCC)"
+        ],
+        "name": "0603F104Z500CT_C83060",
+        "symbol_name": "0603F104Z500",
+        "symbol_uuid": "5cecaf4c866b4793a3ad7406045e47da",
+        "footprint_name": "C0603",
+        "footprint_uuid": "76d6c29a47804db487f8a92b2621751b",
+        "description": "容值:100nF;精度:-20%~+80%;额定电压:50V;材质(温度系数):Y5V;",
+        "manufacturer": "Walsin(华新科)",
+        "manufacturer_id": "0603F104Z500CT",
+        "supplier": "LCSC",
+        "supplier_id": "C83060",
+        "other_property": {
+          "LCSC Part Name": "100nF -20%~+80% 50V",
+          "Supplier Part": "C83060",
+          "Manufacturer": "Walsin(华新科)",
+          "Manufacturer Part": "0603F104Z500CT",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540179445.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "5cecaf4c866b4793a3ad7406045e47da",
+          "Designator": "C?",
+          "Footprint": "76d6c29a47804db487f8a92b2621751b",
+          "3D Model": "ac125912035d415993ca9572d50418b1",
+          "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+          "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+          "Value": "100nF",
+          "Tolerance": "-20%~+80%",
+          "Voltage Rated": "50V",
+          "Temperature Coefficient": "Y5V",
+          "Name": "={Value}"
+        },
+        "symbol": {
+          "name": "0603F104Z500",
+          "uuid": "5cecaf4c866b4793a3ad7406045e47da",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      "pin_count": 2
+    },
+    "actions": [
+      {
+        "type": "add_decoupling",
+        "description": "在 Schematic1/P1 新增 C3 (100nF, C0603)，连接 VBUS5V 与 GND，并同步到 PCB 摆放在 U1 附近",
+        "params": {
+          "designator": "C3",
+          "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+          "device_name": "0603F104Z500CT_C83060",
+          "device_uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+          "schematic_name": "Schematic1",
+          "page_name": "P1",
+          "page_uuid": "",
+          "rail_net": "VBUS5V",
+          "ground_net": "GND",
+          "near": "U1",
+          "package": "0603",
+          "pin_count": 2
+        }
+      }
+    ],
+    "blockers": [],
+    "warnings": [
+      "器件库检索词: 100nF 0603 capacitor",
+      "新增去耦电容会进入原理图与 PCB 封装层；自动流程只做近目标摆放，不自动拉铜/打孔。若基线板已布线，新增网络需要工程师补布线/扇出，DRC 中相应 No Connection 会如实列入验收。"
+    ],
+    "precheck_locks": []
+  },
+  "llm_info": {
+    "mode": "rules",
+    "used_llm": false,
+    "fallback_used": false,
+    "provider": null,
+    "model": null,
+    "error": null
+  },
+  "before_summary": {
+    "project": "/typec_555_breath_led",
+    "pages": 1,
+    "components": 10,
+    "nets": 8,
+    "pcb_components": 10,
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 26,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "after_summary": {
+    "project": "/typec_555_breath_led",
+    "pages": 1,
+    "components": 11,
+    "nets": 8,
+    "pcb_components": 11,
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 27
+    },
+    "pcb_drc_state": "failed"
+  },
+  "verification_passed": true,
+  "verification": {
+    "passed": true,
+    "failed_checks": [],
+    "checks": [
+      {
+        "id": "target_effect",
+        "name": "目标变更效果（读回）",
+        "passed": true,
+        "detail": {
+          "designator": "C3",
+          "value": "100nF",
+          "expected_value": "100nF",
+          "value_matches": true,
+          "footprint_name": "C0603",
+          "expected_footprint_name": "C0603",
+          "footprint_matches": true,
+          "unique_id": "gge11",
+          "pins": {
+            "1": "GND",
+            "2": "VBUS5V"
+          },
+          "expected_nets": [
+            "VBUS5V",
+            "GND"
+          ],
+          "nets_match": true,
+          "pcb_present": true,
+          "pcb_placement": {
+            "designator": "C3",
+            "primitive_id": "a4d400047f36390e",
+            "x": 1225.0,
+            "y": 325.0,
+            "rotation": 0.0,
+            "layer": 1,
+            "pcb_name": "PCB1"
+          },
+          "near": "U1",
+          "distance_to_near": 96.18,
+          "near_ok": true
+        }
+      },
+      {
+        "id": "net_topology",
+        "name": "非目标网络等价性 / 目标网络精确增量",
+        "passed": true,
+        "detail": {
+          "baseline_nets": 8,
+          "after_nets": 8,
+          "target_nets": [
+            "GND",
+            "VBUS5V"
+          ],
+          "collateral_nets": [
+            "BREATH_LED_A",
+            "CTRL_CAP",
+            "DISCH_N",
+            "PWM_OUT",
+            "PWR_LED_A",
+            "TIM_RC"
+          ],
+          "baseline_pin_count": 26,
+          "after_pin_count": 28,
+          "allowed_removed_pins": [],
+          "allowed_added_pins": [
+            "C3.1",
+            "C3.2"
+          ],
+          "lost_pins": [],
+          "gained_pins": [
+            "C3.1",
+            "C3.2"
+          ],
+          "unexplained_lost_pins": [],
+          "unexplained_gained_pins": [],
+          "new_pins_outside_target_nets": [],
+          "net_mutations": [],
+          "collateral_net_mutations": 0,
+          "target_net_mutations": 0
+        }
+      },
+      {
+        "id": "constraint_locks",
+        "name": "constraints.lock.yaml 约束锁",
+        "passed": true,
+        "detail": {
+          "lock_count": 5,
+          "passed": true,
+          "results": [
+            {
+              "kind": "component",
+              "name": "U1",
+              "passed": true,
+              "before_hash": "1c4a8d611a21ba45cc3387182b06f74916e7c8a05a62559b19679c0cd26ac526",
+              "after_hash": "1c4a8d611a21ba45cc3387182b06f74916e7c8a05a62559b19679c0cd26ac526",
+              "reasons": []
+            },
+            {
+              "kind": "component",
+              "name": "J1",
+              "passed": true,
+              "before_hash": "b918c2328c7becbce40031fe2fa44f0712ff025dd91e76c36eef52e0609ddb29",
+              "after_hash": "b918c2328c7becbce40031fe2fa44f0712ff025dd91e76c36eef52e0609ddb29",
+              "reasons": []
+            },
+            {
+              "kind": "net",
+              "name": "GND",
+              "mode": "preserve_members",
+              "passed": true,
+              "reasons": []
+            },
+            {
+              "kind": "net",
+              "name": "VBUS5V",
+              "mode": "preserve_members",
+              "passed": true,
+              "reasons": []
+            },
+            {
+              "kind": "region",
+              "name": "usb_connector_zone",
+              "passed": true,
+              "baseline_members": [
+                "J1"
+              ],
+              "reasons": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "erc_clean",
+        "name": "ERC 复验：无新增错误或警告",
+        "passed": true,
+        "detail": {
+          "before_total": 1,
+          "after_total": 1,
+          "new": [],
+          "removed": []
+        }
+      },
+      {
+        "id": "pcb_drc_delta",
+        "name": "PCB DRC 增量复验（对标基线，不伪造 0 违规）",
+        "passed": true,
+        "detail": {
+          "before_total": 27,
+          "after_total": 27,
+          "before_by_rule": {
+            "Common:No Connection": 26,
+            "Import Changes:Netlist Error": 1
+          },
+          "after_by_rule": {
+            "Common:No Connection": 27
+          },
+          "baseline_state": "failed",
+          "after_state": "failed",
+          "allowed_rule": "new Common:No Connection ≤ 2 for add_decoupling",
+          "comparison_mode": "rule_count_fallback_primitive_ids_rotated",
+          "primitive_ids_rotated": 10,
+          "primitive_ids_rotated_designators": [
+            "C1",
+            "C2",
+            "D1",
+            "D2",
+            "J1",
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "U1"
+          ],
+          "rule_deltas": {
+            "Common:No Connection": {
+              "before": 26,
+              "after": 27,
+              "delta": 1
+            },
+            "Import Changes:Netlist Error": {
+              "before": 1,
+              "after": 0,
+              "delta": -1
+            }
+          },
+          "new_forbidden": [],
+          "new_allowed": [
+            {
+              "domain": "pcb_drc",
+              "rule": "Common",
+              "severity": "No Connection",
+              "delta": 1,
+              "key": "pcb_drc-count-delta|Common|No Connection"
+            }
+          ],
+          "removed": [
+            {
+              "rule": "Import Changes",
+              "severity": "Netlist Error",
+              "delta": -1
+            }
+          ],
+          "passed": true
+        }
+      },
+      {
+        "id": "file_format_valid",
+        "name": "官方 format validate（lenient）改版文件相对基线无新增 error",
+        "passed": true,
+        "detail": {
+          "changed_source_files": [
+            "pcb/PCB1.epcb2",
+            "sch/Schematic1/P1.esch2"
+          ],
+          "rows": [
+            {
+              "file": "pcb/PCB1.epcb2",
+              "baseline": {
+                "ok": true,
+                "errors": 0,
+                "warnings": 50,
+                "error_codes": [],
+                "warning_codes": [
+                  "SCHEMA_REQUIRED"
+                ],
+                "error_samples": []
+              },
+              "after": {
+                "ok": true,
+                "errors": 0,
+                "warnings": 5,
+                "error_codes": [],
+                "warning_codes": [
+                  "SCHEMA_REQUIRED"
+                ],
+                "error_samples": []
+              },
+              "new_error_codes": [],
+              "passed": true
+            },
+            {
+              "file": "sch/Schematic1/P1.esch2",
+              "baseline": {
+                "ok": false,
+                "errors": 1,
+                "warnings": 49,
+                "error_codes": [
+                  "REF_DANGLING"
+                ],
+                "warning_codes": [
+                  "COMPANION_MISSING",
+                  "SCHEMA_REQUIRED"
+                ],
+                "error_samples": [
+                  {
+                    "severity": "error",
+                    "code": "REF_DANGLING",
+                    "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                  }
+                ]
+              },
+              "after": {
+                "ok": false,
+                "errors": 1,
+                "warnings": 49,
+                "error_codes": [
+                  "REF_DANGLING"
+                ],
+                "warning_codes": [
+                  "COMPANION_MISSING",
+                  "SCHEMA_REQUIRED"
+                ],
+                "error_samples": [
+                  {
+                    "severity": "error",
+                    "code": "REF_DANGLING",
+                    "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                  }
+                ]
+              },
+              "new_error_codes": [],
+              "passed": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "on_disk_change",
+        "name": "工程文件确有落盘修改",
+        "passed": true,
+        "detail": {
+          "added": [],
+          "removed": [],
+          "modified": [
+            "pcb/PCB1.epcb2",
+            "sch/Schematic1/P1.esch2",
+            "typec_555_breath_led.eprj3"
+          ],
+          "unchanged_count": 4
+        }
+      }
+    ],
+    "details": {
+      "target_effect": {
+        "designator": "C3",
+        "value": "100nF",
+        "expected_value": "100nF",
+        "value_matches": true,
+        "footprint_name": "C0603",
+        "expected_footprint_name": "C0603",
+        "footprint_matches": true,
+        "unique_id": "gge11",
+        "pins": {
+          "1": "GND",
+          "2": "VBUS5V"
+        },
+        "expected_nets": [
+          "VBUS5V",
+          "GND"
+        ],
+        "nets_match": true,
+        "pcb_present": true,
+        "pcb_placement": {
+          "designator": "C3",
+          "primitive_id": "a4d400047f36390e",
+          "x": 1225.0,
+          "y": 325.0,
+          "rotation": 0.0,
+          "layer": 1,
+          "pcb_name": "PCB1"
+        },
+        "near": "U1",
+        "distance_to_near": 96.18,
+        "near_ok": true
+      },
+      "net_topology": {
+        "baseline_nets": 8,
+        "after_nets": 8,
+        "target_nets": [
+          "GND",
+          "VBUS5V"
+        ],
+        "collateral_nets": [
+          "BREATH_LED_A",
+          "CTRL_CAP",
+          "DISCH_N",
+          "PWM_OUT",
+          "PWR_LED_A",
+          "TIM_RC"
+        ],
+        "baseline_pin_count": 26,
+        "after_pin_count": 28,
+        "allowed_removed_pins": [],
+        "allowed_added_pins": [
+          "C3.1",
+          "C3.2"
+        ],
+        "lost_pins": [],
+        "gained_pins": [
+          "C3.1",
+          "C3.2"
+        ],
+        "unexplained_lost_pins": [],
+        "unexplained_gained_pins": [],
+        "new_pins_outside_target_nets": [],
+        "net_mutations": [],
+        "collateral_net_mutations": 0,
+        "target_net_mutations": 0
+      },
+      "locks": [
+        {
+          "kind": "component",
+          "name": "U1",
+          "passed": true,
+          "before_hash": "1c4a8d611a21ba45cc3387182b06f74916e7c8a05a62559b19679c0cd26ac526",
+          "after_hash": "1c4a8d611a21ba45cc3387182b06f74916e7c8a05a62559b19679c0cd26ac526",
+          "reasons": []
+        },
+        {
+          "kind": "component",
+          "name": "J1",
+          "passed": true,
+          "before_hash": "b918c2328c7becbce40031fe2fa44f0712ff025dd91e76c36eef52e0609ddb29",
+          "after_hash": "b918c2328c7becbce40031fe2fa44f0712ff025dd91e76c36eef52e0609ddb29",
+          "reasons": []
+        },
+        {
+          "kind": "net",
+          "name": "GND",
+          "mode": "preserve_members",
+          "passed": true,
+          "reasons": []
+        },
+        {
+          "kind": "net",
+          "name": "VBUS5V",
+          "mode": "preserve_members",
+          "passed": true,
+          "reasons": []
+        },
+        {
+          "kind": "region",
+          "name": "usb_connector_zone",
+          "passed": true,
+          "baseline_members": [
+            "J1"
+          ],
+          "reasons": []
+        }
+      ],
+      "erc_delta": {
+        "before_count": 1,
+        "after_count": 1,
+        "new": [],
+        "removed": [],
+        "unchanged": 1
+      },
+      "pcb_drc_delta": {
+        "before_total": 27,
+        "after_total": 27,
+        "before_by_rule": {
+          "Common:No Connection": 26,
+          "Import Changes:Netlist Error": 1
+        },
+        "after_by_rule": {
+          "Common:No Connection": 27
+        },
+        "baseline_state": "failed",
+        "after_state": "failed",
+        "allowed_rule": "new Common:No Connection ≤ 2 for add_decoupling",
+        "comparison_mode": "rule_count_fallback_primitive_ids_rotated",
+        "primitive_ids_rotated": 10,
+        "primitive_ids_rotated_designators": [
+          "C1",
+          "C2",
+          "D1",
+          "D2",
+          "J1",
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "U1"
+        ],
+        "rule_deltas": {
+          "Common:No Connection": {
+            "before": 26,
+            "after": 27,
+            "delta": 1
+          },
+          "Import Changes:Netlist Error": {
+            "before": 1,
+            "after": 0,
+            "delta": -1
+          }
+        },
+        "new_forbidden": [],
+        "new_allowed": [
+          {
+            "domain": "pcb_drc",
+            "rule": "Common",
+            "severity": "No Connection",
+            "delta": 1,
+            "key": "pcb_drc-count-delta|Common|No Connection"
+          }
+        ],
+        "removed": [
+          {
+            "rule": "Import Changes",
+            "severity": "Netlist Error",
+            "delta": -1
+          }
+        ],
+        "passed": true
+      },
+      "format": {
+        "rows": [
+          {
+            "file": "pcb/PCB1.epcb2",
+            "baseline": {
+              "ok": true,
+              "errors": 0,
+              "warnings": 50,
+              "error_codes": [],
+              "warning_codes": [
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": []
+            },
+            "after": {
+              "ok": true,
+              "errors": 0,
+              "warnings": 5,
+              "error_codes": [],
+              "warning_codes": [
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": []
+            },
+            "new_error_codes": [],
+            "passed": true
+          },
+          {
+            "file": "sch/Schematic1/P1.esch2",
+            "baseline": {
+              "ok": false,
+              "errors": 1,
+              "warnings": 49,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
+              "warning_codes": [
+                "COMPANION_MISSING",
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                }
+              ]
+            },
+            "after": {
+              "ok": false,
+              "errors": 1,
+              "warnings": 49,
+              "error_codes": [
+                "REF_DANGLING"
+              ],
+              "warning_codes": [
+                "COMPANION_MISSING",
+                "SCHEMA_REQUIRED"
+              ],
+              "error_samples": [
+                {
+                  "severity": "error",
+                  "code": "REF_DANGLING",
+                  "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+                }
+              ]
+            },
+            "new_error_codes": [],
+            "passed": true
+          }
+        ]
+      }
+    },
+    "manifest_diff": {
+      "added": [],
+      "removed": [],
+      "modified": [
+        "pcb/PCB1.epcb2",
+        "sch/Schematic1/P1.esch2",
+        "typec_555_breath_led.eprj3"
+      ],
+      "unchanged_count": 4
+    },
+    "verdict": "APPLIED"
+  },
+  "rollback": {
+    "performed": false
+  },
+  "error": null
+}

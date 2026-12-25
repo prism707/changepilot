@@ -1,0 +1,502 @@
+{
+  "status": "applied",
+  "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-add-decoupling-c3-u1",
+  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261225-224142\\real-add-decoupling-c3-u1\\typec_555_breath_led.eprj3",
+  "request": {
+    "intent": "add_decoupling",
+    "target": null,
+    "value": "100nF",
+    "lcsc": null,
+    "query": null,
+    "package": "0603",
+    "between": [
+      "VBUS5V",
+      "GND"
+    ],
+    "near": "U1",
+    "designator": "C3",
+    "page": null,
+    "request_id": null,
+    "notes": "rule-parsed"
+  },
+  "llm_info": {
+    "mode": "rules",
+    "used_llm": false,
+    "fallback_used": false,
+    "provider": null,
+    "model": null,
+    "error": null
+  },
+  "plan_id": "CP-20261225-224308-e01a36",
+  "plan": {
+    "plan_id": "CP-20261225-224308-e01a36",
+    "status": "ready",
+    "summary": "新增去耦电容：C3 → 100nF",
+    "request": {
+      "intent": "add_decoupling",
+      "target": null,
+      "value": "100nF",
+      "lcsc": null,
+      "query": null,
+      "package": "0603",
+      "between": [
+        "VBUS5V",
+        "GND"
+      ],
+      "near": "U1",
+      "designator": "C3",
+      "page": null,
+      "request_id": null,
+      "notes": "rule-parsed"
+    },
+    "target_components": [
+      "C3"
+    ],
+    "target_nets": [
+      "VBUS5V",
+      "GND"
+    ],
+    "impact": {
+      "target_components": [
+        "C3"
+      ],
+      "near": "U1",
+      "neighbors": [
+        "C1",
+        "C2",
+        "D1",
+        "D2",
+        "J1",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "target_nets": [
+        "VBUS5V",
+        "GND"
+      ],
+      "collateral_nets": [
+        "BREATH_LED_A",
+        "CTRL_CAP",
+        "DISCH_N",
+        "PWM_OUT",
+        "PWR_LED_A",
+        "TIM_RC"
+      ],
+      "expected_net_effect": "new target pins added to target nets only; all other nets exact"
+    },
+    "device": {
+      "name": "0603F104Z500CT_C83060",
+      "uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "supplier_id": "C83060",
+      "manufacturer": "Walsin(华新科)",
+      "manufacturer_id": "0603F104Z500CT",
+      "value": "100nF",
+      "footprint_name": "C0603",
+      "footprint_uuid": "76d6c29a47804db487f8a92b2621751b",
+      "symbol_name": "0603F104Z500",
+      "symbol_uuid": "5cecaf4c866b4793a3ad7406045e47da",
+      "description": "容值:100nF;精度:-20%~+80%;额定电压:50V;材质(温度系数):Y5V;",
+      "raw": {
+        "uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电容",
+          "贴片电容(MLCC)"
+        ],
+        "name": "0603F104Z500CT_C83060",
+        "symbol_name": "0603F104Z500",
+        "symbol_uuid": "5cecaf4c866b4793a3ad7406045e47da",
+        "footprint_name": "C0603",
+        "footprint_uuid": "76d6c29a47804db487f8a92b2621751b",
+        "description": "容值:100nF;精度:-20%~+80%;额定电压:50V;材质(温度系数):Y5V;",
+        "manufacturer": "Walsin(华新科)",
+        "manufacturer_id": "0603F104Z500CT",
+        "supplier": "LCSC",
+        "supplier_id": "C83060",
+        "other_property": {
+          "LCSC Part Name": "100nF -20%~+80% 50V",
+          "Supplier Part": "C83060",
+          "Manufacturer": "Walsin(华新科)",
+          "Manufacturer Part": "0603F104Z500CT",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540179445.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "5cecaf4c866b4793a3ad7406045e47da",
+          "Designator": "C?",
+          "Footprint": "76d6c29a47804db487f8a92b2621751b",
+          "3D Model": "ac125912035d415993ca9572d50418b1",
+          "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+          "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+          "Value": "100nF",
+          "Tolerance": "-20%~+80%",
+          "Voltage Rated": "50V",
+          "Temperature Coefficient": "Y5V",
+          "Name": "={Value}"
+        },
+        "symbol": {
+          "name": "0603F104Z500",
+          "uuid": "5cecaf4c866b4793a3ad7406045e47da",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      },
+      "pin_count": 2
+    },
+    "actions": [
+      {
+        "type": "add_decoupling",
+        "description": "在 Schematic1/P1 新增 C3 (100nF, C0603)，连接 VBUS5V 与 GND，并同步到 PCB 摆放在 U1 附近",
+        "params": {
+          "designator": "C3",
+          "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+          "device_name": "0603F104Z500CT_C83060",
+          "device_uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+          "schematic_name": "Schematic1",
+          "page_name": "P1",
+          "page_uuid": "",
+          "rail_net": "VBUS5V",
+          "ground_net": "GND",
+          "near": "U1",
+          "package": "0603",
+          "pin_count": 2
+        }
+      }
+    ],
+    "blockers": [],
+    "warnings": [
+      "器件库检索词: 100nF 0603 capacitor",
+      "新增去耦电容会进入原理图与 PCB 封装层；自动流程只做近目标摆放，不自动拉铜/打孔。若基线板已布线，新增网络需要工程师补布线/扇出，DRC 中相应 No Connection 会如实列入验收。"
+    ],
+    "precheck_locks": []
+  },
+  "verification_passed": true,
+  "failed_checks": [],
+  "fault_injection": null,
+  "format_repair": [
+    {
+      "file": "pcb/PCB1.epcb2",
+      "changed": true,
+      "reason": "removed legacy ATTR records that official format validate flagged as dangling after editor full import",
+      "dangling_parents": [
+        "13f2f01e4754c938",
+        "151a83fe4492de2b",
+        "1de0f43175bc7d3e",
+        "38345b3d522818d0",
+        "4298eeed923c519e",
+        "5184ec1b14f26999",
+        "57492103ba51e62b",
+        "699b6f3504f08517",
+        "a95eab486f736860",
+        "d2f9327f64b04b27"
+      ],
+      "current_components": 11,
+      "removed_count": 30,
+      "removed": [
+        {
+          "line": 622,
+          "attr_id": "e_comp_attr_R1_1",
+          "parent_id": "699b6f3504f08517",
+          "key": "Supplier Part",
+          "value": "C23189"
+        },
+        {
+          "line": 623,
+          "attr_id": "e_comp_attr_R1_2",
+          "parent_id": "699b6f3504f08517",
+          "key": "Manufacturer Part",
+          "value": "0603WAF5101T5E"
+        },
+        {
+          "line": 624,
+          "attr_id": "e_comp_attr_R1_3",
+          "parent_id": "699b6f3504f08517",
+          "key": "Value",
+          "value": "5.1kΩ"
+        },
+        {
+          "line": 625,
+          "attr_id": "e_comp_attr_R2_4",
+          "parent_id": "4298eeed923c519e",
+          "key": "Supplier Part",
+          "value": "C25804"
+        },
+        {
+          "line": 626,
+          "attr_id": "e_comp_attr_R2_5",
+          "parent_id": "4298eeed923c519e",
+          "key": "Manufacturer Part",
+          "value": "0603WAF1002T5E"
+        },
+        {
+          "line": 627,
+          "attr_id": "e_comp_attr_R2_6",
+          "parent_id": "4298eeed923c519e",
+          "key": "Value",
+          "value": "10kΩ"
+        },
+        {
+          "line": 628,
+          "attr_id": "e_comp_attr_R3_7",
+          "parent_id": "38345b3d522818d0",
+          "key": "Supplier Part",
+          "value": "C25819"
+        },
+        {
+          "line": 629,
+          "attr_id": "e_comp_attr_R3_8",
+          "parent_id": "38345b3d522818d0",
+          "key": "Manufacturer Part",
+          "value": "0603WAF4702T5E"
+        },
+        {
+          "line": 630,
+          "attr_id": "e_comp_attr_R3_9",
+          "parent_id": "38345b3d522818d0",
+          "key": "Value",
+          "value": "47kΩ"
+        },
+        {
+          "line": 631,
+          "attr_id": "e_comp_attr_R4_10",
+          "parent_id": "5184ec1b14f26999",
+          "key": "Supplier Part",
+          "value": "C23138"
+        },
+        {
+          "line": 632,
+          "attr_id": "e_comp_attr_R4_11",
+          "parent_id": "5184ec1b14f26999",
+          "key": "Manufacturer Part",
+          "value": "0603WAF3300T5E"
+        },
+        {
+          "line": 633,
+          "attr_id": "e_comp_attr_R4_12",
+          "parent_id": "5184ec1b14f26999",
+          "key": "Value",
+          "value": "330Ω"
+        },
+        {
+          "line": 634,
+          "attr_id": "e_comp_attr_C1_13",
+          "parent_id": "1de0f43175bc7d3e",
+          "key": "Supplier Part",
+          "value": "C19702"
+        },
+        {
+          "line": 635,
+          "attr_id": "e_comp_attr_C1_14",
+          "parent_id": "1de0f43175bc7d3e",
+          "key": "Manufacturer Part",
+          "value": "CL10A106KP8NNNC"
+        },
+        {
+          "line": 636,
+          "attr_id": "e_comp_attr_C1_15",
+          "parent_id": "1de0f43175bc7d3e",
+          "key": "Value",
+          "value": "10uF"
+        },
+        {
+          "line": 637,
+          "attr_id": "e_comp_attr_C2_16",
+          "parent_id": "d2f9327f64b04b27",
+          "key": "Supplier Part",
+          "value": "C14663"
+        },
+        {
+          "line": 638,
+          "attr_id": "e_comp_attr_C2_17",
+          "parent_id": "d2f9327f64b04b27",
+          "key": "Manufacturer Part",
+          "value": "CC0603KRX7R9BB104"
+        },
+        {
+          "line": 639,
+          "attr_id": "e_comp_attr_C2_18",
+          "parent_id": "d2f9327f64b04b27",
+          "key": "Value",
+          "value": "100nF"
+        },
+        {
+          "line": 640,
+          "attr_id": "e_comp_attr_D1_19",
+          "parent_id": "13f2f01e4754c938",
+          "key": "Supplier Part",
+          "value": "C72043"
+        },
+        {
+          "line": 641,
+          "attr_id": "e_comp_attr_D1_20",
+          "parent_id": "13f2f01e4754c938",
+          "key": "Manufacturer Part",
+          "value": "KT-0603G"
+        },
+        {
+          "line": 642,
+          "attr_id": "e_comp_attr_D1_21",
+          "parent_id": "13f2f01e4754c938",
+          "key": "Value",
+          "value": "GREEN"
+        },
+        {
+          "line": 643,
+          "attr_id": "e_comp_attr_D2_22",
+          "parent_id": "151a83fe4492de2b",
+          "key": "Supplier Part",
+          "value": "C72041"
+        },
+        {
+          "line": 644,
+          "attr_id": "e_comp_attr_D2_23",
+          "parent_id": "151a83fe4492de2b",
+          "key": "Manufacturer Part",
+          "value": "KT-0603B"
+        },
+        {
+          "line": 645,
+          "attr_id": "e_comp_attr_D2_24",
+          "parent_id": "151a83fe4492de2b",
+          "key": "Value",
+          "value": "BLUE"
+        },
+        {
+          "line": 646,
+          "attr_id": "e_comp_attr_U1_25",
+          "parent_id": "a95eab486f736860",
+          "key": "Supplier Part",
+          "value": "C46749"
+        },
+        {
+          "line": 647,
+          "attr_id": "e_comp_attr_U1_26",
+          "parent_id": "a95eab486f736860",
+          "key": "Manufacturer Part",
+          "value": "NE555DR"
+        },
+        {
+          "line": 648,
+          "attr_id": "e_comp_attr_U1_27",
+          "parent_id": "a95eab486f736860",
+          "key": "Value",
+          "value": "NE555DR"
+        },
+        {
+          "line": 649,
+          "attr_id": "e_comp_attr_J1_28",
+          "parent_id": "57492103ba51e62b",
+          "key": "Supplier Part",
+          "value": "C165948"
+        },
+        {
+          "line": 650,
+          "attr_id": "e_comp_attr_J1_29",
+          "parent_id": "57492103ba51e62b",
+          "key": "Manufacturer Part",
+          "value": "TYPE-C-PWR"
+        },
+        {
+          "line": 651,
+          "attr_id": "e_comp_attr_J1_30",
+          "parent_id": "57492103ba51e62b",
+          "key": "Value",
+          "value": "Type-C 5V"
+        }
+      ],
+      "format_before": {
+        "ok": false,
+        "errors": 30,
+        "error_codes": [
+          "REF_DANGLING"
+        ],
+        "problems": [
+          {
+            "code": "REF_DANGLING",
+            "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+          },
+          {
+            "code": "REF_DANGLING",
+            "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+          },
+          {
+            "code": "REF_DANGLING",
+            "message": "ATTR.parentId 指向的图元 \"699b6f3504f08517\" 不存在"
+          },
+          {
+            "code": "REF_DANGLING",
+            "message": "ATTR.parentId 指向的图元 \"4298eeed923c519e\" 不存在"
+          },
+          {
+            "code": "REF_DANGLING",
+            "message": "ATTR.parentId 指向的图元 \"4298eeed923c519e\" 不存在"
+          },
+          {
+            "code": "REF_DANGLING",
+            "message": "ATTR.parentId 指向的图元 \"4298eeed923c519e\" 不存在"
+          }
+        ]
+      },
+      "format_after": {
+        "ok": true,
+        "errors": 0,
+        "error_codes": [],
+        "problems": []
+      }
+    }
+  ],
+  "rollback": {
+    "performed": false
+  },
+  "error": null,
+  "timings": {
+    "started_at": "2026-12-25T22:42:45+0800",
+    "baseline_open_probe_sec": 23.39,
+    "plan_sec": 5.54,
+    "apply_sec": 60.79,
+    "after_open_probe_sec": 28.21,
+    "manifest_after_sec": 0.02,
+    "format_delta_sec": 6.67,
+    "verify_sec": 0.01,
+    "total_sec": 124.66
+  },
+  "before_summary": {
+    "project": "/typec_555_breath_led",
+    "pages": 1,
+    "components": 10,
+    "nets": 8,
+    "pcb_components": 10,
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 26,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "after_summary": {
+    "project": "/typec_555_breath_led",
+    "pages": 1,
+    "components": 11,
+    "nets": 8,
+    "pcb_components": 11,
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 27
+    },
+    "pcb_drc_state": "failed"
+  },
+  "eco": {
+    "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-add-decoupling-c3-u1\\ECO.md",
+    "eco_json": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-add-decoupling-c3-u1\\eco.json"
+  }
+}

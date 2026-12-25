@@ -1,0 +1,9 @@
+{
+  "performed": true,
+  "reason": "verification_failed",
+  "failed_checks": [
+    "injected_fault"
+  ],
+  "restored_identical": true,
+  "restored_files": 13
+}

@@ -1,0 +1,72 @@
+{
+  "plan_id": "CP-20261225-223431-2931bf",
+  "status": "ready",
+  "summary": "移除器件：L1 → ",
+  "request": {
+    "intent": "remove_component",
+    "target": "L1",
+    "value": null,
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "rule-parsed"
+  },
+  "target_components": [
+    "L1"
+  ],
+  "target_nets": [
+    "GND",
+    "VCC"
+  ],
+  "impact": {
+    "target": "L1",
+    "neighbors": [
+      "C1",
+      "C2",
+      "C3",
+      "L2",
+      "L3",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "target_nets": [
+      "GND",
+      "VCC"
+    ],
+    "collateral_nets": [],
+    "expected_net_effect": "target pins removed from incident nets only"
+  },
+  "device": null,
+  "actions": [
+    {
+      "type": "remove_component",
+      "description": "从图页 Schematic1/P1 移除 L1（保留公共母线上的其他引脚与导线）",
+      "params": {
+        "designator": "L1",
+        "primitive_id": "5dd5c99203358028",
+        "schematic_name": "Schematic1",
+        "page_name": "P1",
+        "with_wires": false
+      }
+    },
+    {
+      "type": "sync_pcb",
+      "description": "将原理图变更导入 PCB（importChanges），删除对应的 PCB 封装",
+      "params": {
+        "import_changes": true
+      }
+    }
+  ],
+  "blockers": [],
+  "warnings": [],
+  "precheck_locks": []
+}

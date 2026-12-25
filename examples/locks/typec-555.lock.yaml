@@ -1,0 +1,16 @@
+# 真实开源板 fixture：typec-555-breath-led（MIT，linxi27667/agent-eda-flow）
+# 555 + Type-C 呼吸灯板，10 器件 / 8 网络（见 NOTICE.md 与 LICENSE）。
+version: 1
+description: "typec-555 真实板约束锁：锁定主控 U1 与 USB 接口 J1、电源/地网既有成员、USB 输入区禁止新增"
+locked_components:
+  - U1
+  - J1
+locked_nets:
+  - name: GND
+    mode: preserve_members
+  - name: VBUS5V
+    mode: preserve_members
+locked_regions:
+  - name: usb_connector_zone
+    bounds: [150, 120, 320, 360]
+    forbid_new: true

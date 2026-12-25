@@ -1,0 +1,17 @@
+# 官方示例工程 eprj3-example 的常规约束锁（示例/ChangeBench 默认锁）
+# 目标：改版可以新增去耦电容，但不得动 L1/C1，不得丢失 GND/VCC 既有成员，
+# 也不得把新器件塞进电源角净空区。
+version: 1
+description: "eprj3-example 示例约束锁：锁定关键器件、电源网络既有成员与右上净空区"
+locked_components:
+  - L1
+  - C1
+locked_nets:
+  - name: GND
+    mode: preserve_members
+  - name: VCC
+    mode: preserve_members
+locked_regions:
+  - name: power_corner_keepout
+    bounds: [600, 30, 1400, 320]
+    forbid_new: true

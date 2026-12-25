@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "changepilot"
+version = "0.1.0"
+description = "ChangePilot · 硬件工程改版 Agent — 受约束、可验证、可回滚的嘉立创 EDA 工程 ECO 引擎"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "ChangePilot contributors"}]
+dependencies = ["pyyaml>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+changepilot = "changepilot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["changepilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

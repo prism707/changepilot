@@ -1,0 +1,78 @@
+{
+  "eco_id": "CP-20261225-223742-2931bf",
+  "status": "rejected_plan",
+  "generated_at": "2026-12-25 22:37:43",
+  "elapsed_sec": 20.96,
+  "request": {
+    "plan_id": "CP-20261225-223742-2931bf",
+    "status": "rejected",
+    "summary": "移除器件：L1",
+    "request": {
+      "intent": "remove_component",
+      "target": "L1",
+      "value": null,
+      "lcsc": null,
+      "query": null,
+      "package": null,
+      "between": [],
+      "near": null,
+      "designator": null,
+      "page": null,
+      "request_id": null,
+      "notes": "rule-parsed"
+    },
+    "target_components": [
+      "L1"
+    ],
+    "target_nets": [
+      "GND",
+      "VCC"
+    ],
+    "impact": {},
+    "device": null,
+    "actions": [],
+    "blockers": [
+      "约束冲突：L1 被 locked_components 锁定，不能修改"
+    ],
+    "warnings": [],
+    "precheck_locks": [
+      {
+        "kind": "component",
+        "name": "L1",
+        "passed": false,
+        "reasons": [
+          "目标被锁定"
+        ]
+      }
+    ]
+  },
+  "llm_info": {
+    "mode": "rules",
+    "used_llm": false,
+    "fallback_used": false,
+    "provider": null,
+    "model": null,
+    "error": null
+  },
+  "before_summary": {
+    "project": "/eprj3-example",
+    "pages": 3,
+    "components": 12,
+    "nets": 2,
+    "pcb_components": 12,
+    "erc_total": 0,
+    "erc_errors": 0,
+    "erc_warnings": 0,
+    "pcb_drc_total": 15,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 14,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "after_summary": null,
+  "verification_passed": null,
+  "verification": null,
+  "rollback": null,
+  "error": null
+}

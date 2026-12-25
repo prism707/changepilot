@@ -1,0 +1,146 @@
+{
+  "plan_id": "CP-20261225-224308-e01a36",
+  "status": "ready",
+  "summary": "新增去耦电容：C3 → 100nF",
+  "request": {
+    "intent": "add_decoupling",
+    "target": null,
+    "value": "100nF",
+    "lcsc": null,
+    "query": null,
+    "package": "0603",
+    "between": [
+      "VBUS5V",
+      "GND"
+    ],
+    "near": "U1",
+    "designator": "C3",
+    "page": null,
+    "request_id": null,
+    "notes": "rule-parsed"
+  },
+  "target_components": [
+    "C3"
+  ],
+  "target_nets": [
+    "VBUS5V",
+    "GND"
+  ],
+  "impact": {
+    "target_components": [
+      "C3"
+    ],
+    "near": "U1",
+    "neighbors": [
+      "C1",
+      "C2",
+      "D1",
+      "D2",
+      "J1",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "target_nets": [
+      "VBUS5V",
+      "GND"
+    ],
+    "collateral_nets": [
+      "BREATH_LED_A",
+      "CTRL_CAP",
+      "DISCH_N",
+      "PWM_OUT",
+      "PWR_LED_A",
+      "TIM_RC"
+    ],
+    "expected_net_effect": "new target pins added to target nets only; all other nets exact"
+  },
+  "device": {
+    "name": "0603F104Z500CT_C83060",
+    "uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "supplier_id": "C83060",
+    "manufacturer": "Walsin(华新科)",
+    "manufacturer_id": "0603F104Z500CT",
+    "value": "100nF",
+    "footprint_name": "C0603",
+    "footprint_uuid": "76d6c29a47804db487f8a92b2621751b",
+    "symbol_name": "0603F104Z500",
+    "symbol_uuid": "5cecaf4c866b4793a3ad7406045e47da",
+    "description": "容值:100nF;精度:-20%~+80%;额定电压:50V;材质(温度系数):Y5V;",
+    "raw": {
+      "uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "classification": [
+        "电容",
+        "贴片电容(MLCC)"
+      ],
+      "name": "0603F104Z500CT_C83060",
+      "symbol_name": "0603F104Z500",
+      "symbol_uuid": "5cecaf4c866b4793a3ad7406045e47da",
+      "footprint_name": "C0603",
+      "footprint_uuid": "76d6c29a47804db487f8a92b2621751b",
+      "description": "容值:100nF;精度:-20%~+80%;额定电压:50V;材质(温度系数):Y5V;",
+      "manufacturer": "Walsin(华新科)",
+      "manufacturer_id": "0603F104Z500CT",
+      "supplier": "LCSC",
+      "supplier_id": "C83060",
+      "other_property": {
+        "LCSC Part Name": "100nF -20%~+80% 50V",
+        "Supplier Part": "C83060",
+        "Manufacturer": "Walsin(华新科)",
+        "Manufacturer Part": "0603F104Z500CT",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540179445.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "5cecaf4c866b4793a3ad7406045e47da",
+        "Designator": "C?",
+        "Footprint": "76d6c29a47804db487f8a92b2621751b",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "100nF",
+        "Tolerance": "-20%~+80%",
+        "Voltage Rated": "50V",
+        "Temperature Coefficient": "Y5V",
+        "Name": "={Value}"
+      },
+      "symbol": {
+        "name": "0603F104Z500",
+        "uuid": "5cecaf4c866b4793a3ad7406045e47da",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    },
+    "pin_count": 2
+  },
+  "actions": [
+    {
+      "type": "add_decoupling",
+      "description": "在 Schematic1/P1 新增 C3 (100nF, C0603)，连接 VBUS5V 与 GND，并同步到 PCB 摆放在 U1 附近",
+      "params": {
+        "designator": "C3",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "device_name": "0603F104Z500CT_C83060",
+        "device_uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+        "schematic_name": "Schematic1",
+        "page_name": "P1",
+        "page_uuid": "",
+        "rail_net": "VBUS5V",
+        "ground_net": "GND",
+        "near": "U1",
+        "package": "0603",
+        "pin_count": 2
+      }
+    }
+  ],
+  "blockers": [],
+  "warnings": [
+    "器件库检索词: 100nF 0603 capacitor",
+    "新增去耦电容会进入原理图与 PCB 封装层；自动流程只做近目标摆放，不自动拉铜/打孔。若基线板已布线，新增网络需要工程师补布线/扇出，DRC 中相应 No Connection 会如实列入验收。"
+  ],
+  "precheck_locks": []
+}

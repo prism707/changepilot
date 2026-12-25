@@ -1,0 +1,43 @@
+{
+  "plan_id": "CP-20261225-223742-2931bf",
+  "status": "rejected",
+  "summary": "移除器件：L1",
+  "request": {
+    "intent": "remove_component",
+    "target": "L1",
+    "value": null,
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "rule-parsed"
+  },
+  "target_components": [
+    "L1"
+  ],
+  "target_nets": [
+    "GND",
+    "VCC"
+  ],
+  "impact": {},
+  "device": null,
+  "actions": [],
+  "blockers": [
+    "约束冲突：L1 被 locked_components 锁定，不能修改"
+  ],
+  "warnings": [],
+  "precheck_locks": [
+    {
+      "kind": "component",
+      "name": "L1",
+      "passed": false,
+      "reasons": [
+        "目标被锁定"
+      ]
+    }
+  ]
+}

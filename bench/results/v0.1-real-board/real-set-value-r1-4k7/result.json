@@ -1,0 +1,282 @@
+{
+  "status": "applied",
+  "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-set-value-r1-4k7",
+  "project": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\.work\\20261225-224142\\real-set-value-r1-4k7\\typec_555_breath_led.eprj3",
+  "request": {
+    "intent": "set_value",
+    "target": "R1",
+    "value": "4.7kΩ",
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "rule-parsed"
+  },
+  "llm_info": {
+    "mode": "rules",
+    "used_llm": false,
+    "fallback_used": false,
+    "provider": null,
+    "model": null,
+    "error": null
+  },
+  "plan_id": "CP-20261225-224205-817ec1",
+  "plan": {
+    "plan_id": "CP-20261225-224205-817ec1",
+    "status": "ready",
+    "summary": "改值：R1 → 4.7kΩ",
+    "request": {
+      "intent": "set_value",
+      "target": "R1",
+      "value": "4.7kΩ",
+      "lcsc": null,
+      "query": null,
+      "package": null,
+      "between": [],
+      "near": null,
+      "designator": null,
+      "page": null,
+      "request_id": null,
+      "notes": "rule-parsed"
+    },
+    "target_components": [
+      "R1"
+    ],
+    "target_nets": [
+      "PWR_LED_A",
+      "VBUS5V"
+    ],
+    "impact": {
+      "device": {
+        "name": "RMC 0603 4K7 F N",
+        "uuid": "07c37612a1ad4b13aac7f211fdd41440",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "supplier_id": "C269713",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturer_id": "RMC 0603 4K7 F N",
+        "value": "4.7kΩ",
+        "footprint_name": "R0603",
+        "footprint_uuid": "50b4943912284dab97752312e589e9e2",
+        "symbol_name": "RMC06034.7K1%N",
+        "symbol_uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+        "description": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+        "raw": {
+          "uuid": "07c37612a1ad4b13aac7f211fdd41440",
+          "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+          "classification": [
+            "电阻",
+            "贴片电阻"
+          ],
+          "name": "RMC 0603 4K7 F N",
+          "symbol_name": "RMC06034.7K1%N",
+          "symbol_uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+          "footprint_name": "R0603",
+          "footprint_uuid": "50b4943912284dab97752312e589e9e2",
+          "description": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+          "manufacturer": "Tyohm(幸亚电阻)",
+          "manufacturer_id": "RMC 0603 4K7 F N",
+          "supplier": "LCSC",
+          "supplier_id": "C269713",
+          "other_property": {
+            "LCSC Part Name": "4.7kΩ ±1% 100mW",
+            "Supplier Part": "C269713",
+            "Manufacturer": "Tyohm(幸亚电阻)",
+            "Manufacturer Part": "RMC 0603 4K7 F N",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Symbol": "e1ae5106bc9b4e2a95bf150a459b6135",
+            "Designator": "R?",
+            "Footprint": "50b4943912284dab97752312e589e9e2",
+            "3D Model": "3281a289d46d4bb1877be1eabd090e13",
+            "3D Model Title": "R0603_L1.6-W0.8-H0.8",
+            "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+            "Value": "4.7kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Name": "={Value}"
+          },
+          "symbol": {
+            "name": "RMC06034.7K1%N",
+            "uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+          }
+        }
+      },
+      "target": "R1",
+      "neighbors": [
+        "D1",
+        "J1",
+        "R2",
+        "U1"
+      ],
+      "target_nets": [
+        "PWR_LED_A",
+        "VBUS5V"
+      ],
+      "collateral_nets": [
+        "BREATH_LED_A",
+        "CTRL_CAP",
+        "DISCH_N",
+        "GND",
+        "PWM_OUT",
+        "TIM_RC"
+      ],
+      "expected_net_effect": "none (pin→net topology must stay identical)"
+    },
+    "device": {
+      "name": "RMC 0603 4K7 F N",
+      "uuid": "07c37612a1ad4b13aac7f211fdd41440",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "supplier_id": "C269713",
+      "manufacturer": "Tyohm(幸亚电阻)",
+      "manufacturer_id": "RMC 0603 4K7 F N",
+      "value": "4.7kΩ",
+      "footprint_name": "R0603",
+      "footprint_uuid": "50b4943912284dab97752312e589e9e2",
+      "symbol_name": "RMC06034.7K1%N",
+      "symbol_uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+      "description": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+      "raw": {
+        "uuid": "07c37612a1ad4b13aac7f211fdd41440",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "classification": [
+          "电阻",
+          "贴片电阻"
+        ],
+        "name": "RMC 0603 4K7 F N",
+        "symbol_name": "RMC06034.7K1%N",
+        "symbol_uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+        "footprint_name": "R0603",
+        "footprint_uuid": "50b4943912284dab97752312e589e9e2",
+        "description": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+        "manufacturer": "Tyohm(幸亚电阻)",
+        "manufacturer_id": "RMC 0603 4K7 F N",
+        "supplier": "LCSC",
+        "supplier_id": "C269713",
+        "other_property": {
+          "LCSC Part Name": "4.7kΩ ±1% 100mW",
+          "Supplier Part": "C269713",
+          "Manufacturer": "Tyohm(幸亚电阻)",
+          "Manufacturer Part": "RMC 0603 4K7 F N",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "e1ae5106bc9b4e2a95bf150a459b6135",
+          "Designator": "R?",
+          "Footprint": "50b4943912284dab97752312e589e9e2",
+          "3D Model": "3281a289d46d4bb1877be1eabd090e13",
+          "3D Model Title": "R0603_L1.6-W0.8-H0.8",
+          "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+          "Value": "4.7kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Name": "={Value}"
+        },
+        "symbol": {
+          "name": "RMC06034.7K1%N",
+          "uuid": "e1ae5106bc9b4e2a95bf150a459b6135",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+        }
+      }
+    },
+    "actions": [
+      {
+        "type": "set_component_properties",
+        "description": "保持符号/封装/Unique ID 不变，更新 R1 的商业属性为 RMC 0603 4K7 F N（4.7kΩ）",
+        "params": {
+          "designator": "R1",
+          "properties_patch": {
+            "LCSC Part Name": "4.7kΩ ±1% 100mW",
+            "Supplier Part": "C269713",
+            "Manufacturer": "Tyohm(幸亚电阻)",
+            "Manufacturer Part": "RMC 0603 4K7 F N",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+            "Supplier": "LCSC",
+            "Add into BOM": "yes",
+            "Convert to PCB": "yes",
+            "Value": "4.7kΩ",
+            "Tolerance": "±1%",
+            "Power(Watts)": "100mW",
+            "Name": "={Value}",
+            "Description": "阻值:4.7kΩ;精度:±1%;功率:100mW;"
+          },
+          "expected_value": "4.7kΩ",
+          "strategy": "bom_alternate"
+        }
+      }
+    ],
+    "blockers": [],
+    "warnings": [
+      "器件库检索词: 4.7kΩ 0603 resistor"
+    ],
+    "precheck_locks": []
+  },
+  "verification_passed": true,
+  "failed_checks": [],
+  "fault_injection": null,
+  "format_repair": null,
+  "rollback": {
+    "performed": false
+  },
+  "error": null,
+  "timings": {
+    "started_at": "2026-12-25T22:41:42+0800",
+    "baseline_open_probe_sec": 22.82,
+    "plan_sec": 5.27,
+    "apply_sec": 6.83,
+    "after_open_probe_sec": 24.77,
+    "manifest_after_sec": 0.02,
+    "format_delta_sec": 2.97,
+    "verify_sec": 0.0,
+    "total_sec": 62.72
+  },
+  "before_summary": {
+    "project": "/typec_555_breath_led",
+    "pages": 1,
+    "components": 10,
+    "nets": 8,
+    "pcb_components": 10,
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 26,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "after_summary": {
+    "project": "/typec_555_breath_led",
+    "pages": 1,
+    "components": 10,
+    "nets": 8,
+    "pcb_components": 10,
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 26,
+      "Import Changes:Netlist Error": 1
+    },
+    "pcb_drc_state": "failed"
+  },
+  "eco": {
+    "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-set-value-r1-4k7\\ECO.md",
+    "eco_json": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-set-value-r1-4k7\\eco.json"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "tested_at": "2026-12-25T22:35:23+0800",
+  "text": "在 VCC 和 GND 之间给 U1 加一颗 100nF 0603 去耦电容",
+  "provider": {
+    "name": "local",
+    "label": "本地 llama.cpp / OpenAI 兼容服务",
+    "base_url": "http://127.0.0.1:8080/v1",
+    "model": "qwen2.5-0.5b-instruct",
+    "api_key_env": null,
+    "api_key_set": false
+  },
+  "accepted": false,
+  "used_llm": false,
+  "latency_sec": 2.01,
+  "error": "模型输出未通过语义校验: add_decoupling.designator 必须是 C 加数字: '0603'",
+  "raw_response": "{\"intent\":\"add_decoupling\",\"value\":\"100nF\",\"between\":[\"VCC\",\"GND\"],\"near\":\"U1\",\"designator\":\"0603\",\"package\":\"0603\"}",
+  "parsed": {
+    "intent": "add_decoupling",
+    "value": "100nF",
+    "between": [
+      "VCC",
+      "GND"
+    ],
+    "near": "U1",
+    "designator": "0603",
+    "package": "0603"
+  },
+  "parsed_request": null,
+  "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 443,
+    "total_tokens": 488,
+    "prompt_tokens_details": {
+      "cached_tokens": 408
+    }
+  }
+}

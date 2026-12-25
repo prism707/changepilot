@@ -1,0 +1,21 @@
+{
+  "sch/Schematic1/P1.esch2": {
+    "ok": false,
+    "errors": 1,
+    "warnings": 49,
+    "error_codes": [
+      "REF_DANGLING"
+    ],
+    "warning_codes": [
+      "COMPANION_MISSING",
+      "SCHEMA_REQUIRED"
+    ],
+    "error_samples": [
+      {
+        "severity": "error",
+        "code": "REF_DANGLING",
+        "message": "OBJ.content 引用的图片 BLOB \"56eab000776c877d1322f55b5cf782d47e0f458623dfd2bbcc2fb4c34ddd8233\" 不存在"
+      }
+    ]
+  }
+}

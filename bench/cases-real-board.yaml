@@ -1,0 +1,50 @@
+# ChangeBench Real · 真实开源工程 typec-555-breath-led（MIT）
+# 来源：https://github.com/linxi27667/agent-eda-flow（NOTICE.md / LICENSE 随 fixture 保留）
+version: 1
+suite: changepilot-bench-real-v0.1
+description: "MIT 开源 555+Type-C 呼吸灯板 × 改值 / 新增去耦 / 约束锁拒绝"
+
+cases:
+  - id: real-set-value-r1-4k7
+    category: set_value
+    title: "真实板改值：R1 5.1kΩ → 4.7kΩ（0603），保留同封装/同引脚"
+    project: bench/fixtures/typec-555-breath-led
+    request: "把 R1 改成 4.7kΩ 0603"
+    lock: examples/locks/typec-555.lock.yaml
+    expect:
+      status: applied
+      verification_passed: true
+      lock_passed: true
+      components_count: 10
+      target:
+        designator: R1
+        exists: true
+        value: "4.7kΩ"
+        pins: { "1": VBUS5V, "2": PWR_LED_A }
+
+  - id: real-add-decoupling-c3-u1
+    category: add_decoupling
+    title: "真实板新增去耦：U1 旁加 100nF 0603 电容 C3，接 VBUS5V/GND"
+    project: bench/fixtures/typec-555-breath-led
+    request: "给 U1 加一颗 100nF 0603 去耦电容"
+    lock: examples/locks/typec-555.lock.yaml
+    expect:
+      status: applied
+      verification_passed: true
+      lock_passed: true
+      components_count: 11
+      target:
+        designator: C3
+        exists: true
+        value: "100nF"
+
+  - id: real-reject-remove-locked-u1
+    category: constraint_lock_reject
+    title: "真实板约束锁拦截：锁定 U1 时删除 U1 直接拒绝，不触碰工程"
+    project: bench/fixtures/typec-555-breath-led
+    request: "删除 U1"
+    lock: examples/locks/typec-555.lock.yaml
+    expect:
+      status: rejected_plan
+      components_count: 10
+      plan_blocked: true

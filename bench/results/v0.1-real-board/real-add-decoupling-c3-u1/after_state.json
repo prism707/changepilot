@@ -1,0 +1,1958 @@
+{
+  "project": {
+    "uuid": "3f5fcbd69cc0fc1399293c3fded32489a4aaf026ce7f0f1717033a20529fc3dc",
+    "name": "/typec_555_breath_led"
+  },
+  "pages": [
+    {
+      "uuid": "2e143e91ae3d099b",
+      "name": "P1",
+      "schematicName": "Schematic1",
+      "schematicUuid": "fbc1a5272389a5b7"
+    }
+  ],
+  "components": {
+    "C1": {
+      "designator": "C1",
+      "unique_id": "gge7",
+      "value": "10uF",
+      "footprint_name": "C0603",
+      "footprint_uuid": "f11fd053052c204d",
+      "device_name": "CAP",
+      "device_uuid": "bc719a2e591fc41b",
+      "symbol_name": "",
+      "symbol_uuid": "84d5bcea93c1d8f2",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "983fbb87acdb4a4b",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "TIM_RC"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "GND"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C1",
+        "Device": "bc719a2e591fc41b",
+        "Footprint": "f11fd053052c204d",
+        "PCB Layer": "Default",
+        "Symbol": "84d5bcea93c1d8f2",
+        "Unique ID": "gge7",
+        "Relevance": "[]",
+        "Name": "CAP",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I8",
+        "Supplier Part": "C19702",
+        "Manufacturer Part": "CL10A106KP8NNNC",
+        "Value": "10uF",
+        "Description": "",
+        "DeviceName": "CAP",
+        "FootprintName": "C0603"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "983fbb87acdb4a4b-e17",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 1000,
+          "y": 860,
+          "side": "left",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 1010,
+            "minY": 852,
+            "maxX": 1030,
+            "maxY": 868
+          }
+        },
+        {
+          "pinId": "983fbb87acdb4a4b-e29",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 1040,
+          "y": 860,
+          "side": "right",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 1010,
+            "minY": 852,
+            "maxX": 1030,
+            "maxY": 868
+          }
+        }
+      ]
+    },
+    "C2": {
+      "designator": "C2",
+      "unique_id": "gge8",
+      "value": "100nF",
+      "footprint_name": "C0603",
+      "footprint_uuid": "f11fd053052c204d",
+      "device_name": "CAP",
+      "device_uuid": "b5f6234ab4eb549b",
+      "symbol_name": "",
+      "symbol_uuid": "84d5bcea93c1d8f2",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "622a30ec54eebe12",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "CTRL_CAP"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "GND"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "C2",
+        "Device": "b5f6234ab4eb549b",
+        "Footprint": "f11fd053052c204d",
+        "PCB Layer": "Default",
+        "Symbol": "84d5bcea93c1d8f2",
+        "Unique ID": "gge8",
+        "Relevance": "[]",
+        "Name": "CAP",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I9",
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF",
+        "Description": "",
+        "DeviceName": "CAP",
+        "FootprintName": "C0603"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "622a30ec54eebe12-e17",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 1360,
+          "y": 860,
+          "side": "left",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 1370,
+            "minY": 852,
+            "maxX": 1390,
+            "maxY": 868
+          }
+        },
+        {
+          "pinId": "622a30ec54eebe12-e29",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 1400,
+          "y": 860,
+          "side": "right",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 1370,
+            "minY": 852,
+            "maxX": 1390,
+            "maxY": 868
+          }
+        }
+      ]
+    },
+    "C3": {
+      "designator": "C3",
+      "unique_id": "gge11",
+      "value": "100nF",
+      "footprint_name": "C0603",
+      "footprint_uuid": "f080b6a80fa27acc",
+      "device_name": "0603F104Z500CT_C83060",
+      "device_uuid": "e42bf8910b7d043b",
+      "symbol_name": "",
+      "symbol_uuid": "d1e83515b5c376ed",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "da0221a5bfa06fc9",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "VBUS5V"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "e42bf8910b7d043b",
+        "Footprint": "f080b6a80fa27acc",
+        "PCB Layer": "Default",
+        "Symbol": "d1e83515b5c376ed",
+        "Designator": "C3",
+        "Channel ID": "$1I38",
+        "Group ID": "",
+        "Reuse Block": "",
+        "Description": "容值:100nF;精度:-20%~+80%;额定电压:50V;材质(温度系数):Y5V;",
+        "Name": "={Value}",
+        "Temperature Coefficient": "Y5V",
+        "Voltage Rated": "50V",
+        "Tolerance": "-20%~+80%",
+        "Value": "100nF",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "Supplier": "LCSC",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540179445.pdf",
+        "JLCPCB Part Class": "Extended Part",
+        "Supplier Footprint": "0603",
+        "Manufacturer Part": "0603F104Z500CT",
+        "Manufacturer": "Walsin(华新科)",
+        "Supplier Part": "C83060",
+        "LCSC Part Name": "100nF -20%~+80% 50V",
+        "Unique ID": "gge11",
+        "DeviceName": "0603F104Z500CT_C83060",
+        "FootprintName": "C0603"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "da0221a5bfa06fc9-e3",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 1495,
+          "y": 1170,
+          "side": "bottom",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 1486.5,
+            "minY": 1179.5,
+            "maxX": 1503.5,
+            "maxY": 1200.5
+          }
+        },
+        {
+          "pinId": "da0221a5bfa06fc9-e7",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 1495,
+          "y": 1210,
+          "side": "top",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 1486.5,
+            "minY": 1179.5,
+            "maxX": 1503.5,
+            "maxY": 1200.5
+          }
+        }
+      ]
+    },
+    "D1": {
+      "designator": "D1",
+      "unique_id": "gge3",
+      "value": "GREEN",
+      "footprint_name": "LED0603",
+      "footprint_uuid": "b157e921d148c061",
+      "device_name": "LED",
+      "device_uuid": "41c02ec50ba1e324",
+      "symbol_name": "",
+      "symbol_uuid": "bf65bd99e2012fff",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "43403c2d60b9b9f3",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "A",
+          "net": "PWR_LED_A"
+        },
+        "2": {
+          "number": "2",
+          "name": "K",
+          "net": "GND"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "41c02ec50ba1e324",
+        "Footprint": "b157e921d148c061",
+        "PCB Layer": "Default",
+        "Name": "LED",
+        "Designator": "D1",
+        "Symbol": "bf65bd99e2012fff",
+        "Unique ID": "gge3",
+        "Relevance": "[]",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I4",
+        "Supplier Part": "C72043",
+        "Manufacturer Part": "KT-0603G",
+        "Value": "GREEN",
+        "Description": "",
+        "DeviceName": "LED",
+        "FootprintName": "LED0603"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "43403c2d60b9b9f3-e1",
+          "pinNumber": "1",
+          "pinName": "A",
+          "x": 1000,
+          "y": 1200,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1009.5,
+            "minY": 1192.5,
+            "maxX": 1030.5,
+            "maxY": 1207.5
+          }
+        },
+        {
+          "pinId": "43403c2d60b9b9f3-e2",
+          "pinNumber": "2",
+          "pinName": "K",
+          "x": 1040,
+          "y": 1200,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1009.5,
+            "minY": 1192.5,
+            "maxX": 1030.5,
+            "maxY": 1207.5
+          }
+        }
+      ]
+    },
+    "D2": {
+      "designator": "D2",
+      "unique_id": "gge10",
+      "value": "BLUE",
+      "footprint_name": "LED0603",
+      "footprint_uuid": "b157e921d148c061",
+      "device_name": "LED",
+      "device_uuid": "5ee4f5aa2f0b7584",
+      "symbol_name": "",
+      "symbol_uuid": "bf65bd99e2012fff",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "a0fe25c67b468ddd",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "A",
+          "net": "BREATH_LED_A"
+        },
+        "2": {
+          "number": "2",
+          "name": "K",
+          "net": "GND"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "5ee4f5aa2f0b7584",
+        "Footprint": "b157e921d148c061",
+        "PCB Layer": "Default",
+        "Name": "LED",
+        "Designator": "D2",
+        "Symbol": "bf65bd99e2012fff",
+        "Unique ID": "gge10",
+        "Relevance": "[]",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I11",
+        "Supplier Part": "C72041",
+        "Manufacturer Part": "KT-0603B",
+        "Value": "BLUE",
+        "Description": "",
+        "DeviceName": "LED",
+        "FootprintName": "LED0603"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "a0fe25c67b468ddd-e1",
+          "pinNumber": "1",
+          "pinName": "A",
+          "x": 640,
+          "y": 520,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 649.5,
+            "minY": 512.5,
+            "maxX": 670.5,
+            "maxY": 527.5
+          }
+        },
+        {
+          "pinId": "a0fe25c67b468ddd-e2",
+          "pinNumber": "2",
+          "pinName": "K",
+          "x": 680,
+          "y": 520,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 649.5,
+            "minY": 512.5,
+            "maxX": 670.5,
+            "maxY": 527.5
+          }
+        }
+      ]
+    },
+    "J1": {
+      "designator": "J1",
+      "unique_id": "gge1",
+      "value": "Type-C 5V",
+      "footprint_name": "HDR_2P",
+      "footprint_uuid": "3fa10ca163264c92",
+      "device_name": "USB_5V_IN",
+      "device_uuid": "a7bd402a1c529bb9",
+      "symbol_name": "",
+      "symbol_uuid": "023e72089399b93f",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "4dae4b9f7c9877b3",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "VBUS5V",
+          "net": "VBUS5V"
+        },
+        "2": {
+          "number": "2",
+          "name": "GND",
+          "net": "GND"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "a7bd402a1c529bb9",
+        "Footprint": "3fa10ca163264c92",
+        "PCB Layer": "Default",
+        "Name": "USB_5V_IN",
+        "Designator": "J1",
+        "Symbol": "023e72089399b93f",
+        "Unique ID": "gge1",
+        "Relevance": "[]",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I2",
+        "Supplier Part": "C165948",
+        "Manufacturer Part": "TYPE-C-PWR",
+        "Value": "Type-C 5V",
+        "Description": "",
+        "DeviceName": "USB_5V_IN",
+        "FootprintName": "HDR_2P"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "4dae4b9f7c9877b3-e1",
+          "pinNumber": "1",
+          "pinName": "VBUS5V",
+          "x": 280,
+          "y": 1200,
+          "side": "left",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 290,
+            "minY": 1185,
+            "maxX": 310,
+            "maxY": 1215
+          }
+        },
+        {
+          "pinId": "4dae4b9f7c9877b3-e2",
+          "pinNumber": "2",
+          "pinName": "GND",
+          "x": 320,
+          "y": 1200,
+          "side": "right",
+          "length": 10,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 290,
+            "minY": 1185,
+            "maxX": 310,
+            "maxY": 1215
+          }
+        }
+      ]
+    },
+    "R1": {
+      "designator": "R1",
+      "unique_id": "gge2",
+      "value": "5.1kΩ",
+      "footprint_name": "R0603",
+      "footprint_uuid": "6fc3a9e2015d7e9d",
+      "device_name": "RES",
+      "device_uuid": "4240d48ccd329091",
+      "symbol_name": "",
+      "symbol_uuid": "dd106a1f05582744",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "eb1ae846ee83c62c",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "VBUS5V"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "PWR_LED_A"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R1",
+        "Device": "4240d48ccd329091",
+        "Footprint": "6fc3a9e2015d7e9d",
+        "PCB Layer": "Default",
+        "Symbol": "dd106a1f05582744",
+        "Unique ID": "gge2",
+        "Relevance": "[]",
+        "Name": "RES",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I3",
+        "Supplier Part": "C23189",
+        "Manufacturer Part": "0603WAF5101T5E",
+        "Value": "5.1kΩ",
+        "Description": "",
+        "DeviceName": "RES",
+        "FootprintName": "R0603"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "eb1ae846ee83c62c-e17",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 680,
+          "y": 1200,
+          "side": "right",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 650,
+            "minY": 1196,
+            "maxX": 670,
+            "maxY": 1204
+          }
+        },
+        {
+          "pinId": "eb1ae846ee83c62c-e29",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 640,
+          "y": 1200,
+          "side": "left",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 650,
+            "minY": 1196,
+            "maxX": 670,
+            "maxY": 1204
+          }
+        }
+      ]
+    },
+    "R2": {
+      "designator": "R2",
+      "unique_id": "gge5",
+      "value": "10kΩ",
+      "footprint_name": "R0603",
+      "footprint_uuid": "6fc3a9e2015d7e9d",
+      "device_name": "RES",
+      "device_uuid": "05cbb7790c398a8b",
+      "symbol_name": "",
+      "symbol_uuid": "dd106a1f05582744",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "aaed9a0886e06b0e",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "VBUS5V"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "DISCH_N"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R2",
+        "Device": "05cbb7790c398a8b",
+        "Footprint": "6fc3a9e2015d7e9d",
+        "PCB Layer": "Default",
+        "Symbol": "dd106a1f05582744",
+        "Unique ID": "gge5",
+        "Relevance": "[]",
+        "Name": "RES",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I6",
+        "Supplier Part": "C25804",
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Value": "10kΩ",
+        "Description": "",
+        "DeviceName": "RES",
+        "FootprintName": "R0603"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "aaed9a0886e06b0e-e17",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 320,
+          "y": 860,
+          "side": "right",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 290,
+            "minY": 856,
+            "maxX": 310,
+            "maxY": 864
+          }
+        },
+        {
+          "pinId": "aaed9a0886e06b0e-e29",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 280,
+          "y": 860,
+          "side": "left",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 290,
+            "minY": 856,
+            "maxX": 310,
+            "maxY": 864
+          }
+        }
+      ]
+    },
+    "R3": {
+      "designator": "R3",
+      "unique_id": "gge6",
+      "value": "47kΩ",
+      "footprint_name": "R0603",
+      "footprint_uuid": "6fc3a9e2015d7e9d",
+      "device_name": "RES",
+      "device_uuid": "48eb5eb9ca220007",
+      "symbol_name": "",
+      "symbol_uuid": "dd106a1f05582744",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "8ed1a0aa3c33d788",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "DISCH_N"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "TIM_RC"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R3",
+        "Device": "48eb5eb9ca220007",
+        "Footprint": "6fc3a9e2015d7e9d",
+        "PCB Layer": "Default",
+        "Symbol": "dd106a1f05582744",
+        "Unique ID": "gge6",
+        "Relevance": "[]",
+        "Name": "RES",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I7",
+        "Supplier Part": "C25819",
+        "Manufacturer Part": "0603WAF4702T5E",
+        "Value": "47kΩ",
+        "Description": "",
+        "DeviceName": "RES",
+        "FootprintName": "R0603"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "8ed1a0aa3c33d788-e17",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 680,
+          "y": 860,
+          "side": "right",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 650,
+            "minY": 856,
+            "maxX": 670,
+            "maxY": 864
+          }
+        },
+        {
+          "pinId": "8ed1a0aa3c33d788-e29",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 640,
+          "y": 860,
+          "side": "left",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 650,
+            "minY": 856,
+            "maxX": 670,
+            "maxY": 864
+          }
+        }
+      ]
+    },
+    "R4": {
+      "designator": "R4",
+      "unique_id": "gge9",
+      "value": "330Ω",
+      "footprint_name": "R0603",
+      "footprint_uuid": "6fc3a9e2015d7e9d",
+      "device_name": "RES",
+      "device_uuid": "715493daa21b2776",
+      "symbol_name": "",
+      "symbol_uuid": "dd106a1f05582744",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "81821c6e64aa1fcf",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "1",
+          "net": "PWM_OUT"
+        },
+        "2": {
+          "number": "2",
+          "name": "2",
+          "net": "BREATH_LED_A"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Designator": "R4",
+        "Device": "715493daa21b2776",
+        "Footprint": "6fc3a9e2015d7e9d",
+        "PCB Layer": "Default",
+        "Symbol": "dd106a1f05582744",
+        "Unique ID": "gge9",
+        "Relevance": "[]",
+        "Name": "RES",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I10",
+        "Supplier Part": "C23138",
+        "Manufacturer Part": "0603WAF3300T5E",
+        "Value": "330Ω",
+        "Description": "",
+        "DeviceName": "RES",
+        "FootprintName": "R0603"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "81821c6e64aa1fcf-e17",
+          "pinNumber": "2",
+          "pinName": "2",
+          "x": 320,
+          "y": 520,
+          "side": "right",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 290,
+            "minY": 516,
+            "maxX": 310,
+            "maxY": 524
+          }
+        },
+        {
+          "pinId": "81821c6e64aa1fcf-e29",
+          "pinNumber": "1",
+          "pinName": "1",
+          "x": 280,
+          "y": 520,
+          "side": "left",
+          "length": 10,
+          "direction": "IN",
+          "bodyBBox": {
+            "minX": 290,
+            "minY": 516,
+            "maxX": 310,
+            "maxY": 524
+          }
+        }
+      ]
+    },
+    "U1": {
+      "designator": "U1",
+      "unique_id": "gge4",
+      "value": "NE555DR",
+      "footprint_name": "SOIC-8",
+      "footprint_uuid": "2dcd7f64348c7d6e",
+      "device_name": "NE555DR",
+      "device_uuid": "ec18b44a5e866105",
+      "symbol_name": "",
+      "symbol_uuid": "9502950c50044ea7",
+      "schematic_name": "Schematic1",
+      "page_name": "P1",
+      "primitive_id": "1596a86dc5291a95",
+      "pins": {
+        "1": {
+          "number": "1",
+          "name": "GND",
+          "net": "GND"
+        },
+        "2": {
+          "number": "2",
+          "name": "TRIG",
+          "net": "TIM_RC"
+        },
+        "3": {
+          "number": "3",
+          "name": "OUT",
+          "net": "PWM_OUT"
+        },
+        "4": {
+          "number": "4",
+          "name": "RESET",
+          "net": "VBUS5V"
+        },
+        "5": {
+          "number": "5",
+          "name": "CTRL",
+          "net": "CTRL_CAP"
+        },
+        "6": {
+          "number": "6",
+          "name": "THRES",
+          "net": "TIM_RC"
+        },
+        "7": {
+          "number": "7",
+          "name": "DISCH",
+          "net": "DISCH_N"
+        },
+        "8": {
+          "number": "8",
+          "name": "VCC",
+          "net": "VBUS5V"
+        }
+      },
+      "properties": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "ec18b44a5e866105",
+        "Footprint": "2dcd7f64348c7d6e",
+        "PCB Layer": "Default",
+        "Name": "NE555DR",
+        "Designator": "U1",
+        "Symbol": "9502950c50044ea7",
+        "Unique ID": "gge4",
+        "Relevance": "[]",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I5",
+        "Supplier Part": "C46749",
+        "Manufacturer Part": "NE555DR",
+        "Value": "NE555DR",
+        "Description": "",
+        "DeviceName": "NE555DR",
+        "FootprintName": "SOIC-8"
+      },
+      "pin_geometry": [
+        {
+          "pinId": "1596a86dc5291a95-e1",
+          "pinNumber": "1",
+          "pinName": "GND",
+          "x": 1325,
+          "y": 1185,
+          "side": "left",
+          "length": 20,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1345,
+            "minY": 1180,
+            "maxX": 1415,
+            "maxY": 1220
+          }
+        },
+        {
+          "pinId": "1596a86dc5291a95-e2",
+          "pinNumber": "3",
+          "pinName": "OUT",
+          "x": 1325,
+          "y": 1195,
+          "side": "left",
+          "length": 20,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1345,
+            "minY": 1180,
+            "maxX": 1415,
+            "maxY": 1220
+          }
+        },
+        {
+          "pinId": "1596a86dc5291a95-e3",
+          "pinNumber": "5",
+          "pinName": "CTRL",
+          "x": 1325,
+          "y": 1205,
+          "side": "left",
+          "length": 20,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1345,
+            "minY": 1180,
+            "maxX": 1415,
+            "maxY": 1220
+          }
+        },
+        {
+          "pinId": "1596a86dc5291a95-e4",
+          "pinNumber": "7",
+          "pinName": "DISCH",
+          "x": 1325,
+          "y": 1215,
+          "side": "left",
+          "length": 20,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1345,
+            "minY": 1180,
+            "maxX": 1415,
+            "maxY": 1220
+          }
+        },
+        {
+          "pinId": "1596a86dc5291a95-e5",
+          "pinNumber": "2",
+          "pinName": "TRIG",
+          "x": 1435,
+          "y": 1185,
+          "side": "right",
+          "length": 20,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1345,
+            "minY": 1180,
+            "maxX": 1415,
+            "maxY": 1220
+          }
+        },
+        {
+          "pinId": "1596a86dc5291a95-e6",
+          "pinNumber": "4",
+          "pinName": "RESET",
+          "x": 1435,
+          "y": 1195,
+          "side": "right",
+          "length": 20,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1345,
+            "minY": 1180,
+            "maxX": 1415,
+            "maxY": 1220
+          }
+        },
+        {
+          "pinId": "1596a86dc5291a95-e7",
+          "pinNumber": "6",
+          "pinName": "THRES",
+          "x": 1435,
+          "y": 1205,
+          "side": "right",
+          "length": 20,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1345,
+            "minY": 1180,
+            "maxX": 1415,
+            "maxY": 1220
+          }
+        },
+        {
+          "pinId": "1596a86dc5291a95-e8",
+          "pinNumber": "8",
+          "pinName": "VCC",
+          "x": 1435,
+          "y": 1215,
+          "side": "right",
+          "length": 20,
+          "direction": "Undefined",
+          "bodyBBox": {
+            "minX": 1345,
+            "minY": 1180,
+            "maxX": 1415,
+            "maxY": 1220
+          }
+        }
+      ]
+    }
+  },
+  "nets": {
+    "BREATH_LED_A": [
+      "D2.1",
+      "R4.2"
+    ],
+    "CTRL_CAP": [
+      "C2.1",
+      "U1.5"
+    ],
+    "DISCH_N": [
+      "R2.2",
+      "R3.1",
+      "U1.7"
+    ],
+    "GND": [
+      "C1.2",
+      "C2.2",
+      "C3.1",
+      "D1.2",
+      "D2.2",
+      "J1.2",
+      "U1.1"
+    ],
+    "PWM_OUT": [
+      "R4.1",
+      "U1.3"
+    ],
+    "PWR_LED_A": [
+      "D1.1",
+      "R1.2"
+    ],
+    "TIM_RC": [
+      "C1.1",
+      "R3.2",
+      "U1.2",
+      "U1.6"
+    ],
+    "VBUS5V": [
+      "C3.2",
+      "J1.1",
+      "R1.1",
+      "R2.1",
+      "U1.4",
+      "U1.8"
+    ]
+  },
+  "pcb_components": {
+    "C1": {
+      "designator": "C1",
+      "primitive_id": "c2df6974bff5ca5b",
+      "x": 860.0,
+      "y": 520.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "C2": {
+      "designator": "C2",
+      "primitive_id": "e250db73dc5b9882",
+      "x": 1180.0,
+      "y": 520.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "C3": {
+      "designator": "C3",
+      "primitive_id": "a4d400047f36390e",
+      "x": 1225.0,
+      "y": 325.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "D1": {
+      "designator": "D1",
+      "primitive_id": "6554f7f1b293bdbf",
+      "x": 860.0,
+      "y": 240.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "D2": {
+      "designator": "D2",
+      "primitive_id": "ab291fda36314842",
+      "x": 540.0,
+      "y": 800.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "J1": {
+      "designator": "J1",
+      "primitive_id": "e4b244c6859b8c32",
+      "x": 220.0,
+      "y": 240.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R1": {
+      "designator": "R1",
+      "primitive_id": "d6d408d9b52eb690",
+      "x": 540.0,
+      "y": 240.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R2": {
+      "designator": "R2",
+      "primitive_id": "df99b15d9a4e779b",
+      "x": 220.0,
+      "y": 520.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R3": {
+      "designator": "R3",
+      "primitive_id": "33281b81469e65d5",
+      "x": 540.0,
+      "y": 520.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "R4": {
+      "designator": "R4",
+      "primitive_id": "01b189dfb2ec1246",
+      "x": 220.0,
+      "y": 800.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    },
+    "U1": {
+      "designator": "U1",
+      "primitive_id": "0befcc66e593ebbb",
+      "x": 1180.0,
+      "y": 240.0,
+      "rotation": 0.0,
+      "layer": 1,
+      "pcb_name": "PCB1"
+    }
+  },
+  "erc": [
+    {
+      "domain": "erc",
+      "rule": "ATTRMATCHCODE",
+      "severity": "warn",
+      "objects": [
+        "4dae4b9f7c9877b3",
+        "eb1ae846ee83c62c",
+        "43403c2d60b9b9f3",
+        "1596a86dc5291a95",
+        "aaed9a0886e06b0e",
+        "8ed1a0aa3c33d788",
+        "983fbb87acdb4a4b",
+        "622a30ec54eebe12",
+        "81821c6e64aa1fcf",
+        "a0fe25c67b468ddd"
+      ],
+      "page": "P1",
+      "payload": {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "4dae4b9f7c9877b3",
+            "sheet": "2e143e91ae3d099b",
+            "name": "J1($1I2)"
+          },
+          {
+            "primitiveId": "eb1ae846ee83c62c",
+            "sheet": "2e143e91ae3d099b",
+            "name": "R1($1I3)"
+          },
+          {
+            "primitiveId": "43403c2d60b9b9f3",
+            "sheet": "2e143e91ae3d099b",
+            "name": "D1($1I4)"
+          },
+          {
+            "primitiveId": "1596a86dc5291a95",
+            "sheet": "2e143e91ae3d099b",
+            "name": "U1($1I5)"
+          },
+          {
+            "primitiveId": "aaed9a0886e06b0e",
+            "sheet": "2e143e91ae3d099b",
+            "name": "R2($1I6)"
+          },
+          {
+            "primitiveId": "8ed1a0aa3c33d788",
+            "sheet": "2e143e91ae3d099b",
+            "name": "R3($1I7)"
+          },
+          {
+            "primitiveId": "983fbb87acdb4a4b",
+            "sheet": "2e143e91ae3d099b",
+            "name": "C1($1I8)"
+          },
+          {
+            "primitiveId": "622a30ec54eebe12",
+            "sheet": "2e143e91ae3d099b",
+            "name": "C2($1I9)"
+          },
+          {
+            "primitiveId": "81821c6e64aa1fcf",
+            "sheet": "2e143e91ae3d099b",
+            "name": "R4($1I10)"
+          },
+          {
+            "primitiveId": "a0fe25c67b468ddd",
+            "sheet": "2e143e91ae3d099b",
+            "name": "D2($1I11)"
+          }
+        ],
+        "page": "P1",
+        "pageUuid": "2e143e91ae3d099b"
+      }
+    }
+  ],
+  "pcb_drc": [
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "0befcc66e593ebbbe1"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1075,
+          "y": 315
+        },
+        "obj1": "0befcc66e593ebbbe1",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err0",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "a4d400047f36390ee15"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1197.44,
+          "y": 325
+        },
+        "obj1": "a4d400047f36390ee15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err1",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "e250db73dc5b9882e14"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1207.56,
+          "y": 520
+        },
+        "obj1": "e250db73dc5b9882e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err2",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "6554f7f1b293bdbfe3"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 828.9,
+          "y": 240
+        },
+        "obj1": "6554f7f1b293bdbfe3",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err3",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "c2df6974bff5ca5be14"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 887.56,
+          "y": 520
+        },
+        "obj1": "c2df6974bff5ca5be14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err4",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "ab291fda36314842e3"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 508.9,
+          "y": 800
+        },
+        "obj1": "ab291fda36314842e3",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err5",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "e4b244c6859b8c32e2"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 270,
+          "y": 240
+        },
+        "obj1": "e4b244c6859b8c32e2",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err6",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "0befcc66e593ebbbe2"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1075,
+          "y": 265
+        },
+        "obj1": "0befcc66e593ebbbe2",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err7",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "0befcc66e593ebbbe6"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1285,
+          "y": 215
+        },
+        "obj1": "0befcc66e593ebbbe6",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err8",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "33281b81469e65d5e7"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 569.66,
+          "y": 520
+        },
+        "obj1": "33281b81469e65d5e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err9",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "c2df6974bff5ca5be15"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 832.44,
+          "y": 520
+        },
+        "obj1": "c2df6974bff5ca5be15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err10",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "e250db73dc5b9882e15"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1152.44,
+          "y": 520
+        },
+        "obj1": "e250db73dc5b9882e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err11",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "0befcc66e593ebbbe5"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1285,
+          "y": 165
+        },
+        "obj1": "0befcc66e593ebbbe5",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err12",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "0befcc66e593ebbbe4"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1075,
+          "y": 165
+        },
+        "obj1": "0befcc66e593ebbbe4",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err13",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "a4d400047f36390ee14"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1252.56,
+          "y": 325
+        },
+        "obj1": "a4d400047f36390ee14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err14",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "e4b244c6859b8c32e1"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 170,
+          "y": 240
+        },
+        "obj1": "e4b244c6859b8c32e1",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err15",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "df99b15d9a4e779be8"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 190.33999999999997,
+          "y": 520
+        },
+        "obj1": "df99b15d9a4e779be8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err16",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "d6d408d9b52eb690e8"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 510.34,
+          "y": 240
+        },
+        "obj1": "d6d408d9b52eb690e8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err17",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "d6d408d9b52eb690e7"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 569.66,
+          "y": 240
+        },
+        "obj1": "d6d408d9b52eb690e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err18",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "6554f7f1b293bdbfe2"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 891.1,
+          "y": 240
+        },
+        "obj1": "6554f7f1b293bdbfe2",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err19",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "01b189dfb2ec1246e7"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 249.66000000000003,
+          "y": 800
+        },
+        "obj1": "01b189dfb2ec1246e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err20",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "ab291fda36314842e2"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 571.1,
+          "y": 800
+        },
+        "obj1": "ab291fda36314842e2",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err21",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "df99b15d9a4e779be7"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 249.66000000000003,
+          "y": 520
+        },
+        "obj1": "df99b15d9a4e779be7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err22",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "33281b81469e65d5e8"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 510.34,
+          "y": 520
+        },
+        "obj1": "33281b81469e65d5e8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err23",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "0befcc66e593ebbbe7"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1285,
+          "y": 265
+        },
+        "obj1": "0befcc66e593ebbbe7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err24",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "01b189dfb2ec1246e8"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 190.33999999999997,
+          "y": 800
+        },
+        "obj1": "01b189dfb2ec1246e8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err25",
+        "pcbName": "PCB1"
+      }
+    },
+    {
+      "domain": "pcb_drc",
+      "rule": "Common",
+      "severity": "No Connection",
+      "objects": [
+        "0befcc66e593ebbbe3"
+      ],
+      "page": "PCB1",
+      "payload": {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1075,
+          "y": 215
+        },
+        "obj1": "0befcc66e593ebbbe3",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err26",
+        "pcbName": "PCB1"
+      }
+    }
+  ],
+  "pcb_drc_state": "failed",
+  "netlist_error": null,
+  "drc_summary": {
+    "erc_total": 1,
+    "erc_errors": 0,
+    "erc_warnings": 1,
+    "pcb_drc_total": 27,
+    "pcb_drc_by_rule": {
+      "Common:No Connection": 27
+    },
+    "pcb_drc_state": "failed"
+  }
+}

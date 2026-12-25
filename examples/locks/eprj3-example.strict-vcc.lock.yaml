@@ -1,0 +1,12 @@
+# 严格锁：GND/VCC 成员必须逐引脚完全不变（exact）。
+# 用于演示“约束锁拦截”：给电源网络新增去耦电容会被判定为锁冲突并自动回滚。
+# 也用于 `remove L1` 的改前拒绝（L1 被 locked_components 锁定）。
+version: 1
+description: "eprj3-example 严格锁：锁定 L1 且 GND/VCC 成员逐一不变（新增去耦会被拦截）"
+locked_components:
+  - L1
+locked_nets:
+  - name: GND
+    mode: exact
+  - name: VCC
+    mode: exact

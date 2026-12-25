@@ -1,0 +1,54 @@
+{
+  "eprj3-example.eprj3": {
+    "size": 3246,
+    "sha256": "e8be57cc91d25603cf73cb8a71025309549a9904e669df9502adcd33ed44185e"
+  },
+  "eprj3-intro.md": {
+    "size": 5975,
+    "sha256": "749e8ddf77d7a44c0ff3ad2f57faea974ed421b05102fd99777524651ef8ecc7"
+  },
+  "panel/Panel1.epan2": {
+    "size": 2927,
+    "sha256": "11e2927b0db1549ff1932fd4190945c54d0037ef8eaf79d4f3f4b636bf10d120"
+  },
+  "pcb/PCB1.epcb2": {
+    "size": 132020,
+    "sha256": "1677ee414708664f24042834c198720596552db914db84eb6ede23cc14b973b2"
+  },
+  "sch/Schematic1/P1.esch2": {
+    "size": 163176,
+    "sha256": "0635265942975d948ca4562e03c91ed3a6934372b4ab1031bc160a073d78d833"
+  },
+  "sch/Schematic1/P2.esch2": {
+    "size": 148089,
+    "sha256": "c2e40ca68392bc482f2563d717a16cf9949cce413b0b3ce72b1f32747fd6aa1d"
+  },
+  "sch/Schematic1/P3.esch2": {
+    "size": 148092,
+    "sha256": "a3cb1dd4b2bcbc68853468bef316cbbc1b353fce10c9d5b9fa1d15f71df6db22"
+  },
+  "sch/Schematic1/Schematic1.ecfg": {
+    "size": 756,
+    "sha256": "89c83587bb67761dd9a093f04f083d9a757e5b941dce5907411fd06df4441422"
+  },
+  "sch/Schematic1/Schematic1.evar": {
+    "size": 1703,
+    "sha256": "3ff0c1d813f7ba5d2d09b8360ff8c6f9320b2d3ef549f0ddd4f08141d35da799"
+  },
+  "sch/Simulation1/Simulation1.ecfg": {
+    "size": 281,
+    "sha256": "cee0e89f555f6310bc7329b3eac5f1749ca0eb1ebebef6fea8864e661806b1d5"
+  },
+  "sch/Simulation1/Simulide1.esch2": {
+    "size": 108115,
+    "sha256": "b3c269867199a9ddc860437709db61b5656491c68a82ad670adcbccf99d90970"
+  },
+  "sch/Simulation2/NGspice1.esch2": {
+    "size": 109880,
+    "sha256": "628f7a9cc00188b622eb8e6e90ed38e2d18839e9d5fdd32b424ca8e457536456"
+  },
+  "sch/Simulation2/Simulation2.ecfg": {
+    "size": 281,
+    "sha256": "c6b7e1fb573ca658249b39d98848d9415afcb21c8726d5cb7639611fcc041230"
+  }
+}

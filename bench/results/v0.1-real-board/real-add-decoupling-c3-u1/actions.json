@@ -1,0 +1,741 @@
+[
+  {
+    "action": {
+      "type": "add_decoupling",
+      "description": "在 Schematic1/P1 新增 C3 (100nF, C0603)，连接 VBUS5V 与 GND，并同步到 PCB 摆放在 U1 附近",
+      "params": {
+        "designator": "C3",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "device_name": "0603F104Z500CT_C83060",
+        "device_uuid": "eb3cbfc732824dc6ac640eb873c168b8",
+        "schematic_name": "Schematic1",
+        "page_name": "P1",
+        "page_uuid": "",
+        "rail_net": "VBUS5V",
+        "ground_net": "GND",
+        "near": "U1",
+        "package": "0603",
+        "pin_count": 2
+      }
+    },
+    "started_at": "2026-12-25T22:43:14",
+    "schematic_phase": {
+      "schematic": {
+        "added": {
+          "primitiveId": "da0221a5bfa06fc9",
+          "designator": "C3"
+        },
+        "primitiveId": "da0221a5bfa06fc9",
+        "rotation_update": {
+          "primitiveId": "da0221a5bfa06fc9",
+          "designator": "C3"
+        },
+        "wires": [
+          {
+            "net": "VBUS5V",
+            "line": [
+              [
+                1435,
+                1195
+              ],
+              [
+                1495,
+                1195
+              ]
+            ],
+            "result": {
+              "primitiveId": "fd0768dcf3d3b9ec",
+              "net": "VBUS5V"
+            }
+          },
+          {
+            "net": "VBUS5V",
+            "line": [
+              [
+                1495,
+                1195
+              ],
+              [
+                1495,
+                1210
+              ]
+            ],
+            "result": {
+              "primitiveId": "4f74f4a76cdc311b",
+              "net": "VBUS5V"
+            }
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                1325,
+                1185
+              ],
+              [
+                1495,
+                1185
+              ]
+            ],
+            "result": {
+              "primitiveId": "c1b3a904f62397ef",
+              "net": "GND"
+            }
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                1495,
+                1185
+              ],
+              [
+                1495,
+                1170
+              ]
+            ],
+            "result": {
+              "primitiveId": "91b3555a300efa6d",
+              "net": "GND"
+            }
+          }
+        ],
+        "pin_geometry": [
+          {
+            "pinNumber": "1",
+            "x": 1495,
+            "y": 1170
+          },
+          {
+            "pinNumber": "2",
+            "x": 1495,
+            "y": 1210
+          }
+        ],
+        "pin_assignments": [
+          {
+            "pin": "2",
+            "x": 1495,
+            "y": 1210,
+            "target_net": "VBUS5V"
+          },
+          {
+            "pin": "1",
+            "x": 1495,
+            "y": 1170,
+            "target_net": "GND"
+          }
+        ],
+        "wires_used": [
+          {
+            "net": "VBUS5V",
+            "line": [
+              [
+                1435,
+                1195
+              ],
+              [
+                1495,
+                1195
+              ]
+            ]
+          },
+          {
+            "net": "VBUS5V",
+            "line": [
+              [
+                1495,
+                1195
+              ],
+              [
+                1495,
+                1210
+              ]
+            ]
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                1325,
+                1185
+              ],
+              [
+                1495,
+                1185
+              ]
+            ]
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                1495,
+                1185
+              ],
+              [
+                1495,
+                1170
+              ]
+            ]
+          }
+        ],
+        "x": 1495,
+        "y": 1190,
+        "rotation": 90
+      },
+      "geometry": {
+        "x": 1495.0,
+        "y": 1190.0,
+        "rotation": 90,
+        "rail_anchor": {
+          "x": 1435.0,
+          "y": 1195.0,
+          "designator": "U1",
+          "pin": "4",
+          "net": "VBUS5V"
+        },
+        "ground_anchor": {
+          "x": 1325.0,
+          "y": 1185.0,
+          "designator": "U1",
+          "pin": "1",
+          "net": "GND"
+        },
+        "wires": [
+          [
+            1435.0,
+            1195.0,
+            1495.0,
+            1195.0
+          ],
+          [
+            1325.0,
+            1185.0,
+            1495.0,
+            1185.0
+          ]
+        ],
+        "pin_expect": [
+          {
+            "pin": "1",
+            "x": 1495.0,
+            "y": 1195.0,
+            "net": "VBUS5V"
+          },
+          {
+            "pin": "2",
+            "x": 1495.0,
+            "y": 1185.0,
+            "net": "GND"
+          }
+        ]
+      }
+    },
+    "ok": true,
+    "result": {
+      "schematic": {
+        "added": {
+          "primitiveId": "da0221a5bfa06fc9",
+          "designator": "C3"
+        },
+        "primitiveId": "da0221a5bfa06fc9",
+        "rotation_update": {
+          "primitiveId": "da0221a5bfa06fc9",
+          "designator": "C3"
+        },
+        "wires": [
+          {
+            "net": "VBUS5V",
+            "line": [
+              [
+                1435,
+                1195
+              ],
+              [
+                1495,
+                1195
+              ]
+            ],
+            "result": {
+              "primitiveId": "fd0768dcf3d3b9ec",
+              "net": "VBUS5V"
+            }
+          },
+          {
+            "net": "VBUS5V",
+            "line": [
+              [
+                1495,
+                1195
+              ],
+              [
+                1495,
+                1210
+              ]
+            ],
+            "result": {
+              "primitiveId": "4f74f4a76cdc311b",
+              "net": "VBUS5V"
+            }
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                1325,
+                1185
+              ],
+              [
+                1495,
+                1185
+              ]
+            ],
+            "result": {
+              "primitiveId": "c1b3a904f62397ef",
+              "net": "GND"
+            }
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                1495,
+                1185
+              ],
+              [
+                1495,
+                1170
+              ]
+            ],
+            "result": {
+              "primitiveId": "91b3555a300efa6d",
+              "net": "GND"
+            }
+          }
+        ],
+        "pin_geometry": [
+          {
+            "pinNumber": "1",
+            "x": 1495,
+            "y": 1170
+          },
+          {
+            "pinNumber": "2",
+            "x": 1495,
+            "y": 1210
+          }
+        ],
+        "pin_assignments": [
+          {
+            "pin": "2",
+            "x": 1495,
+            "y": 1210,
+            "target_net": "VBUS5V"
+          },
+          {
+            "pin": "1",
+            "x": 1495,
+            "y": 1170,
+            "target_net": "GND"
+          }
+        ],
+        "wires_used": [
+          {
+            "net": "VBUS5V",
+            "line": [
+              [
+                1435,
+                1195
+              ],
+              [
+                1495,
+                1195
+              ]
+            ]
+          },
+          {
+            "net": "VBUS5V",
+            "line": [
+              [
+                1495,
+                1195
+              ],
+              [
+                1495,
+                1210
+              ]
+            ]
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                1325,
+                1185
+              ],
+              [
+                1495,
+                1185
+              ]
+            ]
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                1495,
+                1185
+              ],
+              [
+                1495,
+                1170
+              ]
+            ]
+          }
+        ],
+        "x": 1495,
+        "y": 1190,
+        "rotation": 90
+      },
+      "geometry": {
+        "x": 1495.0,
+        "y": 1190.0,
+        "rotation": 90,
+        "rail_anchor": {
+          "x": 1435.0,
+          "y": 1195.0,
+          "designator": "U1",
+          "pin": "4",
+          "net": "VBUS5V"
+        },
+        "ground_anchor": {
+          "x": 1325.0,
+          "y": 1185.0,
+          "designator": "U1",
+          "pin": "1",
+          "net": "GND"
+        },
+        "wires": [
+          [
+            1435.0,
+            1195.0,
+            1495.0,
+            1195.0
+          ],
+          [
+            1325.0,
+            1185.0,
+            1495.0,
+            1185.0
+          ]
+        ],
+        "pin_expect": [
+          {
+            "pin": "1",
+            "x": 1495.0,
+            "y": 1195.0,
+            "net": "VBUS5V"
+          },
+          {
+            "pin": "2",
+            "x": 1495.0,
+            "y": 1185.0,
+            "net": "GND"
+          }
+        ]
+      },
+      "pcb": {
+        "import_raw": true,
+        "pre_import_cleanup": {
+          "checked": true,
+          "legacy_count": 0,
+          "deleted": [],
+          "errors": []
+        },
+        "orphan_cleanup": {
+          "checked": true,
+          "orphan_count": 0,
+          "deleted": [],
+          "errors": []
+        },
+        "new_pcb_primitive_id": "a4d400047f36390e",
+        "default_placement": {
+          "x": 55.335000041013565,
+          "y": -235.01740000000126,
+          "rotation": 0,
+          "layer": 1,
+          "primitiveId": "a4d400047f36390e"
+        },
+        "candidates_tested": 18,
+        "candidate_results": [
+          {
+            "x": 1225,
+            "y": 240,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1135,
+            "y": 240,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1250,
+            "y": 240,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1110,
+            "y": 240,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1225,
+            "y": 195,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1225,
+            "y": 285,
+            "totalCount": 29,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1135,
+            "y": 195,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1135,
+            "y": 285,
+            "totalCount": 29,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1280,
+            "y": 240,
+            "totalCount": 32,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 4,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1080,
+            "y": 240,
+            "totalCount": 32,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 4,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1250,
+            "y": 195,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1250,
+            "y": 285,
+            "totalCount": 29,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1110,
+            "y": 195,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1110,
+            "y": 285,
+            "totalCount": 29,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1225,
+            "y": 325,
+            "totalCount": 27,
+            "state": "failed",
+            "byRule": {
+              "Common:No Connection": 27
+            }
+          },
+          {
+            "x": 1135,
+            "y": 325,
+            "totalCount": 28,
+            "state": "failed",
+            "byRule": {
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1320,
+            "y": 240,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          },
+          {
+            "x": 1040,
+            "y": 240,
+            "totalCount": 30,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 28
+            }
+          }
+        ],
+        "best": {
+          "x": 1225,
+          "y": 325,
+          "totalCount": 27,
+          "state": "failed",
+          "byRule": {
+            "Common:No Connection": 27
+          }
+        },
+        "final_move": {
+          "async": true,
+          "primitiveType": "Component",
+          "layer": 1,
+          "x": 1225,
+          "y": 325,
+          "rotation": 0,
+          "primitiveLock": false,
+          "addIntoBom": true,
+          "component": {
+            "libraryUuid": "3f5fcbd69cc0fc1399293c3fded32489a4aaf026ce7f0f1717033a20529fc3dc",
+            "uuid": {
+              "name": "0603F104Z500CT_C83060",
+              "source": "",
+              "uuid": "e42bf8910b7d043b"
+            }
+          },
+          "primitiveId": "a4d400047f36390e",
+          "footprint": {
+            "libraryUuid": "3f5fcbd69cc0fc1399293c3fded32489a4aaf026ce7f0f1717033a20529fc3dc",
+            "uuid": "f080b6a80fa27acc",
+            "name": "C0603"
+          },
+          "model3D": {
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "uuid": "ac125912035d415993ca9572d50418b1",
+            "name": "C0603_L1.6-W0.8-H0.8"
+          },
+          "designator": "C3",
+          "pads": [
+            {
+              "primitiveId": "e14",
+              "net": "VBUS5V",
+              "padNumber": "2"
+            },
+            {
+              "primitiveId": "e15",
+              "net": "GND",
+              "padNumber": "1"
+            }
+          ],
+          "name": "={Value}",
+          "uniqueId": "gge11",
+          "manufacturer": "Walsin(华新科)",
+          "manufacturerId": "0603F104Z500CT",
+          "supplier": "LCSC",
+          "supplierId": "C83060",
+          "otherProperty": {
+            "Footprint": "C0603",
+            "LCSC Part Name": "100nF -20%~+80% 50V",
+            "Supplier Footprint": "0603",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540179445.pdf",
+            "3D Model": "ac125912035d415993ca9572d50418b1",
+            "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+            "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+            "Value": "100nF",
+            "Tolerance": "-20%~+80%",
+            "Voltage Rated": "50V",
+            "Temperature Coefficient": "Y5V",
+            "Description": "容值:100nF;精度:-20%~+80%;额定电压:50V;材质(温度系数):Y5V;",
+            "Reuse Block": "",
+            "Group ID": "",
+            "Channel ID": "$1I38"
+          }
+        },
+        "pour_rebuild": {
+          "ok": true,
+          "count": 0
+        },
+        "final_drc": {
+          "totalCount": 27,
+          "state": "failed",
+          "byRule": {
+            "Common:No Connection": 27
+          }
+        },
+        "saved": true
+      }
+    }
+  }
+]

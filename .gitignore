@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.changepilot/
+*.egg-info/
+dist/
+build/
+.env
+models.yaml
+runs/
+bench/.work/
+bench/results/models/*.raw.json

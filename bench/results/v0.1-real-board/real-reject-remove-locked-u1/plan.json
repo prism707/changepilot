@@ -1,0 +1,47 @@
+{
+  "plan_id": "CP-20261225-224517-d8a951",
+  "status": "rejected",
+  "summary": "移除器件：U1",
+  "request": {
+    "intent": "remove_component",
+    "target": "U1",
+    "value": null,
+    "lcsc": null,
+    "query": null,
+    "package": null,
+    "between": [],
+    "near": null,
+    "designator": null,
+    "page": null,
+    "request_id": null,
+    "notes": "rule-parsed"
+  },
+  "target_components": [
+    "U1"
+  ],
+  "target_nets": [
+    "CTRL_CAP",
+    "DISCH_N",
+    "GND",
+    "PWM_OUT",
+    "TIM_RC",
+    "VBUS5V"
+  ],
+  "impact": {},
+  "device": null,
+  "actions": [],
+  "blockers": [
+    "约束冲突：U1 被 locked_components 锁定，不能修改"
+  ],
+  "warnings": [],
+  "precheck_locks": [
+    {
+      "kind": "component",
+      "name": "U1",
+      "passed": false,
+      "reasons": [
+        "目标被锁定"
+      ]
+    }
+  ]
+}

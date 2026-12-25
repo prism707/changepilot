@@ -1,0 +1,744 @@
+[
+  {
+    "action": {
+      "type": "add_decoupling",
+      "description": "在 Schematic1/P1 新增 C4 (100nF, C0402)，连接 VCC 与 GND，并同步到 PCB 摆放在 R1 附近",
+      "params": {
+        "designator": "C4",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "device_name": "0402B104J160NT",
+        "device_uuid": "05ca80384f6045bea7a66c48f62469de",
+        "schematic_name": "Schematic1",
+        "page_name": "P1",
+        "page_uuid": "",
+        "rail_net": "VCC",
+        "ground_net": "GND",
+        "near": "R1",
+        "package": "0402",
+        "pin_count": 2
+      }
+    },
+    "started_at": "2026-12-25T22:35:52",
+    "schematic_phase": {
+      "schematic": {
+        "added": {
+          "primitiveId": "1ea7de6f34a573f6",
+          "designator": "C4"
+        },
+        "primitiveId": "1ea7de6f34a573f6",
+        "rotation_update": {
+          "primitiveId": "1ea7de6f34a573f6",
+          "designator": "C4"
+        },
+        "wires": [
+          {
+            "net": "VCC",
+            "line": [
+              [
+                465,
+                565
+              ],
+              [
+                525,
+                565
+              ]
+            ],
+            "result": {
+              "primitiveId": "eab74f77214c48ba",
+              "net": "VCC"
+            }
+          },
+          {
+            "net": "VCC",
+            "line": [
+              [
+                525,
+                565
+              ],
+              [
+                525,
+                555
+              ]
+            ],
+            "result": {
+              "primitiveId": "d049a73bd87ad792",
+              "net": "VCC"
+            }
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                465,
+                525
+              ],
+              [
+                525,
+                525
+              ]
+            ],
+            "result": {
+              "primitiveId": "2dcc9dfee7afe5eb",
+              "net": "GND"
+            }
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                525,
+                525
+              ],
+              [
+                525,
+                535
+              ]
+            ],
+            "result": {
+              "primitiveId": "70467898249d1443",
+              "net": "GND"
+            }
+          }
+        ],
+        "pin_geometry": [
+          {
+            "pinNumber": "1",
+            "x": 525,
+            "y": 535
+          },
+          {
+            "pinNumber": "2",
+            "x": 525,
+            "y": 555
+          }
+        ],
+        "pin_assignments": [
+          {
+            "pin": "2",
+            "x": 525,
+            "y": 555,
+            "target_net": "VCC"
+          },
+          {
+            "pin": "1",
+            "x": 525,
+            "y": 535,
+            "target_net": "GND"
+          }
+        ],
+        "wires_used": [
+          {
+            "net": "VCC",
+            "line": [
+              [
+                465,
+                565
+              ],
+              [
+                525,
+                565
+              ]
+            ]
+          },
+          {
+            "net": "VCC",
+            "line": [
+              [
+                525,
+                565
+              ],
+              [
+                525,
+                555
+              ]
+            ]
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                465,
+                525
+              ],
+              [
+                525,
+                525
+              ]
+            ]
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                525,
+                525
+              ],
+              [
+                525,
+                535
+              ]
+            ]
+          }
+        ],
+        "x": 525,
+        "y": 545,
+        "rotation": 90
+      },
+      "geometry": {
+        "x": 525.0,
+        "y": 545.0,
+        "rotation": 90,
+        "rail_anchor": {
+          "x": 465.0,
+          "y": 565.0,
+          "designator": "L1",
+          "pin": "2",
+          "net": "VCC"
+        },
+        "ground_anchor": {
+          "x": 465.0,
+          "y": 525.0,
+          "designator": "L1",
+          "pin": "1",
+          "net": "GND"
+        },
+        "wires": [
+          [
+            465.0,
+            565.0,
+            525.0,
+            565.0
+          ],
+          [
+            465.0,
+            525.0,
+            525.0,
+            525.0
+          ]
+        ],
+        "pin_expect": [
+          {
+            "pin": "1",
+            "x": 525.0,
+            "y": 565.0,
+            "net": "VCC"
+          },
+          {
+            "pin": "2",
+            "x": 525.0,
+            "y": 525.0,
+            "net": "GND"
+          }
+        ]
+      }
+    },
+    "ok": true,
+    "result": {
+      "schematic": {
+        "added": {
+          "primitiveId": "1ea7de6f34a573f6",
+          "designator": "C4"
+        },
+        "primitiveId": "1ea7de6f34a573f6",
+        "rotation_update": {
+          "primitiveId": "1ea7de6f34a573f6",
+          "designator": "C4"
+        },
+        "wires": [
+          {
+            "net": "VCC",
+            "line": [
+              [
+                465,
+                565
+              ],
+              [
+                525,
+                565
+              ]
+            ],
+            "result": {
+              "primitiveId": "eab74f77214c48ba",
+              "net": "VCC"
+            }
+          },
+          {
+            "net": "VCC",
+            "line": [
+              [
+                525,
+                565
+              ],
+              [
+                525,
+                555
+              ]
+            ],
+            "result": {
+              "primitiveId": "d049a73bd87ad792",
+              "net": "VCC"
+            }
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                465,
+                525
+              ],
+              [
+                525,
+                525
+              ]
+            ],
+            "result": {
+              "primitiveId": "2dcc9dfee7afe5eb",
+              "net": "GND"
+            }
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                525,
+                525
+              ],
+              [
+                525,
+                535
+              ]
+            ],
+            "result": {
+              "primitiveId": "70467898249d1443",
+              "net": "GND"
+            }
+          }
+        ],
+        "pin_geometry": [
+          {
+            "pinNumber": "1",
+            "x": 525,
+            "y": 535
+          },
+          {
+            "pinNumber": "2",
+            "x": 525,
+            "y": 555
+          }
+        ],
+        "pin_assignments": [
+          {
+            "pin": "2",
+            "x": 525,
+            "y": 555,
+            "target_net": "VCC"
+          },
+          {
+            "pin": "1",
+            "x": 525,
+            "y": 535,
+            "target_net": "GND"
+          }
+        ],
+        "wires_used": [
+          {
+            "net": "VCC",
+            "line": [
+              [
+                465,
+                565
+              ],
+              [
+                525,
+                565
+              ]
+            ]
+          },
+          {
+            "net": "VCC",
+            "line": [
+              [
+                525,
+                565
+              ],
+              [
+                525,
+                555
+              ]
+            ]
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                465,
+                525
+              ],
+              [
+                525,
+                525
+              ]
+            ]
+          },
+          {
+            "net": "GND",
+            "line": [
+              [
+                525,
+                525
+              ],
+              [
+                525,
+                535
+              ]
+            ]
+          }
+        ],
+        "x": 525,
+        "y": 545,
+        "rotation": 90
+      },
+      "geometry": {
+        "x": 525.0,
+        "y": 545.0,
+        "rotation": 90,
+        "rail_anchor": {
+          "x": 465.0,
+          "y": 565.0,
+          "designator": "L1",
+          "pin": "2",
+          "net": "VCC"
+        },
+        "ground_anchor": {
+          "x": 465.0,
+          "y": 525.0,
+          "designator": "L1",
+          "pin": "1",
+          "net": "GND"
+        },
+        "wires": [
+          [
+            465.0,
+            565.0,
+            525.0,
+            565.0
+          ],
+          [
+            465.0,
+            525.0,
+            525.0,
+            525.0
+          ]
+        ],
+        "pin_expect": [
+          {
+            "pin": "1",
+            "x": 525.0,
+            "y": 565.0,
+            "net": "VCC"
+          },
+          {
+            "pin": "2",
+            "x": 525.0,
+            "y": 525.0,
+            "net": "GND"
+          }
+        ]
+      },
+      "pcb": {
+        "import_raw": true,
+        "pre_import_cleanup": {
+          "checked": true,
+          "legacy_count": 0,
+          "deleted": [],
+          "errors": []
+        },
+        "orphan_cleanup": {
+          "checked": true,
+          "orphan_count": 0,
+          "deleted": [],
+          "errors": []
+        },
+        "new_pcb_primitive_id": "bf53e7318b6ee647",
+        "default_placement": {
+          "x": -36.087999999999994,
+          "y": -269.5803999999989,
+          "rotation": 0,
+          "layer": 1,
+          "primitiveId": "bf53e7318b6ee647"
+        },
+        "candidates_tested": 18,
+        "candidate_results": [
+          {
+            "x": 333.8892,
+            "y": 108.5878,
+            "totalCount": 17,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 358.8892,
+            "y": 108.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 333.8892,
+            "y": 63.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 333.8892,
+            "y": 153.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 388.8892,
+            "y": 108.5878,
+            "totalCount": 17,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 358.8892,
+            "y": 63.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 358.8892,
+            "y": 153.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 333.8892,
+            "y": 193.5878,
+            "totalCount": 18,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 16
+            }
+          },
+          {
+            "x": 428.8892,
+            "y": 108.5878,
+            "totalCount": 20,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 5,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 388.8892,
+            "y": 63.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 388.8892,
+            "y": 153.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 358.8892,
+            "y": 193.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 333.8892,
+            "y": 228.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 428.8892,
+            "y": 63.5878,
+            "totalCount": 17,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 2,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 428.8892,
+            "y": 153.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 388.8892,
+            "y": 193.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 478.8892,
+            "y": 108.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          },
+          {
+            "x": 358.8892,
+            "y": 228.5878,
+            "totalCount": 16,
+            "state": "failed",
+            "byRule": {
+              "copperThickness1oz:Safe Spacing": 1,
+              "Common:No Connection": 15
+            }
+          }
+        ],
+        "best": {
+          "x": 358.8892,
+          "y": 108.5878,
+          "totalCount": 16,
+          "state": "failed",
+          "byRule": {
+            "copperThickness1oz:Safe Spacing": 1,
+            "Common:No Connection": 15
+          }
+        },
+        "final_move": {
+          "async": true,
+          "primitiveType": "Component",
+          "layer": 1,
+          "x": 358.8892,
+          "y": 108.5878,
+          "rotation": 0,
+          "primitiveLock": false,
+          "addIntoBom": true,
+          "component": {
+            "libraryUuid": "856f784e9e2a968ce0ef3c1ffee720ed110120e0912e996e6f9eef202c19f642",
+            "uuid": {
+              "name": "0402B104J160NT",
+              "source": "",
+              "uuid": "2958b847f0b81363"
+            }
+          },
+          "primitiveId": "bf53e7318b6ee647",
+          "footprint": {
+            "libraryUuid": "856f784e9e2a968ce0ef3c1ffee720ed110120e0912e996e6f9eef202c19f642",
+            "uuid": "e9a11f1c23db67db",
+            "name": "C0402"
+          },
+          "model3D": {
+            "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+            "uuid": "36a51122f27c49738f86b3bfa98863e0",
+            "name": "C0402_L1.0-W0.5-H0.5"
+          },
+          "designator": "C4",
+          "pads": [
+            {
+              "primitiveId": "e16",
+              "net": "VCC",
+              "padNumber": "2"
+            },
+            {
+              "primitiveId": "e17",
+              "net": "GND",
+              "padNumber": "1"
+            }
+          ],
+          "name": "={Value}",
+          "uniqueId": "gge13",
+          "manufacturer": "FH(风华)",
+          "manufacturerId": "0402B104J160NT",
+          "supplier": "LCSC",
+          "supplierId": "C507422",
+          "otherProperty": {
+            "Footprint": "C0402",
+            "LCSC Part Name": "100nF(104) ±5% 16V",
+            "Supplier Footprint": "0402",
+            "JLCPCB Part Class": "Extended Part",
+            "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200305/C486355_26A10D38EF8C2A5C37091D0039909270.pdf",
+            "3D Model": "36a51122f27c49738f86b3bfa98863e0",
+            "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+            "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+            "Temperature Coefficient": "X7R",
+            "Value": "100nF",
+            "Tolerance": "±5%",
+            "Voltage Rated": "16V",
+            "Description": "温度系数:X7R;容值:100nF;精度:±5%;额定电压:16V;",
+            "Reuse Block": "",
+            "Group ID": "",
+            "Channel ID": "$1I8"
+          }
+        },
+        "pour_rebuild": {
+          "ok": true,
+          "count": 2
+        },
+        "final_drc": {
+          "totalCount": 13,
+          "state": "failed",
+          "byRule": {
+            "Common:No Connection": 13
+          }
+        },
+        "saved": true
+      }
+    }
+  }
+]

@@ -1,0 +1,241 @@
+{
+  "suite": "changepilot-bench-real-v0.1",
+  "version": 1,
+  "started_at": "2026-12-25T22:45:19+0800",
+  "total_sec": 216.63,
+  "total": 3,
+  "passed": 3,
+  "failed": 0,
+  "all_passed": true,
+  "report_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board",
+  "provider": null,
+  "cases": [
+    {
+      "id": "real-set-value-r1-4k7",
+      "category": "set_value",
+      "title": "真实板改值：R1 5.1kΩ → 4.7kΩ（0603），保留同封装/同引脚",
+      "request": "把 R1 改成 4.7kΩ 0603",
+      "expected": {
+        "status": "applied",
+        "verification_passed": true,
+        "lock_passed": true,
+        "components_count": 10,
+        "target": {
+          "designator": "R1",
+          "exists": true,
+          "value": "4.7kΩ",
+          "pins": {
+            "1": "VBUS5V",
+            "2": "PWR_LED_A"
+          }
+        }
+      },
+      "lock": "examples/locks/typec-555.lock.yaml",
+      "passed": true,
+      "reasons": [],
+      "status": "applied",
+      "verification_passed": true,
+      "failed_checks": [],
+      "rollback": {
+        "performed": false
+      },
+      "error": null,
+      "before_summary": {
+        "project": "/typec_555_breath_led",
+        "pages": 1,
+        "components": 10,
+        "nets": 8,
+        "pcb_components": 10,
+        "erc_total": 1,
+        "erc_errors": 0,
+        "erc_warnings": 1,
+        "pcb_drc_total": 27,
+        "pcb_drc_by_rule": {
+          "Common:No Connection": 26,
+          "Import Changes:Netlist Error": 1
+        },
+        "pcb_drc_state": "failed"
+      },
+      "after_summary": {
+        "project": "/typec_555_breath_led",
+        "pages": 1,
+        "components": 10,
+        "nets": 8,
+        "pcb_components": 10,
+        "erc_total": 1,
+        "erc_errors": 0,
+        "erc_warnings": 1,
+        "pcb_drc_total": 27,
+        "pcb_drc_by_rule": {
+          "Common:No Connection": 26,
+          "Import Changes:Netlist Error": 1
+        },
+        "pcb_drc_state": "failed"
+      },
+      "timings": {
+        "started_at": "2026-12-25T22:41:42+0800",
+        "baseline_open_probe_sec": 22.82,
+        "plan_sec": 5.27,
+        "apply_sec": 6.83,
+        "after_open_probe_sec": 24.77,
+        "manifest_after_sec": 0.02,
+        "format_delta_sec": 2.97,
+        "verify_sec": 0.0,
+        "total_sec": 62.72
+      },
+      "eco": {
+        "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-set-value-r1-4k7\\ECO.md",
+        "eco_json": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-set-value-r1-4k7\\eco.json"
+      },
+      "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-set-value-r1-4k7",
+      "llm_info": {
+        "mode": "rules",
+        "used_llm": false,
+        "fallback_used": false,
+        "provider": null,
+        "model": null,
+        "error": null
+      },
+      "elapsed_sec": 62.83
+    },
+    {
+      "id": "real-add-decoupling-c3-u1",
+      "category": "add_decoupling",
+      "title": "真实板新增去耦：U1 旁加 100nF 0603 电容 C3，接 VBUS5V/GND",
+      "request": "给 U1 加一颗 100nF 0603 去耦电容",
+      "expected": {
+        "status": "applied",
+        "verification_passed": true,
+        "lock_passed": true,
+        "components_count": 11,
+        "target": {
+          "designator": "C3",
+          "exists": true,
+          "value": "100nF"
+        }
+      },
+      "lock": "examples/locks/typec-555.lock.yaml",
+      "passed": true,
+      "reasons": [],
+      "status": "applied",
+      "verification_passed": true,
+      "failed_checks": [],
+      "rollback": {
+        "performed": false
+      },
+      "error": null,
+      "before_summary": {
+        "project": "/typec_555_breath_led",
+        "pages": 1,
+        "components": 10,
+        "nets": 8,
+        "pcb_components": 10,
+        "erc_total": 1,
+        "erc_errors": 0,
+        "erc_warnings": 1,
+        "pcb_drc_total": 27,
+        "pcb_drc_by_rule": {
+          "Common:No Connection": 26,
+          "Import Changes:Netlist Error": 1
+        },
+        "pcb_drc_state": "failed"
+      },
+      "after_summary": {
+        "project": "/typec_555_breath_led",
+        "pages": 1,
+        "components": 11,
+        "nets": 8,
+        "pcb_components": 11,
+        "erc_total": 1,
+        "erc_errors": 0,
+        "erc_warnings": 1,
+        "pcb_drc_total": 27,
+        "pcb_drc_by_rule": {
+          "Common:No Connection": 27
+        },
+        "pcb_drc_state": "failed"
+      },
+      "timings": {
+        "started_at": "2026-12-25T22:42:45+0800",
+        "baseline_open_probe_sec": 23.39,
+        "plan_sec": 5.54,
+        "apply_sec": 60.79,
+        "after_open_probe_sec": 28.21,
+        "manifest_after_sec": 0.02,
+        "format_delta_sec": 6.67,
+        "verify_sec": 0.01,
+        "total_sec": 124.66
+      },
+      "eco": {
+        "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-add-decoupling-c3-u1\\ECO.md",
+        "eco_json": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-add-decoupling-c3-u1\\eco.json"
+      },
+      "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-add-decoupling-c3-u1",
+      "llm_info": {
+        "mode": "rules",
+        "used_llm": false,
+        "fallback_used": false,
+        "provider": null,
+        "model": null,
+        "error": null
+      },
+      "elapsed_sec": 124.8
+    },
+    {
+      "id": "real-reject-remove-locked-u1",
+      "category": "constraint_lock_reject",
+      "title": "真实板约束锁拦截：锁定 U1 时删除 U1 直接拒绝，不触碰工程",
+      "request": "删除 U1",
+      "expected": {
+        "status": "rejected_plan",
+        "components_count": 10,
+        "plan_blocked": true
+      },
+      "lock": "examples/locks/typec-555.lock.yaml",
+      "passed": true,
+      "reasons": [],
+      "status": "rejected_plan",
+      "verification_passed": null,
+      "failed_checks": null,
+      "rollback": null,
+      "error": null,
+      "before_summary": {
+        "project": "/typec_555_breath_led",
+        "pages": 1,
+        "components": 10,
+        "nets": 8,
+        "pcb_components": 10,
+        "erc_total": 1,
+        "erc_errors": 0,
+        "erc_warnings": 1,
+        "pcb_drc_total": 27,
+        "pcb_drc_by_rule": {
+          "Common:No Connection": 26,
+          "Import Changes:Netlist Error": 1
+        },
+        "pcb_drc_state": "failed"
+      },
+      "after_summary": null,
+      "timings": {
+        "started_at": "2026-12-25T22:44:50+0800",
+        "baseline_open_probe_sec": 27.09,
+        "plan_sec": 0.01,
+        "total_sec": 28.83
+      },
+      "eco": {
+        "eco_md": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-reject-remove-locked-u1\\ECO.md",
+        "eco_json": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-reject-remove-locked-u1\\eco.json"
+      },
+      "run_dir": "D:\\rj_work\\doubao\\bisai\\liefeng-projects\\AIC-191-嘉立创EDA AI生态热身赛\\changepilot\\bench\\results\\v0.1-real-board\\real-reject-remove-locked-u1",
+      "llm_info": {
+        "mode": "rules",
+        "used_llm": false,
+        "fallback_used": false,
+        "provider": null,
+        "model": null,
+        "error": null
+      },
+      "elapsed_sec": 28.98
+    }
+  ]
+}

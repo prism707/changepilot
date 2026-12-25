@@ -1,0 +1,48 @@
+[
+  {
+    "action": {
+      "type": "remove_component",
+      "description": "从图页 Schematic1/P1 移除 L1（保留公共母线上的其他引脚与导线）",
+      "params": {
+        "designator": "L1",
+        "primitive_id": "5dd5c99203358028",
+        "schematic_name": "Schematic1",
+        "page_name": "P1",
+        "with_wires": false
+      }
+    },
+    "started_at": "2026-12-25T22:34:31",
+    "ok": true,
+    "result": {
+      "primitiveId": "5dd5c99203358028",
+      "removed": {
+        "primitiveId": "5dd5c99203358028",
+        "removedWires": 0
+      },
+      "still_present": null,
+      "still_present_ok": false
+    }
+  },
+  {
+    "action": {
+      "type": "sync_pcb",
+      "description": "将原理图变更导入 PCB（importChanges），删除对应的 PCB 封装",
+      "params": {
+        "import_changes": true
+      }
+    },
+    "started_at": "2026-12-25T22:34:34",
+    "ok": true,
+    "result": {
+      "import_raw": true,
+      "saved": true,
+      "drc": {
+        "totalCount": 13,
+        "state": "failed",
+        "byRule": {
+          "Common:No Connection": 13
+        }
+      }
+    }
+  }
+]

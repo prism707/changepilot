@@ -1,0 +1,30 @@
+{
+  "LICENSE": {
+    "size": 1080,
+    "sha256": "735b72b67b7b3d04c8936a98c564685827a6ce3331a00e14971e0ea9bcbc2201"
+  },
+  "NOTICE.md": {
+    "size": 1660,
+    "sha256": "1bb5809aa97fd4fac8ce3cda1babafe946d8e26202c4307805ea13d84f4d6108"
+  },
+  "pcb/PCB1.epcb2": {
+    "size": 170115,
+    "sha256": "65fbec2cfed3b8fa5ed7978f62b2b334bf4a68f6d24ef413c43f05aadf64f8f9"
+  },
+  "sch/Schematic1/P1.esch2": {
+    "size": 289796,
+    "sha256": "e014cc972cbc4794e11ea429efa01f73f4ac43aac684601c80f05395d27ddbf6"
+  },
+  "sch/Schematic1/Schematic1.ecfg": {
+    "size": 306,
+    "sha256": "e89a13fe0f47be59ecdd936133f619a72a8868bbd556bc9227824304ddbc5d76"
+  },
+  "sch/Schematic1/Schematic1.evar": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "typec_555_breath_led.eprj3": {
+    "size": 1713,
+    "sha256": "d7a8096430d6dbab7f53a4a4e599766ccd14b075ec549b06a3e7ee6a199c0f70"
+  }
+}

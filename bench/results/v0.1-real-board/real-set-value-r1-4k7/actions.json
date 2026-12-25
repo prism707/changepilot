@@ -1,0 +1,147 @@
+[
+  {
+    "action": {
+      "type": "set_component_properties",
+      "description": "保持符号/封装/Unique ID 不变，更新 R1 的商业属性为 RMC 0603 4K7 F N（4.7kΩ）",
+      "params": {
+        "designator": "R1",
+        "properties_patch": {
+          "LCSC Part Name": "4.7kΩ ±1% 100mW",
+          "Supplier Part": "C269713",
+          "Manufacturer": "Tyohm(幸亚电阻)",
+          "Manufacturer Part": "RMC 0603 4K7 F N",
+          "Supplier Footprint": "0603",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Value": "4.7kΩ",
+          "Tolerance": "±1%",
+          "Power(Watts)": "100mW",
+          "Name": "={Value}",
+          "Description": "阻值:4.7kΩ;精度:±1%;功率:100mW;"
+        },
+        "expected_value": "4.7kΩ",
+        "strategy": "bom_alternate"
+      }
+    },
+    "started_at": "2026-12-25T22:42:10",
+    "ok": true,
+    "result": {
+      "primitiveId": "eb1ae846ee83c62c",
+      "old_value": "5.1kΩ",
+      "updated": {
+        "primitiveId": "eb1ae846ee83c62c",
+        "designator": "R1"
+      },
+      "readback_value": "4.7kΩ",
+      "readback_properties": {
+        "Symbol": "dd106a1f05582744",
+        "Designator": "R1",
+        "Name": "={Value}",
+        "Description": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+        "Footprint": "6fc3a9e2015d7e9d",
+        "Device": "4240d48ccd329091",
+        "Unique ID": "gge2",
+        "Relevance": "[]",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "",
+        "Supplier Part": "C269713",
+        "Manufacturer Part": "RMC 0603 4K7 F N",
+        "Value": "4.7kΩ",
+        "LCSC Part Name": "4.7kΩ ±1% 100mW",
+        "Manufacturer": "Tyohm(幸亚电阻)",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Tolerance": "±1%",
+        "Power(Watts)": "100mW"
+      },
+      "patch_matched": {
+        "LCSC Part Name": {
+          "expected": "4.7kΩ ±1% 100mW",
+          "actual": "4.7kΩ ±1% 100mW",
+          "equal": true
+        },
+        "Supplier Part": {
+          "expected": "C269713",
+          "actual": "C269713",
+          "equal": true
+        },
+        "Manufacturer": {
+          "expected": "Tyohm(幸亚电阻)",
+          "actual": "Tyohm(幸亚电阻)",
+          "equal": true
+        },
+        "Manufacturer Part": {
+          "expected": "RMC 0603 4K7 F N",
+          "actual": "RMC 0603 4K7 F N",
+          "equal": true
+        },
+        "Supplier Footprint": {
+          "expected": "0603",
+          "actual": "0603",
+          "equal": true
+        },
+        "JLCPCB Part Class": {
+          "expected": "Extended Part",
+          "actual": "Extended Part",
+          "equal": true
+        },
+        "Datasheet": {
+          "expected": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+          "actual": "https://atta.szlcsc.com/upload/public/pdf/source/20190115/C269713_06B12CBF45628C37C65359B185ED7F9D.pdf",
+          "equal": true
+        },
+        "Supplier": {
+          "expected": "LCSC",
+          "actual": "LCSC",
+          "equal": true
+        },
+        "Add into BOM": {
+          "expected": "yes",
+          "actual": "yes",
+          "equal": true
+        },
+        "Convert to PCB": {
+          "expected": "yes",
+          "actual": "yes",
+          "equal": true
+        },
+        "Value": {
+          "expected": "4.7kΩ",
+          "actual": "4.7kΩ",
+          "equal": true
+        },
+        "Tolerance": {
+          "expected": "±1%",
+          "actual": "±1%",
+          "equal": true
+        },
+        "Power(Watts)": {
+          "expected": "100mW",
+          "actual": "100mW",
+          "equal": true
+        },
+        "Name": {
+          "expected": "={Value}",
+          "actual": "={Value}",
+          "equal": true
+        },
+        "Description": {
+          "expected": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+          "actual": "阻值:4.7kΩ;精度:±1%;功率:100mW;",
+          "equal": true
+        }
+      },
+      "rotation": 0,
+      "x": 660,
+      "y": 1200
+    }
+  }
+]

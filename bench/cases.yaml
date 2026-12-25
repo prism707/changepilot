@@ -1,0 +1,108 @@
+# ChangeBench v0.1 — 官方示例工程 eprj3-example 上的可复现改版任务
+# 所有输入/期望均可审计；bench 会在每次运行前将 fixture 复制到独立工作目录，
+# 通过官方 lceda-pro CLI 真实读写，不允许预设结果。
+version: 1
+suite: changepilot-bench-v0.1
+description: "嘉立创 EDA 官方示例工程 eprj3-example × 4 类改版 + 锁拦截 + 回滚自检"
+
+cases:
+  - id: set-value-r1-10k
+    category: set_value
+    title: "改值：R1 4.7kΩ → 10kΩ（同封装 0201，保留符号/封装绑定）"
+    project: bench/fixtures/eprj3-example
+    request: "把 R1 改成 10kΩ"
+    lock: examples/locks/eprj3-example.lock.yaml
+    expect:
+      status: applied
+      verification_passed: true
+      components_count: 12
+      target:
+        designator: R1
+        exists: true
+        value: "10kΩ"
+        pins: { "1": GND, "2": VCC }
+
+  - id: replace-r1-c144833
+    category: replace_part
+    title: "兼容替代料：R1 换成 LCSC C144833（10kΩ ±1% 0201）"
+    project: bench/fixtures/eprj3-example
+    request: "把 R1 换成 C144833"
+    lock: examples/locks/eprj3-example.lock.yaml
+    expect:
+      status: applied
+      verification_passed: true
+      components_count: 12
+      target:
+        designator: R1
+        exists: true
+        value: "10kΩ"
+        pins: { "1": GND, "2": VCC }
+
+  - id: remove-l1
+    category: remove_component
+    title: "移除器件：删除 L1，原理图/PCB 同步移除，其余网络成员不变"
+    project: bench/fixtures/eprj3-example
+    request: "删除 L1"
+    lock: null
+    expect:
+      status: applied
+      verification_passed: true
+      components_count: 11
+      target:
+        designator: L1
+        exists: false
+
+  - id: add-decoupling-c4-r1
+    category: add_decoupling
+    title: "新增去耦：R1 旁加 100nF 0402 电容 C4，接 VCC/GND，自动布线并同步 PCB"
+    project: bench/fixtures/eprj3-example
+    request: "给 R1 加一颗 100nF 0402 去耦电容"
+    lock: examples/locks/eprj3-example.lock.yaml
+    expect:
+      status: applied
+      verification_passed: true
+      components_count: 13
+      lock_passed: true
+      target:
+        designator: C4
+        exists: true
+        value: "100nF"
+        pins: { "1": GND, "2": VCC }
+
+  - id: reject-remove-locked-l1
+    category: constraint_lock_reject
+    title: "约束锁拦截（写前）：锁定 L1 时删除 L1 直接拒绝，不触碰工程"
+    project: bench/fixtures/eprj3-example
+    request: "删除 L1"
+    lock: examples/locks/eprj3-example.strict-vcc.lock.yaml
+    expect:
+      status: rejected_plan
+      components_count: 12
+      plan_blocked: true
+
+  - id: rollback-add-decoupling-exact-lock
+    category: rollback_lock_conflict
+    title: "约束锁拦截（写后回滚）：GND/VCC exact 锁下新增去耦 C4，真实写入后验证失败并逐文件回滚"
+    project: bench/fixtures/eprj3-example
+    request: "给 R1 加一颗 100nF 0402 去耦电容"
+    lock: examples/locks/eprj3-example.strict-vcc.lock.yaml
+    expect:
+      status: rolled_back
+      verification_passed: false
+      failed_checks_include: [constraint_locks]
+      rollback_restored: true
+      components_count: 12
+
+  - id: rollback-injected-verification
+    category: rollback_self_test
+    title: "回滚自检：真实改值写入后由 --fault verify 关闭验证闸门，确认快照逐文件恢复"
+    project: bench/fixtures/eprj3-example
+    request: "把 R1 改成 10kΩ"
+    lock: examples/locks/eprj3-example.lock.yaml
+    fault_injection: verify
+    expect:
+      status: rolled_back
+      verification_passed: false
+      failed_checks_include: [injected_fault]
+      rollback_restored: true
+      components_count: 12
