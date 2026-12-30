@@ -167,27 +167,42 @@ def _package_match(dev: dict[str, Any], package: str | None) -> bool:
     return pkg in fp or pkg == supplier_fp.replace(" ", "") or pkg in supplier_fp
 
 
-def select_value_candidate(
+_MULTI_ELEMENT_FOOTPRINT_HINTS = ("ARRAY", "NETWORK")
+
+
+def is_multi_element_device(dev: dict[str, Any]) -> bool:
+    """True for resistor/capacitor arrays: one package carrying many identical elements.
+
+    EDA library search (observed on 4.1.148) ranks ``CAP-ARRAY-SMD_0603-8P-...``
+    ahead of single-chip MLCCs for a ``100nF 0603 capacitor`` query, so callers
+    that need a two-terminal part must be able to filter these out.
+    """
+    fp = str(dev.get("footprint_name") or "").upper()
+    return any(hint in fp for hint in _MULTI_ELEMENT_FOOTPRINT_HINTS)
+
+
+def rank_value_candidates(
     devices: list[dict[str, Any]],
     *,
     desired_value: str,
     existing_footprint: str | None,
     package: str | None = None,
     lcsc: str | None = None,
-) -> dict[str, Any] | None:
-    """Pick a device matching value, package/footprint, preferring exact LCSC."""
+    exclude_arrays: bool = False,
+) -> list[dict[str, Any]]:
+    """Every device matching value/package/footprint, best first (search rank kept)."""
     cands = list(devices)
     if lcsc:
         exact = [d for d in cands if str(d.get("supplier_id") or "").upper() == lcsc.upper()]
         if exact:
-            return exact[0]
+            return exact
     # filter by value
     by_val = [d for d in cands if same_value((d.get("other_property") or {}).get("Value"), desired_value)]
     if not by_val:
         # description may carry the value
         by_val = [d for d in cands if desired_value.lower() in (str(d.get("description") or "") + str(d.get("name") or "")).lower()]
     if not by_val:
-        return None
+        return []
     # prefer footprint name equal to existing footprint
     if existing_footprint:
         same_fp = [d for d in by_val if str(d.get("footprint_name") or "").lower() == existing_footprint.lower()]
@@ -197,9 +212,30 @@ def select_value_candidate(
         by_pkg = [d for d in by_val if _package_match(d, package)]
         if by_pkg:
             by_val = by_pkg
+    if exclude_arrays:
+        by_val = [d for d in by_val if not is_multi_element_device(d)]
     # prefer parts with supplier/LCSC info and not "Basic" weird ones; stable order keeps search rank
     by_val.sort(key=lambda d: (0 if d.get("supplier_id") else 1, 0 if d.get("manufacturer_id") else 1))
-    return by_val[0]
+    return by_val
+
+
+def select_value_candidate(
+    devices: list[dict[str, Any]],
+    *,
+    desired_value: str,
+    existing_footprint: str | None,
+    package: str | None = None,
+    lcsc: str | None = None,
+) -> dict[str, Any] | None:
+    """Pick a device matching value, package/footprint, preferring exact LCSC."""
+    ranked = rank_value_candidates(
+        devices,
+        desired_value=desired_value,
+        existing_footprint=existing_footprint,
+        package=package,
+        lcsc=lcsc,
+    )
+    return ranked[0] if ranked else None
 
 
 def select_device_for_replace(

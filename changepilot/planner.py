@@ -20,6 +20,7 @@ from .change import ChangeRequest
 from .eda_cli import EdaCLI
 from .library import (
     designator_kind,
+    rank_value_candidates,
     same_value,
     search_devices,
     select_device_for_replace,
@@ -470,20 +471,32 @@ def build_plan_for_request(
             kind = "capacitor"
             query = f"{req.value} {pkg} {kind}"
             warnings.append(f"器件库检索词: {query}")
-            found = search_devices(cli, session_id, query, limit=8)
-            dev = select_value_candidate(found, desired_value=req.value or "", existing_footprint=None, package=pkg)
-            if not dev:
+            # 4.1.148+ 的模糊检索会把 CAP-ARRAY 多单元电容排到单颗 MLCC 前面，
+            # 前 8 条可能全是阵列；放宽到 30 条、剔除阵列后逐个按符号实测引脚数。
+            found = search_devices(cli, session_id, query, limit=30)
+            candidates = rank_value_candidates(found, desired_value=req.value or "", existing_footprint=None, package=pkg, exclude_arrays=True)
+            if not candidates:
                 # try without package
-                found = search_devices(cli, session_id, f"{req.value} {kind}", limit=8)
-                dev = select_value_candidate(found, desired_value=req.value or "", existing_footprint=None, package=pkg)
-            if not dev:
-                blockers.append(f"器件库中找不到 {req.value} 电容候选")
+                found = search_devices(cli, session_id, f"{req.value} {kind}", limit=30)
+                candidates = rank_value_candidates(found, desired_value=req.value or "", existing_footprint=None, package=pkg, exclude_arrays=True)
+            dev = None
+            pins: list[Any] = []
+            skipped: list[str] = []
+            for cand in candidates:
+                if not cand.get("symbol_uuid"):
+                    continue
+                geo = symbol_geometry(cli, session_id, cand.get("symbol_uuid") or "", cand.get("library_uuid") or "")
+                cand_pins = (geo or {}).get("pins") or []
+                if len(cand_pins) == 2:
+                    dev, pins = cand, cand_pins
+                    break
+                skipped.append(f"{cand.get('name')}({len(cand_pins)}脚)")
+            if dev is None:
+                if skipped:
+                    blockers.append(f"器件库候选 {req.value} 均不是 2 脚去耦电容（已跳过: {', '.join(skipped[:3])}）")
+                else:
+                    blockers.append(f"器件库中找不到 {req.value} 电容候选")
             else:
-                # ensure candidate has exactly 2 pins
-                geo = symbol_geometry(cli, session_id, dev.get("symbol_uuid") or "", dev.get("library_uuid") or "") if dev.get("symbol_uuid") else None
-                pins = (geo or {}).get("pins") or []
-                if len(pins) != 2:
-                    blockers.append(f"候选器件 {dev.get('name')} 符号引脚数为 {len(pins)}，去耦电容必须是 2 脚")
                 device = _device_summary(dev)
                 device["raw"] = dev
                 device["pin_count"] = len(pins)

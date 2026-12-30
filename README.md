@@ -150,6 +150,7 @@ LLM 只负责把自然语言**解析**为结构化的 `ChangeRequest`；坐标�
 - `set_value` / `replace_part` 在 PCB 存在时追加 `sync_pcb` 动作，改完原理图后同步 PCB 并清掉因器件重建产生的悬空 Track/Via；若仍有 `No Connection`，调用官方自动布线补线（官方 `set-value-r1-10k` 验证：DRC 0）。
 - `remove_component` 同步 PCB 时迭代清理被删器件留下的悬空 Track/Via（真实板官方 API 链：2 Track → 1 Track + 1 Via → 1 Track），再自动补线（官方 `remove-l1` 验证：DRC 0）。
 - `add_decoupling` 在元件包络内生成最多 140 个候选摆放点，优先非 NC 违规最少、其次总数最少；放置后保存并调用官方自动布线（官方 `add-decoupling-c4-r1` 验证：DRC 0；真实板 `real-add-decoupling-c3-u1` 验证：DRC 0，C3 距 U1 90 单位）。
+- 4.1.148 适配：该版本器件库模糊检索会把多单元电容阵列（`CAP-ARRAY` 8 脚）排在单颗 MLCC 前面；`planner` 的 `add_decoupling` 将检索放宽到 30 条，用 `library.rank_value_candidates(exclude_arrays=True)` 剔除阵列后逐个按符号实测引脚数，只接受 2 脚去耦电容（真实板端到端验证：10 → 11 器件、8 网络不变、ERC 0 / DRC 0）。
 - `planner.py` 对没有供应商元数据的器件库不写组件级 `Supplier Part` / `Manufacturer Part` 覆写；`repair-baseline` 也可用于其它同类工程。
 
 ### 约束与边界（诚实声明）
@@ -271,7 +272,7 @@ changepilot models test --provider dashscope `
 
 - Windows 10/11（当前验证环境 Windows 本地）
 - Python ≥ 3.11
-- 嘉立创 EDA 专业版 ≥ 4.1.70（验证版本 4.1.140；需要已登录并能在桌面打开主窗口）
+- 嘉立创 EDA 专业版 ≥ 4.1.70（验证版本 4.1.148；需要已登录并能在桌面打开主窗口）
 - 官方 `lceda-pro.exe`（安装器自带 CLI 子命令）
 - 无需任何云端 API key 即可跑完整 ChangeBench；只有 `models test` 调用云端模型时才需要 key
 
@@ -306,7 +307,7 @@ changepilot doctor
 pytest -q
 ```
 
-当前为 **40 passed**，覆盖请求解析、模型输出语义校验、知乎直答协议适配、器件值等价、约束锁/区域封锁/diff、LLM 配置与密钥不落盘、legacy ATTR 定向清理、供应商覆写定向清理等纯逻辑。
+当前为 **41 passed**，覆盖请求解析、模型输出语义校验、知乎直答协议适配、器件值等价、约束锁/区域封锁/diff、LLM 配置与密钥不落盘、legacy ATTR 定向清理、供应商覆写定向清理、4.1.148 器件库多单元电容阵列识别与剔除等纯逻辑。
 
 ### 01 · 读取真实工程（语义图）
 
@@ -390,11 +391,20 @@ changepilot run bench/fixtures/eprj3-example "把 R1 改成 10kΩ" `
 | 7 | 非目标网络零误改 | `verifier.py` / `verification.json` / `diff --strict` | 非目标网络等价性检查通过 | ✅ 已实现（含 primitive id 轮换时的规则计数回退） |
 | 8 | 失败回滚 | `rollback-injected-verification`、真实板格式修复失败回滚路径 | 回滚后工程与快照一致 | ✅ 两种真实路径均已验证 `restored_identical=true` |
 | 9 | 多模型实测（目标 ≥6 家） | `bench/results/models/`；`changepilot models test` | 写清模型名+版本、样例、预期、命令 | 🟡 已实测 3 条路线：本地 Qwen2.5-0.5B-Instruct、知乎直答 `zhida-fast-1p5`、阿里云百炼 `qwen-plus`（云端 2 家） |
-| 10 | ≥3 个可运行测试案例 + ChangeBench | `pytest -q`；两份 bench 套件 | README 写明安装、运行命令、预期结果 | ✅ 10 个真实工程用例 + 40 个纯逻辑测试 |
+| 10 | ≥3 个可运行测试案例 + ChangeBench | `pytest -q`；两份 bench 套件 | README 写明安装、运行命令、预期结果 | ✅ 10 个真实工程用例 + 41 个纯逻辑测试 |
 
-**当前加权完成度自评**：核心闭环（语义图、四类改版、约束锁、等价复验、回滚、ChangeBench、真实板、基线修复、单元测试、多模型接入）已落地并有可复现证据；演示视频（1920×1080 / 24fps / H.264 / 含原创 BGM）已发布至抖音并公开可访问：https://www.douyin.com/video/7723305761559907610 ；GitHub 公开仓库已推送至 https://github.com/prism707/changepilot ；接口改版、整路电源改版与更多模型厂商实测仍在推进。未把未完成项写成已通过。
+**当前加权完成度自评**：核心闭环（语义图、四类改版、约束锁、等价复验、回滚、ChangeBench、真实板、基线修复、单元测试、多模型接入）已落地并有可复现证据；演示视频已发布至抖音：嘉立创EDA 专业版 V4.1.148 真实界面实录 https://www.douyin.com/video/7724921502763650342 （2026-12-30 10:40 发布，1 分 13 秒）与早期数据证据演示 https://www.douyin.com/video/7723305761559907610 （2026-12-26 发布，2 分 23 秒）；GitHub 公开仓库已推送至 https://github.com/prism707/changepilot ；接口改版、整路电源改版与更多模型厂商实测仍在推进。未把未完成项写成已通过。
 
 ## 演示视频
+
+### 主片 · 嘉立创EDA 专业版 V4.1.148 真实界面实录（2026-12-30）
+
+- **本地成品**：`ChangePilot_演示视频_嘉立创EDA实录_1080p.mp4`（1 分 13 秒 / 约 7.3 MB；1920×1200，30fps，H.264 High / yuv420p，AAC 44.1kHz 立体声，含原创程序化 BGM）。
+- **录制环境**：嘉立创 EDA 专业版 V4.1.148 桌面端真实窗口录屏（原始录屏 118.53 秒，剪辑为 72.74 秒成片，仅做倍速与字幕，未伪造任何界面）；任务：给真实开源板 `typec-555-breath-led` 加一颗 100nF 去耦电容。
+- **内容结构**：① 打开真实工程；② 读取设计基线（10 器件 / 8 网络 / ERC 0 / DRC 0）；③ AI 规划改版方案；④ 原理图绘制（官方器件库选型 TDK CGA3E2X8R1E104KT0Y0H，放置去耦电容 C3 并连线到 VBUS5V / GND）；⑤ 局部放大 250% 检查 C3 连接；⑥ 切换到 PCB 视图；⑦ PCB 布局布线（C3 落位 U1 旁 + 官方自动布线）；⑧ 底层 GND 铺铜并重建覆铜区；⑨ 3D 预览旋转查看改版后电路板。改版结果：10 → 11 个器件、8 条网络不变、ERC 0 / DRC 0；ECO 变更单与前后验证报告开源可复现。
+- **公开链接**：抖音 https://www.douyin.com/video/7724921502763650342 （2026-12-30 10:40 发布，1 分 13 秒；标题与简介保留 `#嘉立创EDA AI生态热身赛`）。
+
+### 早期 · 数据证据演示（2026-12-26）
 
 - **本地成品**：`ChangePilot_演示视频_1080p.mp4`（2 分 23 秒 / 约 36.0 MB；1920×1080，24fps，H.264 High / yuv420p，AAC 44.1kHz 立体声，含原创程序化 BGM）。
 - **内容结构**：① 定位与六条不予立项差异；② 受约束改版流水线（请求解析→基线/影响面→约束锁→快照+真实写入→回读验证→ECO/回滚）；③ 基线修复（两个 fixture 基线 ERC 0 / PCB DRC 0，`repair-baseline` 全流程）；④ 官方示例 7/7 PASS（0/0 基线，总耗时 887.06s）；⑤ MIT 真实开源板 3/3 PASS（0/0 基线，总耗时 266.74s，含 primitive id 轮换与 30 条 legacy ATTR 定向修复）；⑥ 写前拦截与两条写后回滚证据；⑦ 模型接入实测（本地 Qwen2.5-0.5B-Instruct、知乎直答 `zhida-fast-1p5`、阿里云百炼 `qwen-plus`）与真实 EDA 端到端结果。
@@ -429,7 +439,7 @@ changepilot/
 │  ├─ fixtures/               # 两个测试工程（0/0 基线；原文件备份在 baseline-repair/）
 │  └─ results/                # 证据与报告（v0.1-official-example / v0.1-real-board / baseline-repair / models）
 ├─ examples/locks/            # 约束锁 YAML 与说明
-├─ tests/                     # pytest 单元测试（40 passed）
+├─ tests/                     # pytest 单元测试（41 passed）
 ├─ models.example.yaml        # 多厂商模型配置模板（不含密钥）
 ├─ pyproject.toml
 └─ README.md
@@ -442,7 +452,7 @@ changepilot/
 1. **接口改版 / 针脚数量变更**：尚未实现；下一步将增加连接器引脚映射表与多引脚网络重连计划器。
 2. **整路电源改版**：先做单器件去耦与稳压器替换，再扩展到多器件协同的电源树变更。
 3. **更多厂商模型实测**：已实测本地 Qwen2.5-0.5B-Instruct、知乎直答 `zhida-fast-1p5`、阿里云百炼 `qwen-plus`（云端 2 家）；接入层与配置模板可继续实测 DeepSeek、智谱、Kimi、火山方舟等，同一组样例与同一版本代码。
-4. **演示视频**：动态图文演示已发布至抖音并公开可访问：https://www.douyin.com/video/7723305761559907610 （1080p，24fps，H.264，含原创 BGM）；若后续补录真实桌面操作，可作为补充材料。
+4. **演示视频**：嘉立创EDA 专业版 V4.1.148 真实界面实录（原理图绘制 → PCB 布局布线 → 铺铜 → 3D 预览，1 分 13 秒）已发布至抖音：https://www.douyin.com/video/7724921502763650342 ；早期数据证据演示（动态图文）见 https://www.douyin.com/video/7723305761559907610 。
 5. **GitHub 公开仓库**：已创建并推送至 https://github.com/prism707/changepilot （Public，`main` 分支，保留连续提交记录）。
 6. **基线修复的边界**：两个正式 fixture 的 ERC / PCB DRC 均为 0/0；`repair-baseline` 只处理“无设备库元数据支撑的供应商覆写 + 网表未同步 + 未布线”，不是任意 DRC 违规的万能修复器。无法自动收敛的违规仍会保留在报告里，验证闸门按 0 新增（或明确允许项）判定，不会隐藏失败。
 
