@@ -6,6 +6,7 @@ from typing import Any
 
 from .locks import LockSet, check_locks, locks_all_passed
 from .state import ProjectState
+from .verifier import _absorb_subset_residuals
 
 
 def _drc_keys(issues: list[Any]) -> set[str]:
@@ -77,7 +78,12 @@ def diff_states(
 
     new_pcb_issues = [i.to_dict() for i in after.pcb_drc if i.key() not in b_pcb_drc]
     new_non_nc = [i for i in new_pcb_issues if str(i.get("severity")) != "No Connection"]
-    new_erc = [i.to_dict() for i in after.erc if i.key() not in b_erc]
+    new_erc_raw = [{**i.to_dict(), "key": i.key()} for i in after.erc if i.key() not in b_erc]
+    removed_erc_raw = [{**i.to_dict(), "key": i.key()} for i in before.erc if i.key() not in a_erc]
+    # Same semantics as the per-step ERC gate: a baseline multi-object warning
+    # that only lost objects (e.g. edited R13/R14 leave the ATTRMATCHCODE list)
+    # is a residual of the existing warning, not a new warning.
+    new_erc, absorbed_erc_removed, erc_changed_existing = _absorb_subset_residuals(new_erc_raw, removed_erc_raw)
     strict_violations: list[str] = []
     if locks is not None and not lock_passed:
         strict_violations.append("constraint_locks_failed")
@@ -111,6 +117,7 @@ def diff_states(
             "after_total": len(after.erc),
             "new": new_erc,
             "removed": sorted(b_erc - a_erc),
+            "changed_existing": erc_changed_existing,
         },
         "pcb_drc": {
             "before_total": len(before.pcb_drc),

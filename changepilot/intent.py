@@ -87,6 +87,12 @@ def parse_text(text: str) -> ChangeRequest:
             mpkg2 = re.search(r"(0201|0402|0603|0805|1206)\s*(?:封装|package)", t)
             if mpkg2:
                 package = mpkg2.group(1).upper()
+        # Optional explicit LCSC part number for the new capacitor, e.g. "... C1713".
+        # The lookarounds keep MPNs such as C2012X5R1A106KT000E from matching.
+        lcsc = None
+        mlcsc = re.search(_LB + rf"({_LCSC})" + _RB, t)
+        if mlcsc:
+            lcsc = mlcsc.group(1).upper()
         return ChangeRequest(
             intent="add_decoupling",
             value=value,
@@ -94,6 +100,7 @@ def parse_text(text: str) -> ChangeRequest:
             near=near,
             designator=des,
             package=package,
+            lcsc=lcsc,
             raw_text=raw,
             notes="rule-parsed",
         )
@@ -136,10 +143,13 @@ def parse_text(text: str) -> ChangeRequest:
     mval_after = re.search(rf"(?:{_CHANGE_VERBS})\s*({_VALUE})", t, re.I)
     mval = mval_after or re.search(rf"({_VALUE})", t, re.I)
     if mdes and mval:
+        # Optional explicit LCSC part number, e.g. "把 R7 改成 1.5kΩ 0603 C22843".
+        mlcsc = re.search(_LB + rf"({_LCSC})" + _RB, t)
         return ChangeRequest(
             intent="set_value",
             target=mdes.group(1).upper(),
             value=_clean_value(mval.group(1)),
+            lcsc=(mlcsc.group(1).upper() if mlcsc else None),
             raw_text=raw,
             notes="rule-parsed",
         )
@@ -173,6 +183,8 @@ def semantic_error(req: ChangeRequest) -> str | None:
             return f"set_value.target 不是位号: {req.target!r}"
         if _bad_value(req.value):
             return f"set_value.value 为空或夹杂多余文本: {req.value!r}"
+        if req.lcsc and not re.match(r"^C\d{4,}$", req.lcsc, re.I):
+            return f"set_value.lcsc 不是 C 编号: {req.lcsc!r}"
         return None
     if req.intent == "remove_component":
         if not req.target or not des_ok.match(req.target):
@@ -203,6 +215,8 @@ def semantic_error(req: ChangeRequest) -> str | None:
             return f"add_decoupling.designator 必须是 C 加数字: {req.designator!r}"
         if req.package and not pkg_ok.match(req.package):
             return f"add_decoupling.package 不合法: {req.package!r}"
+        if req.lcsc and not re.match(r"^C\d{4,}$", req.lcsc, re.I):
+            return f"add_decoupling.lcsc 不是 C 编号: {req.lcsc!r}"
         return None
     return f"未知 intent: {req.intent!r}"
 

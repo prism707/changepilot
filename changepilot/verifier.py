@@ -94,6 +94,69 @@ def _issue_delta(before: list[DrcIssue], after: list[DrcIssue]) -> dict[str, Any
     }
 
 
+def _absorb_subset_residuals(
+    new: list[dict[str, Any]], removed: list[dict[str, Any]]
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
+    """Distinguish a shrunken pre-existing issue from a genuinely new one.
+
+    EDA issue keys include the object-id list.  Editing one member of a
+    multi-object baseline issue (observed on a real board: changing R13's
+    value makes R13 drop out of the page-level ``ATTRMATCHCODE`` ERC warning,
+    14 objects -> 13 objects) changes the key without creating a new problem.
+    Such an "after" issue is a *residual* of a baseline issue when it has the
+    same domain/rule/severity/page and its object set is a strict subset of
+    the baseline issue's objects.  Only residuals are absorbed; an issue that
+    gains any new object, changes rule/severity/page, or has no baseline
+    parent stays in ``new`` and still fails the gate.
+
+    Returns ``(truly_new, remaining_removed, absorbed)``.
+    """
+    truly_new: list[dict[str, Any]] = []
+    absorbed: list[dict[str, Any]] = []
+    used: set[int] = set()
+    for item in new:
+        parent_idx: int | None = None
+        item_objs = set(item.get("objects") or [])
+        for idx, old in enumerate(removed):
+            if idx in used:
+                continue
+            same_class = (
+                old.get("domain"),
+                old.get("rule"),
+                old.get("severity"),
+                old.get("page") or "",
+            ) == (
+                item.get("domain"),
+                item.get("rule"),
+                item.get("severity"),
+                item.get("page") or "",
+            )
+            old_objs = set(old.get("objects") or [])
+            if same_class and item_objs and item_objs < old_objs:
+                parent_idx = idx
+                break
+        if parent_idx is None:
+            truly_new.append(item)
+            continue
+        used.add(parent_idx)
+        old = removed[parent_idx]
+        absorbed.append(
+            {
+                "rule": item.get("rule"),
+                "severity": item.get("severity"),
+                "page": item.get("page") or "",
+                "before_objects": len(old.get("objects") or []),
+                "after_objects": len(item.get("objects") or []),
+                "dropped_objects": sorted(set(old.get("objects") or []) - item_objs),
+                "after_key": item.get("key"),
+                "baseline_key": old.get("key"),
+                "note": "基线已有告警的成员减少（对象集合为基线子集），不是新增告警",
+            }
+        )
+    remaining_removed = [old for idx, old in enumerate(removed) if idx not in used]
+    return truly_new, remaining_removed, absorbed
+
+
 def _drc_by_rule(issues: list[DrcIssue]) -> dict[str, int]:
     out: dict[str, int] = {}
     for i in issues:
@@ -142,18 +205,24 @@ def verify_change(
 
     # ---------------- ERC ----------------
     erc_delta = _issue_delta(before.erc, after.erc)
-    new_erc = erc_delta["new"]
+    new_erc, remaining_erc_removed, erc_absorbed = _absorb_subset_residuals(
+        erc_delta["new"], erc_delta["removed"]
+    )
+    erc_detail = {
+        "before_total": erc_delta["before_count"],
+        "after_total": erc_delta["after_count"],
+        "new": new_erc,
+        "removed": remaining_erc_removed,
+        "unchanged": erc_delta["unchanged"],
+        "changed_existing": erc_absorbed,
+    }
+    erc_delta = {**erc_delta, "new": new_erc, "removed": remaining_erc_removed, "absorbed": erc_absorbed}
     checks.append(
         _check(
             "erc_clean",
             "ERC 复验：无新增错误或警告",
             len(new_erc) == 0,
-            {
-                "before_total": erc_delta["before_count"],
-                "after_total": erc_delta["after_count"],
-                "new": new_erc,
-                "removed": erc_delta["removed"],
-            },
+            erc_detail,
         )
     )
     details["erc_delta"] = erc_delta

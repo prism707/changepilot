@@ -402,6 +402,8 @@ def _natkey(s: str) -> tuple[Any, ...]:
 
 
 def _natural_tuple(s: str) -> tuple[Any, ...]:
+    # Tag each run with its kind so numeric and alphabetic pin names (e.g. "1"
+    # vs "A1" on modules/connectors) stay mutually comparable when sorted.
     out: list[Any] = []
     buf = ""
     for ch in str(s):
@@ -409,9 +411,9 @@ def _natural_tuple(s: str) -> tuple[Any, ...]:
             buf += ch
         else:
             if buf:
-                out.append(int(buf))
+                out.append((0, int(buf)))
                 buf = ""
-            out.append(ch)
+            out.append((1, ch))
     if buf:
-        out.append(int(buf))
+        out.append((0, int(buf)))
     return tuple(out)

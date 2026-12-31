@@ -88,3 +88,30 @@ def test_semantic_error_replace_part_requires_lcsc_or_query():
     assert semantic_error(ChangeRequest(intent="replace_part", target="R1")) is not None
     assert semantic_error(ChangeRequest(intent="replace_part", target="R1", lcsc="10kΩ")) is not None
     assert semantic_error(ChangeRequest(intent="replace_part", target="R1", lcsc="C144833")) is None
+
+
+def test_parse_set_value_with_explicit_lcsc():
+    req = parse_text("把 R7 改成 1.5kΩ 0603 C22843")
+    assert req.intent == "set_value"
+    assert req.target == "R7"
+    assert req.value == "1.5kΩ"
+    assert req.lcsc == "C22843"
+
+
+def test_parse_add_decoupling_with_designator_and_lcsc():
+    req = parse_text("在 R13 附近给 VBAT_ADC 和 GND 加一颗 1uF 0603 去耦电容 C21 (C95843)")
+    assert req.intent == "add_decoupling"
+    assert req.value == "1uF"
+    assert req.between == ["VBAT_ADC", "GND"]
+    assert req.near == "R13"
+    assert req.designator == "C21"
+    assert req.package == "0603"
+    assert req.lcsc == "C95843"
+    assert semantic_error(req) is None
+
+
+def test_parse_add_decoupling_ignores_mpn_codes():
+    req = parse_text("给 U6 加一颗 10uF 0805 去耦电容 C20")
+    assert req.intent == "add_decoupling"
+    assert req.designator == "C20"
+    assert req.lcsc is None

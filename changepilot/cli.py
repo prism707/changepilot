@@ -273,6 +273,57 @@ def _cmd_run(args: argparse.Namespace) -> int:
     return {"applied": 0, "planned": 0, "rejected_plan": 2, "rolled_back": 3}.get(status, 1)
 
 
+def _cmd_combo(args: argparse.Namespace) -> int:
+    from .combo import execute_changeset, parse_changeset
+
+    cli = EdaCLI(tmpdir=Path(args.tmpdir).expanduser() if args.tmpdir else None)
+    locks = LockSet.load(args.lock)
+    provider = _provider_from_args(args)
+    if provider is not None:
+        requests, infos = parse_changeset(args.request, provider=provider, allow_fallback=not args.strict_llm)
+    else:
+        requests, infos = parse_changeset(args.request)
+    out_dir = Path(args.output_dir).expanduser().resolve() if args.output_dir else None
+    if not args.json:
+        print(f"ChangePilot combo: {len(requests)} 步组合改版（任一步失败→整组回滚）")
+        for i, req in enumerate(requests, 1):
+            print(f"  {i}. [{req.intent}] {req.raw_text or req.title()}")
+        print(f"  工程: {resolve_project_file(args.project)}")
+        print(f"  约束锁: {args.lock or '（无）'}")
+    res = execute_changeset(
+        cli,
+        args.project,
+        requests,
+        locks,
+        run_dir=out_dir,
+        keep_snapshot=args.keep_snapshot,
+        llm_infos=infos,
+        fault_step=args.fault_step,
+    )
+    if args.json:
+        _out_json(res)
+    else:
+        print(f"\nCOMBO STATUS: {res.get('status')}   steps={res.get('request_count')}   耗时={res.get('timings', {}).get('total_sec')}s")
+        for step in res.get("steps") or []:
+            ok = "OK" if step.get("verification_passed") else "FAIL"
+            print(
+                f"  [{step.get('index')}/{res.get('request_count')}] {str(step.get('status')).ljust(12)} verify={ok:4s} "
+                f"{step.get('elapsed_sec')}s  {step.get('raw_text')}"
+            )
+        rb = res.get("rollback") or {}
+        if rb:
+            print(f"rollback: {json.dumps(rb, ensure_ascii=False)}")
+        if res.get("error"):
+            print(f"error: {res.get('error')}")
+        cum = res.get("cumulative_diff") or {}
+        if cum and not cum.get("__error__"):
+            print(f"累计: {cum.get('before_summary')} → {cum.get('after_summary')}")
+        print(f"证据目录: {res.get('run_dir')}")
+        print(f"组合变更单: {res.get('changeset_md')}")
+    status = res.get("status")
+    return {"applied": 0, "rejected_plan": 2, "rolled_back": 3}.get(status, 1)
+
+
 def _load_state_file(path: str | Path) -> ProjectState:
     p = Path(path).expanduser().resolve()
     if not p.is_file():
@@ -474,6 +525,19 @@ def build_parser() -> argparse.ArgumentParser:
     _add_llm_args(sp)
     sp.add_argument("--strict-llm", action="store_true", help="模型解析失败时直接报错，不退回规则解析")
     sp.set_defaults(func=_cmd_run)
+
+    sp = sub.add_parser("combo", help="组合改版：多条请求按序逐步真实执行+验证，任一步失败整组原子回滚")
+    sp.add_argument("project")
+    sp.add_argument("request", help="组合改版请求：多条之间用中文分号「；」或换行分隔")
+    sp.add_argument("--lock", default=None)
+    sp.add_argument("--output-dir", default=None, help="组合证据输出目录（必须不存在或为空）")
+    sp.add_argument("--keep-snapshot", action="store_true")
+    sp.add_argument("--json", action="store_true")
+    sp.add_argument("--tmpdir", default=None)
+    _add_llm_args(sp)
+    sp.add_argument("--strict-llm", action="store_true", help="模型解析失败时直接报错，不退回规则解析")
+    sp.add_argument("--fault-step", type=int, default=None, help=argparse.SUPPRESS)
+    sp.set_defaults(func=_cmd_combo)
 
     sp = sub.add_parser("diff", help="对比两份状态快照（基线/改后），可选严格校验与约束锁")
     sp.add_argument("before")

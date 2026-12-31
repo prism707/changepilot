@@ -20,6 +20,7 @@ from .change import ChangeRequest
 from .eda_cli import EdaCLI
 from .library import (
     designator_kind,
+    is_multi_element_device,
     rank_value_candidates,
     same_value,
     search_devices,
@@ -469,16 +470,28 @@ def build_plan_for_request(
         if not blockers:
             pkg = req.package or "0402"
             kind = "capacitor"
-            query = f"{req.value} {pkg} {kind}"
-            warnings.append(f"器件库检索词: {query}")
-            # 4.1.148+ 的模糊检索会把 CAP-ARRAY 多单元电容排到单颗 MLCC 前面，
-            # 前 8 条可能全是阵列；放宽到 30 条、剔除阵列后逐个按符号实测引脚数。
-            found = search_devices(cli, session_id, query, limit=30)
-            candidates = rank_value_candidates(found, desired_value=req.value or "", existing_footprint=None, package=pkg, exclude_arrays=True)
-            if not candidates:
-                # try without package
-                found = search_devices(cli, session_id, f"{req.value} {kind}", limit=30)
+            if req.lcsc:
+                # Explicit LCSC code: pin the BOM to that exact basic-library part.
+                warnings.append(f"器件库检索词: {req.lcsc}")
+                found = search_devices(cli, session_id, req.lcsc, limit=30)
+                candidates = rank_value_candidates(
+                    found, desired_value=req.value or "", existing_footprint=None, package=None, lcsc=req.lcsc, exclude_arrays=True
+                )
+                if not candidates:
+                    candidates = [
+                        d for d in found if str(d.get("supplier_id") or "").upper() == req.lcsc.upper() and not is_multi_element_device(d)
+                    ]
+            else:
+                query = f"{req.value} {pkg} {kind}"
+                warnings.append(f"器件库检索词: {query}")
+                found = search_devices(cli, session_id, query, limit=30)
                 candidates = rank_value_candidates(found, desired_value=req.value or "", existing_footprint=None, package=pkg, exclude_arrays=True)
+                if not candidates:
+                    found = search_devices(cli, session_id, f"{req.value} {kind}", limit=30)
+                    candidates = rank_value_candidates(found, desired_value=req.value or "", existing_footprint=None, package=pkg, exclude_arrays=True)
+            if req.lcsc and not any(str(c.get("supplier_id") or "").upper() == req.lcsc.upper() for c in candidates):
+                blockers.append(f"器件库中找不到指定 LCSC 编号 {req.lcsc} 的 {req.value} 电容")
+                candidates = []
             dev = None
             pins: list[Any] = []
             skipped: list[str] = []
