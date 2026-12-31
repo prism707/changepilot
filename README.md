@@ -307,7 +307,7 @@ changepilot doctor
 pytest -q
 ```
 
-当前为 **41 passed**，覆盖请求解析、模型输出语义校验、知乎直答协议适配、器件值等价、约束锁/区域封锁/diff、LLM 配置与密钥不落盘、legacy ATTR 定向清理、供应商覆写定向清理、4.1.148 器件库多单元电容阵列识别与剔除等纯逻辑。
+当前为 **57 passed**，覆盖请求解析、模型输出语义校验、知乎直答协议适配、器件值等价、约束锁/区域封锁/diff、LLM 配置与密钥不落盘、legacy ATTR 定向清理、供应商覆写定向清理、4.1.148 器件库多单元电容阵列识别与剔除，以及 v0.2 的**组合改版编排**（分号分句、整组快照、任一步失败整组回滚、指定 LCSC 物料号）与 **ERC 基线残差吸收**（仅吸收同规则/同页且对象集合为基线严格子集的既有告警收缩，新增对象仍拦截）等纯逻辑。
 
 ### 01 · 读取真实工程（语义图）
 
@@ -332,6 +332,20 @@ changepilot run bench/fixtures/eprj3-example "把 R1 改成 10kΩ" `
 ```
 
 `--output-dir` 必须不存在或为空；运行后会生成上文列出的完整证据包。
+
+### 03·补 · 组合改版：一条请求 → 多步 ECO（v0.2）
+
+```powershell
+changepilot combo <工程目录> `
+  "把 R1 改成 10kΩ；给 U1 加一颗 100nF 0603 去耦电容 C3" `
+  --output-dir runs/combo_example
+```
+
+- 多条请求用中文分号 `；` 或换行分隔，按顺序拆成子计划，逐步真实写入、逐步读回复验；支持改值/换料（可指定 `LCSC` 物料号，如 `C22843`）与新增去耦电容（可指定位号、封装、`LCSC`、目标器件/网络）。
+- **原子性**：整组开始前对工程做外层快照；任一步验证失败即停止并整组回滚到改版前，输出 `rollback` 记录。
+- **产物**：`CHANGESET.md` / `changeset.json`（组合变更单）、`diff_baseline_to_final.json`（累计 diff 与严格校验）、`steps/NN_*/`（每步完整单步证据）、`manifest_changeset_before/after.json`。
+- 退出码：`0` = 全部 `applied`；`2` = 计划阶段被拒绝；`3` = 中途失败并已整组回滚。
+- 真实板实测：在 6 页 / 61 器件 / 51 网络的开源 ESP32 音乐播放器上完成 6 步组合改版（4 处改值 + 2 颗去耦电容），6/6 通过、累计 725.52 秒；报告见 [`bench/results/v0.2-combo-musicplayer/REPORT.md`](bench/results/v0.2-combo-musicplayer/REPORT.md)。
 
 ### 04 · 运行真实板示例（3 例）
 
@@ -391,7 +405,8 @@ changepilot run bench/fixtures/eprj3-example "把 R1 改成 10kΩ" `
 | 7 | 非目标网络零误改 | `verifier.py` / `verification.json` / `diff --strict` | 非目标网络等价性检查通过 | ✅ 已实现（含 primitive id 轮换时的规则计数回退） |
 | 8 | 失败回滚 | `rollback-injected-verification`、真实板格式修复失败回滚路径 | 回滚后工程与快照一致 | ✅ 两种真实路径均已验证 `restored_identical=true` |
 | 9 | 多模型实测（目标 ≥6 家） | `bench/results/models/`；`changepilot models test` | 写清模型名+版本、样例、预期、命令 | 🟡 已实测 3 条路线：本地 Qwen2.5-0.5B-Instruct、知乎直答 `zhida-fast-1p5`、阿里云百炼 `qwen-plus`（云端 2 家） |
-| 10 | ≥3 个可运行测试案例 + ChangeBench | `pytest -q`；两份 bench 套件 | README 写明安装、运行命令、预期结果 | ✅ 10 个真实工程用例 + 41 个纯逻辑测试 |
+| 10 | ≥3 个可运行测试案例 + ChangeBench | `pytest -q`；两份 bench 套件 | README 写明安装、运行命令、预期结果 | ✅ 10 个真实工程用例 + 57 个纯逻辑测试 |
+| 11 | 组合改版（多步 ECO + 整组原子回滚） | `changepilot combo`；`bench/results/v0.2-combo-musicplayer/REPORT.md` | 多条请求按序执行、逐步复验、任一步失败整组回滚 | ✅ 开源 ESP32 音乐播放器 6 步实测 6/6 applied（4 改值 + 2 去耦，725.52s；ERC 新增 0，PCB DRC 1→0）；回滚路径有单测覆盖 |
 
 **当前加权完成度自评**：核心闭环（语义图、四类改版、约束锁、等价复验、回滚、ChangeBench、真实板、基线修复、单元测试、多模型接入）已落地并有可复现证据；演示视频已发布至抖音：嘉立创EDA 专业版 V4.1.148 真实界面实录 https://www.douyin.com/video/7724921502763650342 （2026-12-30 10:40 发布，1 分 13 秒）与早期数据证据演示 https://www.douyin.com/video/7723305761559907610 （2026-12-26 发布，2 分 23 秒）；GitHub 公开仓库已推送至 https://github.com/prism707/changepilot ；接口改版、整路电源改版与更多模型厂商实测仍在推进。未把未完成项写成已通过。
 
@@ -416,11 +431,12 @@ changepilot run bench/fixtures/eprj3-example "把 R1 改成 10kΩ" `
 ```text
 changepilot/
 ├─ changepilot/
-│  ├─ cli.py          # 命令行入口：doctor/inspect/plan/run/diff/models/bench/repair-baseline
+│  ├─ cli.py          # 命令行入口：doctor/inspect/plan/run/combo/diff/models/bench/repair-baseline
 │  ├─ eda_cli.py      # 官方 lceda-pro CLI 封装（doctor/session/invoke/format validate）
 │  ├─ eprj3.py        # .eprj3 解包、快照与文件级读取
 │  ├─ state.py        # 工程状态采集（原理图/PCB/ERC/DRC）
 │  ├─ compare.py      # 前后状态 diff、严格等价与违规检查
+│  ├─ combo.py        # 组合改版：分号分句 → 多子计划按序执行 → 逐步复验 → 任一失败整组回滚 → ChangeSet ECO
 │  ├─ locks.py        # 约束锁解析与哈希/区域/网络成员校验
 │  ├─ intent.py       # 自然语言 → ChangeRequest（规则解析 + 语义校验）
 │  ├─ llm.py          # OpenAI 兼容多厂商客户端与结构化输出
@@ -437,9 +453,9 @@ changepilot/
 │  ├─ cases.yaml              # 官方示例工程 7 例
 │  ├─ cases-real-board.yaml   # MIT 真实开源板 3 例
 │  ├─ fixtures/               # 两个测试工程（0/0 基线；原文件备份在 baseline-repair/）
-│  └─ results/                # 证据与报告（v0.1-official-example / v0.1-real-board / baseline-repair / models）
+│  └─ results/                # 证据与报告（v0.1-official-example / v0.1-real-board / v0.2-combo-musicplayer / baseline-repair / models）
 ├─ examples/locks/            # 约束锁 YAML 与说明
-├─ tests/                     # pytest 单元测试（41 passed）
+├─ tests/                     # pytest 单元测试（57 passed）
 ├─ models.example.yaml        # 多厂商模型配置模板（不含密钥）
 ├─ pyproject.toml
 └─ README.md
@@ -463,6 +479,7 @@ changepilot/
 - 本项目代码：MIT License（见仓库 LICENSE）。
 - `bench/fixtures/eprj3-example`：嘉立创 EDA 官方示例工程（`eprj3-intro.md` 保留原始说明）。
 - `bench/fixtures/typec-555-breath-led`：来自 `linxi27667/agent-eda-flow`（MIT），原始 `LICENSE`、`NOTICE.md` 保留在 fixture 目录；仅用于测试，不声称为本项目原创。
+- v0.2 组合改版实测对象：开源工程 `iyangming/esp32-music-player` 的 `MusicPlayer`（<https://github.com/iyangming/esp32-music-player>）；该上游仓库 README 的 License 标注为 TBD，本项目只记录对其公开工程的实测结果，仓库与报告均不重新分发其工程文件。
 - 第三方模型 `Qwen2.5-0.5B-Instruct` 权重版权归原作者所有，仓库不包含权重文件。
 
 ---
